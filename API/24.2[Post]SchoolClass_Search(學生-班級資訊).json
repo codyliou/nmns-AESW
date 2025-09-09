@@ -1,0 +1,20 @@
+//[Post/SchoolClass/Search]班級資訊For學生
+{
+    "ticket":"ST-160-Adqdbrikc7RsdLqNThEa-oap01t", //User ticket Session
+    "SchoolCount": "AAA0001"     //班級代碼
+
+  }
+  //回傳班級資訊(帶入該老師,學生的班級資料)
+  [
+    {
+      "SchoolClassId": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac",
+      "SchoolCity": "臺中市",
+      "SchoolDistrict": "西屯區",
+      "SchoolName": "大里國小",
+      "SchoolCount": "AAA0001",
+      "SchoolClassName": "我們這一班",
+      "Grade": "五年級",
+      "TeacherName":"蔡秀敏"
+    }
+  ] 
+ 

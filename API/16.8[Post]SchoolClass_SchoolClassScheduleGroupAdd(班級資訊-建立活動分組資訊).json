@@ -1,0 +1,33 @@
+//[Post/SchoolClassScheduleGroupAddd]建立班級分組名單-於活動行程
+//需作防呆,1.check sysid =>教師,1.check SchoolCount =>不可重覆且為必填
+{
+    "ticket":"ST-160-Adqdbrikc7RsdLqNThEa-oap01t", //User ticket Session
+    "SchoolClassId": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac", //班級ID,SchoolClassId及ScheduleId則一上傳，上傳SchoolClassId則代表建立該班級的[預設班級分組]
+    "ScheduleId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",   //活動ID,代表建立於讓活動的班級分配
+    "GrouptCount": 3,  //班級分組數量
+    "Studentgroup": [
+            {
+                "sysid": "775F0842222584D8E050A8C048170D75",
+                "Name": "王小無",
+                "GroupCount": 1,
+                "CaptainStudent": 1
+            }, //,{} 代表第2筆以上之資料    
+            {
+                "sysid": "775F0842222584D8E050A8C048170D75",
+                "Name": "王小一",
+                "GroupCount": 1,
+                "CaptainStudent": null
+            },
+            {
+                "sysid": "775F0842222584D8E050A8C048170D75",
+                "Name": "王小二",
+                "GroupCount": 1,
+                "CaptainStudent": 1
+            }
+        ]
+}
+//回傳
+{
+    "Success": true,  //回傳資訊(true=正確,false=錯誤)
+    "Message": "xxxxx"
+}

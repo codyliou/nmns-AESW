@@ -1,0 +1,67 @@
+//[Get/Service/Progress/]跨服務下載學習進度
+{
+    "ServiceID": "ST-160-Adqdbrikc7RsdLqNThEa-oap01t", //ServiceID
+    "ScheduleTime": "2018/11"
+}
+//正確回慱
+[
+    {
+        "ServiceId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+        "ServiceTitle": "親子兒童行動悠遊學習",
+        "Schedule": {
+            "ScheduleId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+            "ScheduleCloseTime": "2018/10/23 12:00",
+            "Title": "「人文社會」行動探索學習體驗營(適合國小四、五年級)",
+            "StudentCount": 20,
+            "ScheduleKeyword": [
+                "魚",
+                "石班",
+                "蜻蜓",
+                "青蛙"
+            ],
+            "ScheduleType": "水中生物",
+            "Itinerary": "自由行程",
+            "ScheduleMap": [
+                {
+                    "Place": "人類文化廳-大洋洲-事物的認識與描述(1F)",
+                    "Ap_id": 527
+                },
+                {
+                    "Place": "人類文化廳-大洋洲-事物的認識與描述(1F)",
+                    "Ap_id": 527
+                }
+            ]
+        },
+        "SchoolClass": {
+            "SchoolClassId": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac",
+            "SchoolName": "大里國小",
+            "SchoolClassName": "我們這一班",
+            "Grade": "五年級",
+            "AllGrouptCount": 3,
+            "Teacher": {
+                "sysid": "775F0842222584D8E050A8C048170D75",
+                "name": "葉教授"
+            },
+            "Studentgroup": [
+                {
+                    "sysid": "775F0842222584D8E050A8C048170D75",
+                    "name": "王小無",
+                    "GroupCount": 0,
+                    "CaptainStudent": null
+                },
+                {
+                    "sysid": "775F0842222584D8E050A8C048170D75",
+                    "name": "王小一",
+                    "GroupCount": 1,
+                    "CaptainStudent": null
+                },
+                {
+                    "sysid": "775F0842222584D8E050A8C048170D75",
+                    "name": "王小二",
+                    "GroupCount": 1,
+                    "CaptainStudent": 1
+                }
+            ]
+        }
+    }
+]

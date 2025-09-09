@@ -1,0 +1,8 @@
+Deep Dive: Object
+https://xapi.com/blog/deep-dive-object/
+
+Activity Types、
+http://xapi.vocab.pub/activity-types/index.html
+
+Verbs
+https://registry.tincanapi.com/#home/activityTypes

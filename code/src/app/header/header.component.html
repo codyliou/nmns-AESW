@@ -1,0 +1,8 @@
+<section id="header-banner" class="banner">
+    <div 
+        *ngFor="let item of data; last as isLast, index as index"
+        class="banner-content banner01" [ngStyle]="{ backgroundImage: 'url(' + item.ImageCover + ')'}">
+        <h2>{{ item.Title }}</h2>
+    </div>
+</section>
+    

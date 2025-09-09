@@ -1,0 +1,59 @@
+//[Post/Schedule/Order]預約活動-取得報名
+
+{
+    "ticket":"ST-160-Adqdbrikc7RsdLqNThEa-oap01t", //User ticket Session
+    "ScheduleId": "446a8061-7fc8-4a55-bb0e-c336f67564d6"
+}
+
+//Error回傳(正確則直接傳true)
+{
+    "ErrorMessage":"該場次設備數量不足,您無法預約!",  
+    //該場次已經逾期,您無法預約!
+    //該場次已經額滿，您無法法預約!
+    //您的身份不是教師，無法法預約!
+    //活動場次錯誤，無法法預約!
+}
+
+//正確回慱
+[
+    {
+        "ScheduleId":"446a8061-7fc8-4a55-bb0e-c336f67564d6",
+        "ServiceTitle": "親子兒童行動悠遊學習",     //服務名稱
+        "ScheduleType": "水中生物",         //主題
+        "Title": "「人文社會」行動探索學習體驗營(適合國小四、五年級)",  //活動名稱        
+        "ScheduleOpenTime": "2018/10/23 10:00",//活動開始時間
+        "ScheduleCloseTime": "2018/10/23 12:00",    //活動結束時間   
+        "DeviceSetup":true,             //是否允許自備載具(true=是,false=否)
+        "DeviceCount":20,             //可預約載具數量
+        //需要同時call SchoolClass 帶入班級資訊
+        "SchoolClass":[  
+            {
+            "SchoolClassId":"1c8c431c-4ecf-413b-86d8-3e89ae9803ac",  //班級ID
+            "SchoolName": "大里國小",   //班級名稱
+            "SchoolCity": "臺中市",    //縣市
+            "SchoolDistrict": "西屯區",          //區域     
+            "SchoolName": "大里國小",
+            "Grade": "五年級",                  //年級
+            "TeacherTel": "0-27868000",     //聯絡電話
+            "TeacherEmail": "sand0124@gmail.com",   //E-mail
+            "TeacherCount": 3,        //教師人數
+            "StudentCount": 20,       //學生人數
+            }//,{} 代表第2筆以上之資料
+            "SchoolClassId": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac",
+            "SchoolCity": "臺中市",
+            "SchoolDistrict": "西屯區",
+            "SchoolName": "大里國小",
+            "SchoolCount": "AAA0001",
+            "SchoolClassName": "我們這一班",
+            "Grade": "五年級",
+            "TeacherTel": "0-27868000",
+            "TeachName": "李遠哲",
+            "TeacherEmail": "sand0124@gmail.com",
+            "TeacherCount": 3,
+            "StudentCount": 20,
+            "grouptCount": 3,    
+        ]
+    }
+]
+
+

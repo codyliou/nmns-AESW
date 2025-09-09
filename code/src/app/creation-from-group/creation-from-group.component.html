@@ -1,0 +1,133 @@
+<!-- Header -->
+<section class="banner">
+    <div class="longtitle">
+        <h4>跨服務下載學習進度</h4>
+    </div>
+</section>
+
+<section id="content">
+    <div class="container">
+
+        <!-- Breadcrumbs-->
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a accesskey="U" routerLink="/" title="主選單區" class="js-scroll-trigger">:::</a>
+            </li>
+            <li class="breadcrumb-item"><a routerLink="/" title="首頁"><i class="fas fa-home"></i></a></li>
+            <li class="breadcrumb-item"><a [routerLink]="isTeacher ? ['/teacher'] : ['/student']"
+                    [title]="isTeacher ? '老師專區' : '學生專區'">{{ isTeacher ? '老師專區' : '學生專區' }}</a></li>
+            <li class="breadcrumb-item"><a routerLink="/learning-progress/teacher" title="跨服務下載學習進度">跨服務下載學習進度</a></li>
+            <li class="breadcrumb-item active">分組紀錄</li>
+        </ol>
+
+        <div class="row">
+            <!-- 分組紀錄 -->
+            <div class="col-12 mt-5">
+                <h4 class="mb-5 text-center">分組紀錄</h4>
+                <div class="row mt-5">
+                    <div *ngIf="info" class="offset-md-1 col-md-7 col-12 text-center mb-5">
+                        <h5>{{ info.Schedule ? info.Schedule.Title : '' }}​</h5>
+                        <span class="text-secondary">{{ info.SchoolClass ? info.SchoolClass.SchoolName : '' }} {{
+                            info.SchoolClass ? info.SchoolClass.SchoolClassName : '' }}</span>
+                    </div>
+                    <div class="col-md-4 col-12 text-right mb-3">
+                        <a href="javascript:void(0)" (click)="print()" title="列印" class="btn btn-primary mx-3 mt-0">
+                            列印
+                        </a>
+                        <a href="javascript:void(0)" (click)="goBack()" title="回上頁" class="btn btn-primary mx-3 mt-0">
+                            <i class="fas fa-long-arrow-alt-left"></i> 回上頁
+                        </a>
+                    </div>
+                    <div class="col-12 text-center mb-3" *ngIf="isFromGroupRecord">
+                        <div class="row bg-info text-white py-2 px-4">
+                            <h5 class="col-12 text-left m-0">第{{ currentGroup }}組</h5>
+                        </div>
+                    </div>
+                </div>
+                <div *ngFor="let topic of topicList" class="row py-5 border-bottom">
+                    <ng-template [ngIf]="topicInfoList[topic] && topicInfoList[topic].IsCooperative">
+                        <h5 class="col-12 mt-3">{{ topicInfoList[topic].Title }}</h5>
+                        <div class="col-md-7 col-12 introduction" *ngIf="topicInfoList[topic]"
+                            [innerHtml]="topicInfoList[topic].Introduction"></div>
+                        <ng-container *ngFor="let cooperative of topicInfoList[topic].AllCooperatives">
+                            <div class="col-12 bg-white border mt-4 py-2">
+                                <h5>{{ cooperative.Title }}</h5>
+                            </div>
+                            <div *ngFor="let item of cooperative.Students" class="col-md-4 col-sm-6 col-12 mt-4">
+                                <h6 class="text-white p-2"
+                                    [ngClass]="{'bg-danger': !item.Complete, 'bg-primary': item.Complete }">{{ item.Name
+                                    }} <span class="small ml-5">({{ item.Complete ? '已作答' : '未作答' }})</span></h6>
+                                <img *ngIf="item.FileUrl && (item.TopicType === TOPIC_TYPE_PHOTO || item.TopicType === TOPIC_TYPE_IMAGE)"
+                                    [src]="item.FileUrl" alt="record_g-1" class="img-fluid">
+                                <video *ngIf="item.FileUrl && item.TopicType === TOPIC_TYPE_VIDEO" [src]="item.FileUrl"
+                                    class="img-fluid"></video>
+                                <span
+                                    *ngIf="(item.TopicType !== TOPIC_TYPE_PHOTO && item.TopicType !== TOPIC_TYPE_IMAGE && item.TopicType !== TOPIC_TYPE_VIDEO)">{{
+                                    item.Response }}</span>
+                            </div>
+                        </ng-container>
+                    </ng-template>
+                    <ng-template [ngIf]="topicInfoList[topic] && !topicInfoList[topic].IsCooperative">
+                        <h5 class="col-12 mt-3" *ngIf="topicInfoList[topic]">{{ topicInfoList[topic].Title }}</h5>
+                        <div class="col-md-7 col-12 introduction" *ngIf="topicInfoList[topic]"
+                            [innerHtml]="topicInfoList[topic].Introduction"></div>
+                        <div class="col-md-5 col-12 border rounded py-2 bg-white">
+                            <h6 class="text-primary" *ngIf="topicInfoList[topic].TopicType !=='群組題'">標準答案：</h6>
+                            <span *ngIf="topicInfoList[topic]" [innerHtml]="topicInfoList[topic].Answer"></span>
+                        </div>
+
+
+                        <div *ngFor="let item of data[topic]" class="col-md-4 col-sm-6 col-12 mt-4">
+                            <h6 class="text-white p-2"
+                                [ngClass]="{'bg-danger': !item.Complete, 'bg-primary': item.Complete }">{{ item.Name }}
+                                <span class="small ml-5">({{ item.Complete ? '已作答' : '未作答' }})</span>
+                            </h6>
+                            <img *ngIf="item.FileUrl && (item.TopicType === TOPIC_TYPE_PHOTO || item.TopicType === TOPIC_TYPE_IMAGE)"
+                                [src]="item.FileUrl" alt="record_g-1" class="img-fluid">
+                            <video *ngIf="item.FileUrl && item.TopicType === TOPIC_TYPE_VIDEO" [src]="item.FileUrl"
+                                class="img-fluid"></video>
+                            <span
+                                *ngIf="(item.TopicType !== TOPIC_TYPE_PHOTO && item.TopicType !== TOPIC_TYPE_IMAGE && item.TopicType !== TOPIC_TYPE_VIDEO)">{{
+                                item.Response }}</span>
+                        </div>
+                    </ng-template>
+
+                    <ng-container *ngIf="topicInfoList[topic]?.TopicType =='群組題'">
+                        <ng-container *ngFor="let subtopic of topicInfoList[topic].GroupTopic">
+                            <h5 class="col-12 mt-3">{{ subtopic.Title }}</h5>
+                            <div class="col-md-7 col-12 introduction"
+                                [innerHtml]="subtopic.Introduction ? subtopic.Introduction : ''"></div>
+                            <div class="col-md-5 col-12 border rounded py-2 bg-white">
+                                <h6 class="text-primary">標準答案：</h6>
+                                <span [innerHtml]="subtopic.Answer"></span>
+                            </div>
+
+                            <div *ngFor="let item of data[topic]" class="col-md-6 col-sm-6 col-12 mt-6">
+                                <div *ngFor="let groupTopic of item.GroupTopic" class="col-md-12 col-sm-12 col-12 mt-4">
+                                    <div *ngIf="groupTopic.TopicId == subtopic.TopicId">
+                                        <h6 class="text-white p-2"
+                                            [ngClass]="{'bg-danger': !groupTopic.Complete, 'bg-primary': groupTopic.Complete }">
+                                            {{ item.Name }}
+                                            <span class="small ml-5">({{ groupTopic.Complete ? '已作答' : '未作答' }})</span>
+                                        </h6>
+                                        <img *ngIf="groupTopic.FileUrl && (groupTopic.TopicType === TOPIC_TYPE_PHOTO || groupTopic.TopicType === TOPIC_TYPE_IMAGE)"
+                                            [src]="groupTopic.FileUrl" alt="record_g-1" class="img-fluid">
+                                        <video *ngIf="groupTopic.FileUrl && groupTopic.TopicType === TOPIC_TYPE_VIDEO"
+                                            [src]="groupTopic.FileUrl" class="img-fluid"></video>
+                                        <span
+                                            *ngIf="(groupTopic.TopicType !== TOPIC_TYPE_PHOTO && groupTopic.TopicType !== TOPIC_TYPE_IMAGE && groupTopic.TopicType !== TOPIC_TYPE_VIDEO)">{{
+                                            groupTopic.Response }}</span>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </ng-container>
+                    </ng-container>
+                </div>
+            </div>
+            <div class="col-12 text-center my-5">
+                <a href="javascript:void(0)" (click)="goBack()" title="回上頁" class="btn btn-primary mx-3 mt-0"><i
+                        class="fas fa-long-arrow-alt-left"></i> 回上頁</a>
+            </div>
+        </div>
+    </div>
+</section>

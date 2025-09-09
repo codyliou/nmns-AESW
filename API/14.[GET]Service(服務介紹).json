@@ -1,0 +1,40 @@
+//[GET/GetService/{ServiceId}]服務介紹(單筆資料)
+[
+  {
+    "ServiceId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+    "Title": "老師學生行動悠遊服務",
+    "ImageCover": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.jpg",
+    "Introduction": "來到館內，老師帶領學生觀看活動劇場動畫與平板設備介紹說明。後由導覽人員帶領開始參觀行程。",
+    "Image": [
+      {
+        "ImagePath": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.jpg",
+        "ImageDescription": "近二十年來，科學家在行星、衛星，和小天體的探索上，作出了突飛猛進的發展"
+      }, //,{} 代表第2筆以上之資料
+      {
+        "ImagePath": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.jpg",
+        "ImageDescription": "近二十年來，科學家在行星、衛星，和小天體的探索上，作出了突飛猛進的發展"
+      }
+    ],
+    "Video": {
+      "VideoPath": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.mp4",
+      "ImageDescription": "近二十年來，科學家在行星、衛星，和小天體的探索上，作出了突飛猛進的發展"
+    },
+	"Pdf":{
+	"PDFPath": "http://pscloud.nmns.edu.tw/dynamic.html?title=%E7%A7%91%E6%99%AE%E6%96%B0%E7%9F%A5&id=68858573-a303-40d3-a730-418480e84aa3.pdf",
+	}
+    "material": [
+      {
+        "materialId": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac",
+        "Title": "NASA製專屬影片加持《漫步太陽系》特展!即日起展至明年2/17！",
+        "ImageCover": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.jpg",
+        "Introduction": "近二十年來，科學家在行星、衛星，和小天體的探索上，作出了突飛猛進的發展，這些精彩新知卻還沒有完整地進入我們中小學的教科書中。為了讓社會大眾知道現今的科學家對於太陽系的認識，科博館即日起至108年2月17日(日)展出由科博館館長孫維新策劃的《漫步太陽系》特展，票價200元，歡迎踴躍參觀!",
+        "materialUrlLink": "http://pscloud.nmns.edu.tw/#/page/%E7%A7%91%E6%99%AE%E6%96%B0%E7%9F%A5/e75fbeb1-01fb-4ea8-a98e-deb8abe46c11",
+        "materialDownloadLink": "http://pscloud.nmns.edu.tw/dynamic.html?title=%E7%A7%91%E6%99%AE%E6%96%B0%E7%9F%A5&id=68858573-a303-40d3-a730-418480e84aa3",
+        "materialFormPDF": "http://pscloud.nmns.edu.tw/dynamic.html?title=%E7%A7%91%E6%99%AE%E6%96%B0%E7%9F%A5&id=68858573-a303-40d3-a730-418480e84aa3.pdf",
+        "materialToolsPDF": "http://pscloud.nmns.edu.tw/dynamic.html?title=%E7%A7%91%E6%99%AE%E6%96%B0%E7%9F%A5&id=68858573-a303-40d3-a730-418480e84aa3.pdf",
+        "materialManualPDF": "http://pscloud.nmns.edu.tw/dynamic.html?title=%E7%A7%91%E6%99%AE%E6%96%B0%E7%9F%A5&id=68858573-a303-40d3-a730-418480e84aa3.pdf"
+      } //,{} 代表第2筆以上之資料,
+    ]
+  }
+]
+//JSON產生時Image,material排序以【ModifyTime】最近及【CreateTime】為優先排序

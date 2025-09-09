@@ -1,0 +1,10 @@
+//[Post/Schedule/Cancel]活動取消
+{
+    "ticket":"ST-160-Adqdbrikc7RsdLqNThEa-oap01t", //User ticket Session
+    "ScheduleId": "446a8061-7fc8-4a55-bb0e-c336f67564d6"
+}
+//回慱
+{
+    "Success": true,  //回傳資訊(true=正確,false=錯誤)
+    "Message": "xxxxx"
+}

@@ -1,0 +1,189 @@
+<!-- Header -->
+<section class="banner">
+    <div>
+        <h4>我的科博行程</h4>
+    </div>
+</section>
+
+<section id="content">
+    <div class="container">
+
+        <!-- Breadcrumbs-->
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a accesskey="U" routerLink="/" title="主選單區" class="js-scroll-trigger">:::</a></li>
+            <li class="breadcrumb-item"><a routerLink="/" title="首頁"><i class="fas fa-home"></i></a></li>
+            <li class="breadcrumb-item"><a routerLink="/teacher" title="老師專區">老師專區</a></li>
+            <li class="breadcrumb-item"><a routerLink="/schedule" title="我的科博行程">我的科博行程</a></li>
+            <li class="breadcrumb-item active">分配題目</li>
+        </ol>
+
+        <!-- 我的科博行程 -->
+        <div class="row">
+            <div class="col-12 mt-5 text-center">
+                <h4 class="mb-5">我的科博行程</h4>
+                <h6 class="mt-5 text-left">行程名稱：{{ data.Schedule.Title }}</h6>
+                <h6 class="mb-3 text-left">班級名稱：{{ data.SchoolClass.SchoolClassName }}</h6>
+            </div>
+            <!-- Step1 -->
+            <div class="col-md-6">
+                <div class="bg-white my-2 p-4">
+                    <h6>Step1.請勾選下方要分派的題目，或可點選「快速分配」按鈕， 將所有題目分配給所有組別。</h6>
+                    <div class="row">
+                        <div class="col-4 text-center">
+                            <a href="javascript:void(0)" title="全選題目" class="btn btn-primary btn-sm px-3 my-3" (click)="selectAllTopics()">
+                                <i class="far fa-check-square"></i> 全選題目
+                            </a>
+                        </div>
+                        <div class="col-4 text-center">
+                            <a href="javascript:void(0)" title="全選班級" class="btn btn-primary btn-sm px-3 my-3" (click)="cancelAllTopics()">
+                                <i class="far fa-square"></i> 取消全選
+                            </a>
+                        </div>
+                        <div class="col-4 text-center">
+                            <a href="javascript:void(0)" (click)="assignAllTopics()" title="快速分配" class="btn btn-warning btn-sm px-3 my-3">
+                                快速分配 <i class="fas fa-long-arrow-alt-right"></i>
+                            </a>
+                        </div>
+                        <table class="col-12 table table-hover border-bottom mt-3">
+                            <thead>
+                                <tr class="bg-secondary text-white">
+                                    <th id="select">選取</th>
+                                    <th id="topic">題目</th>
+                                    <th id="class">答題方式</th>
+                                </tr>
+                            </thead>
+                            <tbody align="center">
+                                <tr *ngFor="let item of data.Schedule.Topic">
+                                    <td headers="select" class="p-0">
+                                        <div class="custom-control custom-checkbox">
+                                            <input type="checkbox" class="custom-control-input" [attr.id]="'topic_' + item.TopicId" [(ngModel)]="item.Checked" >
+                                            <label class="custom-control-label" [attr.for]="'topic_' + item.TopicId"></label>
+                                        </div>
+                                    </td>
+                                    <td headers="topic" align="left">
+                                        <a href="javascript:void(0)" (click)="goTopic(item)" title="題目預覽" target="_new">
+                                            {{ item.Title }}
+                                        </a>
+                                    </td>
+                                    <td headers="class">{{ item.TopicType }}</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+            <!-- Step2 -->
+            <div class="col-md-6">
+                <div class="bg-white my-2 p-4">
+                    <h6>Step2.請勾選組別後，點選「分配題目」按鈕，分派完成後請點選 下方「分配完成」儲存結果。</h6>
+                    <div class="row">
+                        <div class="col-4 text-center">
+                            <a href="javascript:void(0)" title="全選組別" class="btn btn-primary btn-sm px-3 my-3" (click)="selectAllGroups()">
+                                <i class="far fa-check-square"></i> 全選組別
+                            </a>
+                        </div>
+                        <div class="col-4 text-center">
+                            <a href="javascript:void(0)" title="取消全選" class="btn btn-primary btn-sm px-3 my-3" (click)="cancelAllGroups()">
+                                <i class="far fa-square"></i> 取消全選
+                            </a>
+                        </div>
+                        <div class="col-4 text-center">
+                            <a href="javascript:void(0)" (click)="assignTopics()" title="分配題目" class="btn btn-danger btn-sm px-3 my-3">
+                                分配題目 <i class="fas fa-long-arrow-alt-down"></i>
+                            </a>
+                        </div>
+                        <div class="col-12" id="accordion">
+                            <div class="card" *ngFor="let item of data.Distribution">
+                                <div class="card-header bg-sky" [attr.id]="'heading' + item.GroupNumber">
+                                    <h5 class="mb-0">
+                                        <div class="custom-control custom-checkbox d-inline">
+                                            <input type="checkbox" class="custom-control-input" [attr.id]="'team_' + item.GroupNumber" [(ngModel)]="item.Checked">
+                                            <label class="custom-control-label" [attr.for]="'team_' + item.GroupNumber">&nbsp;</label>
+                                        </div>
+                                        <button class="btn btn-link text-dark d-inline" data-toggle="collapse" [attr.data-target]="'#collapse_' + item.GroupNumber" [attr.aria-expanded]="item.IsOpen" [attr.aria-controls]="'collapse_' + item.GroupNumber">
+                                            <h5>
+                                                第{{ item.GroupNumber }}組<i class="fas fa-chevron-circle-left ml-5"></i>
+                                            </h5>
+                                        </button>
+                                    </h5>
+                                </div>
+                                <div [attr.id]="'collapse_' + item.GroupNumber" class="collapse" [attr.aria-labelledby]="'heading' + item.GroupNumber">
+                                    <ul class="list-group topic" cdkDropList (cdkDropListDropped)="dropTopic($event, item.Topic)" >
+                                        <li class="list-group-item" cdkDrag *ngFor="let topic of item.Topic">
+                                            <div class="custom-placeholder" *cdkDragPlaceholder></div>
+                                            <div class="row">
+                                                <div class="col-1">
+                                                    <a *ngIf="topic.Cooperative && topic.Cooperative.length > 0"
+                                                        class="text-white"
+                                                        data-toggle="collapse"
+                                                        [attr.href]="'#subtopic_' + topic.TopicId + item.GroupNumber"
+                                                        role="button"
+                                                        aria-expanded="false"
+                                                        [attr.aria-controls]="'subtopic_' + topic.TopicId + item.GroupNumber">
+                                                        <i class="fas fa-chevron-circle-right"></i>
+                                                    </a>
+                                                </div>
+                                                <div class="col-7 col-md-8">
+                                                    {{ topic.Title }}
+                                                    <span *ngIf="topic.Cooperative && topic.Cooperative.length > 0 && !isDistributed(topic)" class="text-danger d-block d-md-inline ml-4 small blink">尚未分配學生</span>
+                                                </div>
+                                                <div class="col-1" cdkDragHandle>
+                                                    <i class="fas fa-exchange-alt fa-rotate-90 text-white"></i>
+                                                </div>
+                                                <div class="col-1">
+                                                    <a href="javascript:void(0)" (click)="cancelTopic(item.Topic, topic)" class="btn btn-danger btn-sm">
+                                                        <i class="fas fa-trash-alt"></i>
+                                                    </a>
+                                                </div>
+                                            </div>
+                                            <div *ngIf="topic.Cooperative && topic.Cooperative.length > 0" class="collapse" [attr.id]="'subtopic_' + topic.TopicId + item.GroupNumber">
+                                                <ul class="list-group subtopic">
+                                                    <li *ngFor="let innerTopic of topic.Cooperative" class="list-group-item subtopic pb-0">
+                                                        <div class="form-group row">
+                                                            <label class="col-md-6 col-form-label">{{ innerTopic.Title }}</label>
+                                                            <div class="col-md-6 my-1">
+                                                                <select class="form-control form-control-sm" [(ngModel)]="innerTopic.sysid">
+                                                                    <option [ngValue]="undefined">--分配學生--</option>
+                                                                    <option *ngFor="let student of students[''+item.GroupNumber]" [ngValue]="student.sysid">{{ student.Name }}</option>
+                                                                </select>
+                                                            </div>
+                                                        </div>
+                                                    </li>
+                                                </ul>
+                                            </div>
+                                            <!-- 群組題 -->
+                                            <!-- <div *ngIf="topic.TopicType === TOPIC_TYPE.GROUP" class="collapse" id="subtopic2">
+                                                <ul class="list-group subtopic">
+                                                    <li class="list-group-item subtopic" *ngFor="topic.Cooperative">大理岩</li>
+                                                </ul>
+                                            </div> -->
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 text-center my-5">
+                <a href="javascript:history.back()" title="返回" class="btn btn-secondary px-4 mx-md-3 mx-1">返回</a>
+                <a href="javascript:void(0)" (click)="resetDistribution()" title="重新分配" class="btn btn-outline-secondary px-3 mx-md-3 mx-1">重新分配</a>
+                <a href="javascript:void(0)" (click)="distribute()" title="分配完成" class="btn btn-danger px-3 mx-md-3 mx-1">分配完成</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="modal fade" id="distributeResult" tabindex="-1" role="dialog" aria-labelledby="distributeResultTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+            <div class="modal-body text-center mt-5">
+                <h5 class="text-danger">更新失敗</h5>
+                {{ distributeResult }}
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary mx-2" data-dismiss="modal">確定</button>
+            </div>
+        </div>
+    </div>
+</div>

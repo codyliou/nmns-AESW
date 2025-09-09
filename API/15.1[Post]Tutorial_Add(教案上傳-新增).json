@@ -1,0 +1,15 @@
+//[Post/Tutorial/Add]教案上傳-新增/修改
+{
+    "ticket":"ST-160-Adqdbrikc7RsdLqNThEa-oap01t", //User ticket Session
+    "ServiceId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+    "TutorialType": "教案分享",
+    "Title": "「探索植物」行動探索學習體驗營(適合國小五年級)",
+    "SchoolName": "台中大里國小",
+    "Grade": "五年級",    
+    "TutorialPdf": "a773d4ef-8516-4daf-94d5-e180bd5d9814.pdf"
+}
+//回傳
+{
+    "Success": true,  //回傳資訊(true=正確,false=錯誤)
+    "Message": "xxxxx"
+}

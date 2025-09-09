@@ -1,0 +1,61 @@
+<!-- Header -->
+<section class="banner">
+    <div class="longtitle">
+        <h4>跨服務下載學習進度</h4>
+    </div>
+</section>
+
+<section id="content">
+    <div class="container">
+
+        <!-- Breadcrumbs-->
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a accesskey="U" routerLink="/" title="主選單區" class="js-scroll-trigger">:::</a></li>
+            <li class="breadcrumb-item"><a routerLink="/" title="首頁"><i class="fas fa-home"></i></a></li>
+            <li class="breadcrumb-item"><a routerLink="/teacher" title="老師專區">老師專區</a></li>
+            <li class="breadcrumb-item"><a routerLink="/learning-progress/teacher" title="跨服務下載學習進度">跨服務下載學習進度</a></li>
+            <li class="breadcrumb-item active">分組紀錄</li>
+        </ol>
+
+        <div class="row">
+            <!-- 分組紀錄 -->
+            <div class="col-12 mt-5">
+                <h4 class="mb-5 text-center">分組紀錄</h4>
+                <div class="row mt-5">
+                  <div class="offset-md-2 col-md-8 col-12 text-center mb-5">
+                      <h5>「水中生物」主題探索活動紀錄​</h5>
+                        <span class="text-secondary">安順國小 四年五班</span>
+                    </div>
+                    <div class="col-md-2 col-12 text-right mb-3"><a [routerLink]="['/group-record', 'group', currentServiceId, currentSchoolClassId, currentScheduleId]" title="回上頁" class="btn btn-secondary mx-3 mt-0"><i class="fas fa-long-arrow-alt-left"></i> 回上頁</a></div>
+                    <div class="col-12 text-center mb-3">
+                        <div class="row bg-info text-white py-2 px-4">
+                            <h5 class="col-6 text-left m-0">第{{ currentGroupCount }}組</h5>
+                            <div class="col-6 text-right">
+                                <a [routerLink]="['/create', 'group', currentServiceId, currentSchoolClassId, currentScheduleId, currentGroupCount]" title="全部檢視" class="btn btn-info btn-xs px-3"><i class="fas fa-eye"></i> 全部檢視</a>
+                            </div>
+                        </div>
+                    </div>
+                    <ul *ngIf="data && data.length > 0" class="col-12 list-unstyled">
+                        <li *ngFor="let item of data[0].Topic" class="row py-2 border-bottom">
+                            <div class="col-8">{{ item.Title }}</div>
+                            <div class="col-4 text-right">
+                                <a [routerLink]="['/create', 'group', currentServiceId, currentSchoolClassId, currentScheduleId, currentGroupCount, item.TopicId]" title="查詢進度" class="btn btn-danger btn-sm">
+                                    查詢進度
+                                </a>
+                            </div>
+                            <ng-container *ngIf="item.TopicType === '群組題'">
+                                <ng-container *ngFor="let subItem of item.GroupTopic">
+                                    <div class="col-8">----{{ subItem.Title }}</div>     
+                                </ng-container>
+                            </ng-container>
+                        </li>
+                    </ul>
+                    <hr>
+                    <div class="col-12 text-center my-5">
+                        <a [routerLink]="['/group-record', 'group', currentServiceId, currentSchoolClassId, currentScheduleId]" title="回上頁" class="btn btn-secondary mx-3 mt-0"><i class="fas fa-long-arrow-alt-left"></i> 回上頁</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

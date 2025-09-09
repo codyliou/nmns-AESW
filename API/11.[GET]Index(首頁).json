@@ -1,0 +1,66 @@
+//[GET/Index]首頁
+{  
+  "Banner":[
+    {
+    "BannerId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+    "Title": "學校師生悠遊學習計畫",
+    "ImageCover": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.jpg",
+    "ServiceInfo": "師生誇服務整合入口網"
+    }//,{} 代表第2筆以上之資料
+  ],
+  "News":[
+    {
+      "NewsId":"1c8c431c-4ecf-413b-86d8-3e89ae9803ac",
+      "Title": "NASA製專屬影片加持《漫步太陽系》特展!即日起展至明年2/17！",
+      "ImageCover": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.jpg",
+      "Introduction": "近二十年來，科學家在行星、衛星，和小天體的探索上，作出了突飛猛進的發展，這些精彩新知卻還沒有完整地進入我們中小學的教科書中。為了讓社會大眾知道現今的科學家對於太陽系的認識，科博館即日起至108年2月17日(日)展出由科博館館長孫維新策劃的《漫步太陽系》特展，票價200元，歡迎踴躍參觀!",
+      "CreateTime": "2018/04/19"
+    }//,{} 代表第2筆以上之資料,News在Index只丟前3筆資料
+  ],
+  "Video":[
+    {
+      "VideoId":"1c8c431c-4ecf-413b-86d8-3e89ae9803ac",
+      "Title": "NASA製專屬影片加持《漫步太陽系》特展!即日起展至明年2/17！",
+      "ImageCover": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.jpg",
+      "VideoUrlLink": "https://www.youtube.com/watch?v=wg3R5LdQ56k"
+    }
+  ],
+  "Service":[
+    {
+      "ServiceId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+      "Title": "科普與人文 教育入口網",
+      "ImageCover": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.jpg",
+      "Introduction": "來到館內，老師帶領學生觀看活動劇場動畫與平板設備介紹說明。後由導覽人員帶領開始參觀行程。"
+    }//,{} 代表第2筆以上之資料,
+  ],
+  "Statistics":[
+    {
+      //後台需依優先方式排序丟出
+      "School":[{"SchoolName":"安順國小","SchoolCount":"10000"},
+        {"SchoolName":"同安國小","SchoolCount":"10000"},
+        {"SchoolName":"成功國小","SchoolCount":"10000"},
+        {"SchoolName":"幸福國小","SchoolCount":"10000"},
+        {"SchoolName":"蘭雅國小","SchoolCount":"10000"}],
+      "Teacher":[{"TeacherName":"王Ｏ順","TeacherCount":"10000"},
+        {"TeacherName":"李Ｏ華","TeacherCount":"10000"},
+        {"TeacherName":"許Ｏ卿","TeacherCount":"10000"},
+        {"TeacherName":"張Ｏ福","TeacherCount":"10000"},
+        {"TeacherName":"林Ｏ強","TeacherCount":"10000"}],
+      "Student":[{"StudentName":"王Ｏ丁","StudentCount":"10000"},
+        {"StudentName":"楊Ｏ恩","StudentCount":"10000"},
+        {"StudentName":"黃Ｏ","StudentCount":"10000"},
+        {"StudentName":"莊Ｏ軒","StudentCount":"10000"},
+        {"StudentName":"鄭Ｏ文","StudentCount":"10000"}]
+    }
+  ],
+  "LearningLink":[
+    {
+      "LearningLinkId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+      "Title": "臺灣角金龜",
+      "ImageCover": "http://pscloud.nmns.edu.tw/uploads/20160325/b48f4bb4-c17e-4ba2-9aec-59c37d7868fe.jpg",
+      "LearningUrlLink": "http://pscloud.nmns.edu.tw/#/page/%E7%A7%91%E6%99%AE%E6%96%B0%E7%9F%A5/e75fbeb1-01fb-4ea8-a98e-deb8abe46c11"
+    }//,{} 代表第2筆以上之資料,
+  ]
+}
+
+//JSON產生時排序以【ModifyTime】最近及【CreateTime】為優先排序,需濾掉狀態為【關閉】的資料

@@ -1,0 +1,161 @@
+<!-- Header -->
+<section class="banner">
+    <div>
+        <h4>我的科博行程</h4>
+    </div>
+</section>
+
+<section id="content">
+    <div class="container">
+
+        <!-- Breadcrumbs-->
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a accesskey="U" routerLink="/" title="主選單區" class="js-scroll-trigger">:::</a>
+            </li>
+            <li class="breadcrumb-item"><a routerLink="/" title="首頁"><i class="fas fa-home"></i></a></li>
+            <li class="breadcrumb-item"><a routerLink="/teacher" title="老師專區">老師專區</a></li>
+            <li class="breadcrumb-item active"><a routerLink="/schedule" title="我的科博行程">我的科博行程</a></li>
+            <li class="breadcrumb-item active">線上預約</li>
+        </ol>
+
+        <div *ngIf="isReady && isBlackList" class="row">
+            <div class="col-12 my-5 text-center">
+                <h4 class="mb-5">線上預約</h4>
+            </div>
+            <hr>
+            <div class="col-12 my-5 text-center">
+                <h5 class="text-center text-secondary">很抱歉，您已被列入黑名單!</h5>
+                <h6 class="text-center text-secondary">因您違反本服務預約規範已滿3次，故暫停您的預約權限1年</h6>
+                <!--<span *ngFor="let item of blackListInfo.BlackListInfo">
+                    <span [innerHtml]="item.BlackInfo"></span>
+                </span>-->
+                <h6 class="text-center text-secondary">自{{ blackListInfo.BlackListCloseTime }}起可再次啓用。</h6>
+                <h6 class="text-center text-secondary">如您有任何問題，請洽網站管理人</h6>
+                <h6 class="text-center text-secondary">陳小姐 / <a
+                        href="s9671039@mail.nmns.edu.tw">s9671039@mail.nmns.edu.tw</a> / 04-23226940#733</h6>
+            </div>
+        </div>
+
+        <div *ngIf="isReady && !isBlackList; else onReady" class="row">
+            <!-- 我的科博行程 -->
+            <div class="col-12 my-5 text-center">
+                <h4 class="mb-5">線上預約</h4>
+                <div class="text-center my-5">
+                    <span class="btn step mx-3 my-1">1.預約行程</span>
+                    <span class="btn step active mx-3 my-1">2.選擇日期</span>
+                    <span class="btn step mx-3 my-1">3.行程介紹</span>
+                    <span class="btn step mx-3 my-1">4.選擇班級</span>
+                    <span class="btn step mx-3 my-1">5.完成預約</span>
+                </div>
+                <h5 class="text-center text-secondary">{{ schedule.Title }}</h5>
+                <hr>
+                <div class="col-12 sm-small">
+                    <ul class="nav nav-tabs" id="myTab">
+                        <li class="nav-item sm-mb-2" *ngFor="let item of tabs">
+                            <a class="nav-link"
+                                [ngClass]="{ 'active': item.ServiceId === (_sub.currentTab | async)?.ServiceId }"
+                                href="javascript:void(0)" (click)="handleTabChange(item)" aria-controls="parent-child"
+                                aria-selected="true">
+                                {{ item.ServiceTitle }}
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="my-3 text-left">
+                    <h6 class="mr-2 d-inline">服務主題：</h6>
+                    <div class="custom-control custom-checkbox custom-control-inline">
+                        <input type="checkbox" class="custom-control-input" id="allScheduleType"
+                            [checked]="(_sub.currentEvent | async)?.ScheduleType === undefined"
+                            (change)="_sub.currentEvent.next({})">
+                        <label class="custom-control-label" for="allScheduleType">全部</label>
+                    </div>
+                    <div *ngFor="let item of _sub.allEventRadioBox | async; let index = index;"
+                        class="custom-control custom-checkbox custom-control-inline">
+                        <input type="checkbox" class="custom-control-input" id="filter{{ index }}"
+                            [checked]="item.ScheduleType === (_sub.currentEvent | async)?.ScheduleType"
+                            (change)="_sub.currentEvent.next(item)">
+                        <label class="custom-control-label" for="filter{{ index }}">{{ item.ScheduleType }}</label>
+                    </div>
+                </div>
+                <hr>
+                <div class="row text-center">
+                    <div class="col-md-4">
+                        <div class="btn-group">
+                            <div class="btn btn-primary" mwlCalendarPreviousView [view]="view" [(viewDate)]="viewDate"
+                                (viewDateChange)="handleViewDateChange(false)">
+                                上個月
+                            </div>
+                            <div class="btn btn-outline-primary" mwlCalendarToday [(viewDate)]="viewDate"
+                                (viewDateChange)="handleViewDateChange(false)">
+                                今日
+                            </div>
+                            <div class="btn btn-primary" mwlCalendarNextView [view]="view" [(viewDate)]="viewDate"
+                                (viewDateChange)="handleViewDateChange(false)">
+                                下個月
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mt-3">
+                        <h3>{{ viewDate | calendarDate:(view + 'ViewTitle'):'en' }}</h3>
+                    </div>
+                </div>
+                <div class="text-center my-3 small">
+                    <i class="fas fa-circle fa-sm text-primary"></i> = 可預約　　<i class="fas fa-circle fa-sm"
+                        style="color: #fa7889"></i> = 不可預約
+                </div>
+                <mwl-calendar-month-view [viewDate]="viewDate" [events]="events" [refresh]="refresh"
+                    [activeDayIsOpen]="activeDayIsOpen" (dayClicked)="dayClicked($event.day)"
+                    [cellTemplate]="customCellTemplate" (eventClicked)="handleEvent('Clicked', $event.event)">
+                </mwl-calendar-month-view>
+                <ng-template #customCellTemplate let-day="day" let-openDay="openDay" let-locale="locale"
+                    let-tooltipPlacement="tooltipPlacement" let-highlightDay="highlightDay"
+                    let-unhighlightDay="unhighlightDay" let-eventClicked="eventClicked"
+                    let-tooltipTemplate="tooltipTemplate" let-tooltipAppendToBody="tooltipAppendToBody">
+                    <div class="cal-cell-top">
+                        <span *ngIf="day.events.length > 0" [ngStyle]="getCalDayStyle(day.events)"
+                            class="cal-day-badge ng-star-inserted">
+                            {{ day.events.length }}場活動
+                        </span>
+                        <span class="cal-day-number">
+                            {{ day.date | calendarDate:'monthViewDayNumber':locale }}
+                        </span>
+                    </div>
+                    <div class="cal-events" *ngIf="day.events.length > 0">
+                        <div class="cal-event" *ngFor="let event of day.events; trackBy:trackByEventId"
+                            [style.backgroundColor]="event.color?.primary" [ngClass]="event?.cssClass"
+                            (mouseenter)="highlightDay.emit({event: event})"
+                            (mouseleave)="unhighlightDay.emit({event: event})"
+                            [mwlCalendarTooltip]="event.title | calendarEventTitle:'monthTooltip':event"
+                            [tooltipPlacement]="tooltipPlacement" [tooltipEvent]="event"
+                            [tooltipTemplate]="tooltipTemplate" [tooltipAppendToBody]="tooltipAppendToBody" mwlDraggable
+                            [class.cal-draggable]="event.draggable" dragActiveClass="cal-drag-active"
+                            [dropData]="{event: event, draggedFrom: day}"
+                            [dragAxis]="{x: event.draggable, y: event.draggable}"
+                            (mwlClick)="eventClicked.emit({ event: event })">
+                        </div>
+                    </div>
+                </ng-template>
+                <div class="my-3 text-left row px-3">
+                    <h6 class="col-12">活動列表：</h6>
+                    <!--{{_sub.allEventList.value | json}}-->
+                    <ng-template ngFor let-item [ngForOf]="_sub.allEventList | async">
+                        <div class="col-md-6 border-bottom">{{ item.Title }}</div>
+                        <div class="col-md-6 border-bottom small">
+                            可預約時間：{{ item.ReservationOpenTime }}~{{ item.ReservationCloseTime }}</div>
+                    </ng-template>
+                </div>
+                <hr>
+                <div class="text-center my-5">
+                    <a routerLink="/schedule" title="重選課程" class="btn btn-outline-secondary px-3">
+                        <i class="fas fa-long-arrow-alt-left"></i> 重選課程
+                    </a>
+                </div>
+            </div>
+        </div>
+        <ng-template #onReady>
+          <div class="col-12 my-5 text-center">
+            <h5 class="text-center text-secondary">很抱歉，目前無可預約活動，敬請期待！</h5>
+        </div>
+        </ng-template>
+    </div>
+</section>

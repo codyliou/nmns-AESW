@@ -1,0 +1,81 @@
+<!-- Header -->
+<section class="banner">
+    <div>
+        <h4>班級管理</h4>
+    </div>
+</section>
+
+<section id="content">
+    <div class="container">
+
+        <!-- Breadcrumbs-->
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a accesskey="U" routerLink="/" title="主選單區" class="js-scroll-trigger">:::</a>
+            </li>
+            <li class="breadcrumb-item"><a routerLink="/" title="首頁"><i class="fas fa-home"></i></a></li>
+            <li class="breadcrumb-item"><a routerLink="/teacher" title="老師專區">老師專區</a></li>
+            <li class="breadcrumb-item"><a routerLink="/schedule" title="我的科博行程">我的科博行程</a></li>
+            <li class="breadcrumb-item active">班級管理</li>
+        </ol>
+
+        <div class="row">
+            <!-- 班級管理 -->
+            <div class="col-12 my-5 text-center">
+                <h4>班級管理</h4>
+            </div>
+            <div class="col-12 mb-5 text-left">
+                <table class="table table-hover table-stack bg-white" border="0" cellpadding="0" cellspacing="0">
+                    <thead>
+                        <tr class="bg-secondary text-light">
+                            <th>姓名</th>
+                            <th>身分證字號</th>
+                            <th>E-mail</th>
+                            <th>會員ID</th>
+                            <th>會員密碼</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <ng-template ngFor let-item [ngForOf]="data">
+                            <tr [ngClass]="{ 'table-danger': !item.isSuccess,'table-success': item.isSuccess }">
+                                <td data-th="姓名">
+                                    <i *ngIf="item.isSuccess" class="fas fa-check-circle text-success mr-2"></i>
+                                    <i *ngIf="!item.isSuccess" class="fas fa-times-circle text-danger mr-2"></i>
+                                    {{ item.name }}
+                                </td>
+                                <td data-th="身分證字號">{{ item.idNumber }}</td>
+                                <td data-th="E-mail">{{ item.email }}</td>
+                                <td data-th="會員ID">{{ item.username }}</td>
+                                <td data-th="會員密碼">{{ item.password }}</td>
+                            </tr>
+                            <ng-container *ngIf="!item.isSuccess">
+                                <tr class="table-danger">
+                                    <td colspan="5" class="small py-1">
+                                        <small>上傳結果：{{ item.resultMessage }}</small>
+                                    </td>
+                                </tr>
+                            </ng-container>
+                            <ng-container *ngIf="item.isSuccess">
+                                <tr class="table-success">
+                                    <td colspan="5" class="small py-1">
+                                        <small>上傳結果：上傳成功。</small>
+                                    </td>
+                                </tr>
+                            </ng-container>
+                        </ng-template>
+
+                    </tbody>
+                </table>
+                <span class="ml-3 d-block small text-secondary">1. 1. 當上傳結果顯示「建立失敗，已有帳號」，表示該名使用者已有本館會員帳號，請至會員中心查詢帳號及密碼；如該名使用者未出現在班級分組名單內，請參考「
+                  <a href="https://smartlearning.nmns.edu.tw/assets/document/%E5%80%8B%E4%BA%BA%E5%8A%A0%E5%85%A5%E7%8F%AD%E7%B4%9A%E6%93%8D%E4%BD%9C%E8%AA%AA%E6%98%8E.pdf">個人加入班級操作說明</a>」。
+                  </span>
+                <span class="ml-3 d-block small text-secondary">2. 當上傳結果僅顯示「上傳失敗」，請與本網站管理人聯繫：04-23226940#733。</span>
+
+                <hr>
+
+                <div class="col-12 text-center mt-2">
+                    <a routerLink="/class-list" title="返回" class="btn btn-secondary px-4 mx-2">返回</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

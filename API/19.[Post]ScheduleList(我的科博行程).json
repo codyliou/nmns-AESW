@@ -1,0 +1,61 @@
+//[Post/ScheduleList]我的科博行程
+{
+    "ticket":"ST-160-Adqdbrikc7RsdLqNThEa-oap01t", //User ticket Session
+}
+//正確回慱
+[
+    {
+        "Schedule": [  //該教師預訂的活動
+            {
+                "ServiceId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+                "ServiceTitle": "親子兒童行動悠遊學習",     //服務名稱
+                "ScheduleId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+                "ScheduleOpenTime": "2018/10/23 10:00",
+                "ScheduleCloseTime": "2018/10/23 12:00",
+                "TimeSlotType": "上午",
+                "Title": "「人文社會」行動探索學習體驗營(適合國小四、五年級)",
+                "Itinerary": "自由行程",
+                "ScheduleType": "水中生物",
+                "DeviceType": "手機",
+                "RentDevice": 20, //此為該場次活動的設備預訂之租借數量
+                "ScheduleStatus":true,            //活動是否已取消 (true=已取消,false=未取消)
+                "SchoolClassStatus":true,            //代表活動分組是否有分配 (true=己分配,false=未分配)
+                "TopicStatus":true,            //代表分配題目是否有分配 (true=己分配,false=未分配)
+                "CooperativeStatus": true,     //代表有共學題未進行分配 (true=己分配,false=未分配)
+                "SchoolClass":{
+                    "SchoolClassId": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac",
+                    "SchoolClassName": "我們這一班"
+                },
+                "LearningForm": {
+                    "LearningFormId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+                    "LearningFormPdf": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.pdf"
+                }
+            } //,{}代表第2筆以上之資料
+        ]
+    }
+    {
+        "ScheduleClose":[  //該教師的歷史活動行程
+            
+            {
+                "ScheduleId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+                "ServiceTitle": "親子兒童行動悠遊學習",     //服務名稱
+                "ScheduleOpenTime": "2018/10/23 10:00",
+                "ScheduleCloseTime": "2018/10/23 12:00",
+                "TimeSlotType": "上午",
+                "Title": "「人文社會」行動探索學習體驗營(適合國小四、五年級)",
+                "Itinerary": "自由行程",
+                "ScheduleType": "水中生物",
+                "DeviceType": "手機",
+                "RentDevice": 20, //此為該場次活動的設備預訂之租借數量
+                "SchoolClass":{
+                    "SchoolClassId": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac",
+                    "SchoolClassName": "我們這一班",
+                },
+                "LearningForm": {
+                    "LearningFormId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+                    "LearningFormPdf": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.pdf",
+                }
+            } //,{} 代表第2筆以上之資料
+        ]
+    }
+]

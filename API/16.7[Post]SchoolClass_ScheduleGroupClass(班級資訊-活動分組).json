@@ -1,0 +1,38 @@
+//[Post/SchoolClassScheduleGroupClass]班級資訊-活動行程裡的學生分組及學生名單
+{
+    "ticket": "ST-160-Adqdbrikc7RsdLqNThEa-oap01t", //User ticket Session
+    "SchoolClassId": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac",
+    "ScheduleId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",   //活動ID,代表建立於讓活動的班級分配
+    "GrouptCount": 3  //班級分組數量,預設0為未分組
+}
+//回傳班級資訊(帶入該老師的資料)
+[
+    {
+        "SchoolClassId": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac",
+        "SchoolName": "大里國小",        
+        "SchoolClassName": "我們這一班",
+        "Grade": "五年級",
+        "TeacherTel": "02-27868000",
+        "GrouptCount": 3,  //班級分組數量
+        "Studentgroup": [
+            {
+                "sysid": "775F0842222584D8E050A8C048170D75",
+                "Name": "王小無",
+                "GroupCount": null, //代表未分組
+                "CaptainStudent": null
+            }, //,{} 代表第2筆以上之資料    
+            {
+                "sysid": "775F0842222584D8E050A8C048170D75",
+                "Name": "王小一",
+                "GroupCount": 1,
+                "CaptainStudent": null
+            },
+            {
+                "sysid": "775F0842222584D8E050A8C048170D75",
+                "Name": "王小二",
+                "GroupCount": 1,
+                "CaptainStudent": 1
+            }
+        ]
+    }
+]

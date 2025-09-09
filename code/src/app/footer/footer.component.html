@@ -1,0 +1,39 @@
+<div class="col-12 py-5" id="footer">
+    <div class="sns text-center mb-3">
+        <a [href]="facebookLink" title="Facebook" target="_blank" class="mx-2"><i class="fab fa-facebook-f fa-2x"></i></a>
+        <!-- <a href="https://www.youtube.com/" title="youtube" target="_blank" class="mx-2"><i class="fab fa-youtube fa-2x"></i></a>
+        <a href="https://www.instagram.com/" title="instagram" target="_blank" class="mx-2"><i class="fab fa-instagram fa-2x"></i></a> -->
+    </div>
+    <div class="container">
+        <div class="row">
+            <a href="http://www.nmns.edu.tw/" title="國立自然科學博物館" target="_blank" class="col-md-3 col-12 text-center px-3 mb-3">
+                <img src="./assets/img/nmons.png" alt="國立自然科學博物館" class="img-fluid">
+            </a>
+            <ul class="sitemap col-md-7 small">
+                <li><a routerLink="/#news" title="最新消息" class="js-scroll-trigger text-dark">最新消息</a></li>
+                <li><a routerLink="/#service" title="服務介紹" class="js-scroll-trigger text-dark">服務介紹</a></li>
+                <li>
+                    <a href="javascript:void(0)" (click)="navigateToReservation()" title="線上預約" class="text-dark">線上預約</a>
+                </li>
+                <li><a routerLink="/learning-outcomes" title="成果分享" class="text-dark">成果分享</a></li>
+                <!--<li><a [href]="smartUrl" title="個人化智慧博物館" class="text-dark">個人化智慧博物館</a></li>-->
+                <li><a routerLink="/#link" title="延伸學習" class="js-scroll-trigger text-dark">延伸學習</a></li>
+            </ul>
+            <!--            <a href="https://www.handicap-free.nat.gov.tw/" title="無障礙2.0標章 A級" target="_blank" class="offset-md-0 col-md-2 offset-3 col-6 px-3 mb-3">
+                <img src="./assets/img/Accessibility2.0.jpg" alt="無障礙2.0標章 A級" class="img-fluid">
+            </a>
+            -->
+
+            <div class="offset-md-4 col-md-4 col-12 small">
+                本網站的快速鍵﹝Accesskey﹞設定如下：<br> Alt+U：主選單區，此區塊列有本網站的主要連結選單。
+                <br> Alt+C：內容區，此區塊呈現各網頁的網頁內容資訊。
+                <br> Alt+B：其他相關聯絡訊息，位於本站最下方。
+            </div>
+            <div class="col-12 copyright">
+                <a accesskey="U" href="#page-top" title="主選單區" class="js-scroll-trigger text-transparent">:::</a>
+                <a accesskey="C" href="#content" title="內容區" class="js-scroll-trigger text-transparent">:::</a>
+                <a accesskey="B" href="#footer" title="其他相關聯絡訊息" class="js-scroll-trigger text-transparent">:::</a><br> 數位典藏國家型科技計畫 ∕ 國立自然科學博物館 版權所有 <br> Copyright© 2018 Digital Archives Program. / National Museum of Natural Science. All rights Reserved.
+            </div>
+        </div>
+    </div>
+</div>

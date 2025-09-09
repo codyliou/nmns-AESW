@@ -1,0 +1,25 @@
+[mwldraggable] {
+    cursor: move;
+    z-index: 99;
+}
+
+.drop-over-active {
+    background: #ccc;
+    border: dotted 3px #999;
+    min-height: 60px;
+    transition: transform 250ms cubic-bezier(0, 0, 0.2, 1);
+}
+
+.dragging-active {
+    visibility: visible !important;
+    opacity: 0.5;
+}
+
+.p-absolute {
+	position: absolute;
+}
+
+.group-content {
+    max-height: 60vh;
+    overflow-y: scroll;
+}

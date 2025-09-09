@@ -1,0 +1,6 @@
+//[Get/SchoolClass/CheckSchoolCount]驗證班級編碼
+//此代碼為唯一編碼,Server讓Client取得後不可重覆(需作catch)
+//正確回慱訊息
+{
+  "SchoolCount": "AAA0001"
+}

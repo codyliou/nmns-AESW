@@ -1,0 +1,22 @@
+//[GET/Video]宣傳影片
+[
+    {
+        "ServiceId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+        "ServiceTitle": "親子兒童行動悠遊學習",
+        "VideoId": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac",
+        "Title": "NASA製專屬影片加持《漫步太陽系》特展!即日起展至明年2/17！",
+        "ImageCover": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.jpg",
+        "VideoUrlLink": "https://www.youtube.com/watch?v=wg3R5LdQ56k",
+        "CreateTime": "2018/04/19"
+    }, //,{} 代表第2筆以上之資料
+    {
+        "ServiceId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+        "ServiceTitle": "親子兒童行動悠遊學習",
+        "VideoId": "1c8c431c-4ecf-413b-86d8-3e89ae9803as",
+        "Title": "你今天科博館了嗎？",
+        "ImageCover": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.jpg",
+        "VideoUrlLink": "https://www.youtube.com/watch?v=wg3R5LdQ56k",
+        "CreateTime": "2018/04/19"
+    }
+]
+//JSON產生時排序以【ModifyTime】最近及【CreateTime】為優先排序,需濾掉【非上架時間範圍】及狀態【關閉】的資料

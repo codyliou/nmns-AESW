@@ -1,0 +1,34 @@
+//[Post/Calendar]預約日曆
+{
+    "ServiceId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+    "scheduleTime": "2018/11"
+}
+
+//回慱
+[
+    {
+        "ScheduleId":"446a8061-7fc8-4a55-bb0e-c336f67564d6",
+        "ScheduleOpenTime": "2018/10/23 10:00",
+        "ScheduleCloseTime": "2018/10/23 12:00",
+        "TimeSlotType": "上午",
+        "Title": "「人文社會」行動探索學習體驗營(適合國小四、五年級)",
+        "DeviceType":"手機",
+        "DeviceCount":20,
+        "Status": "可預約",//狀態(可預約,不可預約,允許自備載具預約)
+    },
+    {
+        "ScheduleId":"446a8061-7fc8-4a55-bb0e-c336f67564d6",
+        "ScheduleOpenTime": "2018/10/23 10:00",
+        "ScheduleCloseTime": "2018/10/23 12:00",
+        "TimeSlotType": "上午",
+        "Title": "「人文社會」行動探索學習體驗營(適合國小四、五年級)",
+        "DeviceType":"手機",
+        "DeviceCount":20,
+        "Status": "無法預約",
+    }//,{} 代表第2筆以上之資料
+]
+
+//JSON產生時以以帶入的scheduleTime丟出當月份的schedule場次(需上下7天)
+//排序以作scheduleTime為排序
+//DeviceCount為所有活動程共用,需要統計同日期同時段的所有剩餘的DeviceCount設備數量
+

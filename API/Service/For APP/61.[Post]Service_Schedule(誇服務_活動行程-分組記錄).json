@@ -1,0 +1,110 @@
+//[Post/Service/Schedule/1c8c431c-4ecf-413b-86d8-3e89ae9803ac]跨服務-活動行程記錄 回傳ScheduleID
+//需注第1個單字皆為大寫
+{
+    "ServiceId": "dc7274b0-2d31-4930-80c8-25c2ed5aeeb8",
+    "ServiceTitle": "親子兒童行動悠遊學習",
+    "Schedule": {
+        "ScheduleId": "322d67d3-7252-4a87-9a57-b5260146caa6",
+        "ScheduleCloseTime": "2019/01/24 12:00",
+        "Title": "親子兒童行動悠遊學習(微觀世界)",
+        "StudentCount": 10,
+        "TotalDone": 50,
+        "StudentTaskCount": 150,
+        "FinishTaskCount": 1,
+        "ScheduleKeyword": [
+            "魚",
+            "石班",
+            "蜻蜓",
+            "青蛙"
+        ],
+        "ScheduleType": "水中生物",
+        "Itinerary": "自由行程",
+        "ScheduleMap": [
+            {
+                "Place": "人類文化廳-大洋洲-事物的認識與描述(1F)",
+                "Ap_id": 527
+            },
+            {
+                "Place": "人類文化廳-大洋洲-事物的認識與描述(1F)",
+                "Ap_id": 527
+            }
+        ]
+    },
+    "SchoolClass": {
+        "SchoolClassId": "d0e6eaab-4280-4d59-a84e-c3a5cdd72bc3",
+        "SchoolName": "大里國小",
+        "SchoolClassName": "我們這一班",
+        "Grade": "五年級",
+        "TotalGrouptCount": 2,
+        "Teacher": {
+            "sysid": "775F0842222584D8E050A8C048170D75",
+            "name": "葉教授"
+        },
+        "Studentgroup": [
+            {
+                "GroupCount": 1,
+                "GroupDone": 20
+            },
+            {
+                "GroupCount": 2,
+                "GroupDone": 10
+            }
+        ]
+    }
+}
+
+
+
+//下列為註解
+{
+    "ServiceId": "dc7274b0-2d31-4930-80c8-25c2ed5aeeb8",  
+    "ServiceTitle": "親子兒童行動悠遊學習",
+    "Schedule": {
+        "ScheduleId": "322d67d3-7252-4a87-9a57-b5260146caa6",
+        "ScheduleCloseTime": "2019/01/24 12:00",
+        "Title": "親子兒童行動悠遊學習(微觀世界)",
+        "StudentCount": 10,
+        "TotalDone": 50,  //Client 計算,該行程的完成%百分比
+        "StudentTaskCount": 150, //Client 計算,學生的題目數
+        "FinishTaskCount": 1,  //Client 計算,學生完成的題目數
+        "ScheduleKeyword": [
+            "魚",
+            "石班",
+            "蜻蜓",
+            "青蛙"
+        ],
+        "ScheduleType": "水中生物",
+        "Itinerary": "自由行程",
+        "ScheduleMap": [
+            {
+                "Place": "人類文化廳-大洋洲-事物的認識與描述(1F)",
+                "Ap_id": 527
+            },
+            {
+                "Place": "人類文化廳-大洋洲-事物的認識與描述(1F)",
+                "Ap_id": 527
+            }
+        ]
+    },
+    "SchoolClass": {
+        "SchoolClassId": "d0e6eaab-4280-4d59-a84e-c3a5cdd72bc3",
+        "SchoolName": "大里國小",
+        "SchoolClassName": "我們這一班",
+        "Grade": "五年級",
+        "TotalGrouptCount": 2,//班級的分組數
+        "Teacher": {
+            "sysid": "775F0842222584D8E050A8C048170D75",
+            "name": "葉教授"
+        },
+        "Studentgroup": [
+            {
+                "GroupCount": 1,    //所屬分組
+                "GroupDone": 20     //Client 計算,分組的達成%百分比
+            },
+            {
+                "GroupCount": 2,
+                "GroupDone": 10
+            }
+        ]
+    }
+}

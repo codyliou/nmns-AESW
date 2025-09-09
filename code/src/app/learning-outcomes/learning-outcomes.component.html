@@ -1,0 +1,119 @@
+<!-- Header -->
+<section class="banner">
+    <div>
+        <h4>成果分享</h4>
+        <h5>Learning Outcomes</h5>
+    </div>
+</section>
+
+<section id="content">
+    <div class="container">
+
+        <!-- Breadcrumbs-->
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a accesskey="U" routerLink="/" title="主選單區" class="js-scroll-trigger">:::</a></li>
+            <li class="breadcrumb-item"><a routerLink="/" title="首頁"><i class="fas fa-home"></i></a></li>
+            <li class="breadcrumb-item active">成果分享</li>
+        </ol>
+
+        <div class="row">
+            <!-- 成果分享 -->
+            <div class="col-12 my-5 text-center" id="learning_progress">
+                <h4 class="mb-5">成果分享<br>Learning Outcomes</h4>
+                <div class="row">
+                    <div class="col-12 mb-5 sm-small">
+                        <ul class="nav nav-tabs" id="myTab" role="tablist">
+                            <li class="nav-item sm-mb-2" *ngFor="let item of ServiceTitleList">
+                                <a class="nav-link"
+                                    href="javascript:void(0)"
+                                    [ngClass]="{ active: currentServiceTitle === item }"
+                                    (click)="currentServiceTitle = item; filterData();" >
+                                    {{ item }}
+                                </a>
+                            </li>
+                        </ul>
+                        <div class="tab-content">
+                            <div class="tab-pane p-4 show active">
+                                <div class="row">
+                                    <ul class="col-md-7 col-12 nav text-md-left text-center my-2" role="tablist">
+                                        <li class="nav-item" *ngFor="let item of TUTORIAL_TYPE">
+                                            <a tabindex
+                                                class="btn m-2"
+                                                [ngClass]="{ 'btn-primary': currentTutorialType === item, 'btn-outline-primary': currentTutorialType !== item }"
+                                                [title]="item"
+                                                (click)="currentTutorialType = item; filterData();" >
+                                                {{ item }}
+                                            </a>
+                                        </li>
+                                    </ul>
+                                    <div class="col-md-5 col-12 my-2">
+                                        <form>
+                                            <div class="col-auto">
+                                                <label class="sr-only" for="inlineFormInputGroup">請輸入關鍵字</label>
+                                                <div class="input-group mb-2">
+                                                    <input #searchKeywordRef type="text" class="form-control" id="inlineFormInputGroup" placeholder="請輸入關鍵字">
+                                                    <div class="input-group-append">
+                                                        <button class="btn btn-primary input-group-text text-white" (click)="searchKeyword = searchKeywordRef.value; filterData();">
+                                                            <i class="fas fa-search"></i>&nbsp;搜尋
+                                                        </button>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </div>
+                                    <div class="col-12 tab-content">
+                                        <div class="tab-pane active">
+                                            <table *ngIf="data && data.length > 0" class="table table-hover table-stack bg-white" border="0" cellpadding="0" cellspacing="0">
+                                                <thead>
+                                                    <tr class="bg-secondary text-light">
+                                                        <th>學校名稱</th>
+                                                        <th>老師</th>
+                                                        <th>標題</th>
+                                                        <th>發表日期</th>
+                                                        <th>下載</th>
+                                                    </tr>
+                                                </thead>
+                                                <tbody>
+                                                    <tr class="border-bottom" *ngFor="let item of data | slice : (page.currentPage - 1) * ITEM_PER_PAGE : page.currentPage * ITEM_PER_PAGE">
+                                                        <td data-th="學校名稱">{{ item.SchoolName }}</td>
+                                                        <td data-th="老師">{{ item.Teacher }}</td>
+                                                        <td data-th="標題" align="left">{{ item.Title }}</td>
+                                                        <td data-th="發表日期">{{ item.CreateTime }}</td>
+                                                        <td data-th="下載">
+                                                            <a [href]="item.TutorialPdf"
+                                                                target="_blank"
+                                                                title="下載"
+                                                                class="btn btn-warning btn-sm">
+                                                                <i class="fas fa-download"></i>
+                                                            </a>
+                                                        </td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                            <div class="col-12 text-center mt-5 px-0">
+                                                <a href="javascript:void(0)" class="page" title="上一頁" (click)="previousPage()">
+                                                    <i class="fas fa-angle-double-left"></i>
+                                                </a>
+                                                <a href="javascript:void(0)"
+                                                    class="page"
+                                                    [ngClass]="{ 'active': item === page.currentPage }"
+                                                    *ngFor="let item of page.totalPageList"
+                                                    [title]="item"
+                                                    (click)="page.currentPage = item" >
+                                                    {{ item }}
+                                                </a>
+                                                <a href="javascript:void(0)" class="page" title="下一頁" (click)="nextPage()">
+                                                    <i class="fas fa-angle-double-right"></i>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

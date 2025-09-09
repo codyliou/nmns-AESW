@@ -1,0 +1,54 @@
+//[Post/Distribution/Add]活動報名分配題目
+{
+    "ticket":"ST-160-Adqdbrikc7RsdLqNThEa-oap01t", //User ticket Session
+    "ScheduleId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+    "SchoolClassId": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac",
+    "Distribution": [
+        {
+            "GroupNumber": 1,
+            "Topic": [
+                {
+                    "TopicId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+                    "Sort": 2
+                },
+                {
+                    "TopicId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+                    "Sort": 2
+                },
+                {
+                    "TopicId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+                    "Sort": 3,
+                    "Cooperative": [
+                        {
+                            "CooperativeId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",      
+                            "sysid": "775F0842222584D8E050A8C048170D75"                      
+                        },
+                        {
+                            "CooperativeId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",                            
+                            "sysid": "775F0842222584D8E050A8C048170D75"
+                        }
+                    ]
+                }
+            ]
+        },
+    {
+            "GroupNumber": 2,
+            "Topic": [
+                {
+                    "TopicId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+                    "Sort": 1
+                },
+                {
+                    "TopicId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",                    
+                    "Sort": 2
+                }
+            ]
+        }
+    ]
+}
+
+//回慱訊息
+{
+    "Success": true,  //回傳資訊(true=正確,false=錯誤)
+    "Message": "xxxxx"
+}

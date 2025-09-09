@@ -1,0 +1,19 @@
+//smart/achievement
+{
+    "ticket": "ST-160-Adqdbrikc7RsdLqNThEa-oap01t"
+}
+
+
+[
+    {
+        "AchievementId": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac",
+        "AchievementType": "生命演化",
+        "AchievementTitle": "好奇寶寶",
+        "AchievementInfo": "參觀生命演化行程3次",
+        "AchievementTotal": 3,
+        "AchievementStatus": true,
+        "Sort": 1,
+        "AchievementIcon":"http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.jpg"
+    },
+    {} //多筆
+]

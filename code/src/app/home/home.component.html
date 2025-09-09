@@ -1,0 +1,139 @@
+<app-header [data]="data.Banner"></app-header>
+
+<section id="content">
+    <div class="container">
+        <div class="row">
+            <!-- 最新消息 -->
+            <div class="col-md-6 mb-5 pt-3" id="news">
+                <h4>最新消息 NEWS</h4>
+                <a routerLink="/news" class="btn btn-outline-primary btn-sm btn-more" title="最新消息">
+                    <i class="fas fa-long-arrow-alt-right"></i><span class="d-none d-md-inline"> More</span>
+                </a>
+                <a class="news-content d-block p-1" *ngFor="let item of data.News | slice : 0 : 5" [routerLink]="['/news', item.NewsId]" [title]="item.Title">
+                    <div class="row mx-1 py-2">
+                        <div class="col-md-3 d-none d-md-inline">
+                            <img [src]="item.ImageCover" [alt]="item.Title" [title]="item.Title" class="img-fluid">
+                        </div>
+                        <div class="col-md-9 col-12">
+                            <span class="news-date">{{ item.CreateTime }}</span><span *ngIf="item.Top" class="btn btn-primary btn-sm">Top</span>
+                            <h6>{{ item.Title }}</h6>
+                            <span>
+                                {{ (item.Introduction.length >= newsIntroductionLimit ) ? (item.Introduction | slice : 0 : newsIntroductionLimit)+'...': (item.Introduction) }}
+                            </span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <!-- 宣傳影片 -->
+            <div class="col-md-6 mb-5 pt-3" id="video">
+                <h4>宣傳影片 VIDEO</h4>
+                <a routerLink="/video" class="btn btn-outline-primary btn-sm btn-more" title="More">
+                    <i class="fas fa-long-arrow-alt-right"></i><span class="d-none d-md-inline"> More</span>
+                </a>
+                <div class="video-content" *ngIf="video">
+                    <a [href]="video.VideoUrlLink" target="_blank" [title]="video.Title">
+                        <img [src]="video.ImageCover" [alt]="video.Title" [title]="video.Title" class="img-fluid">
+                    </a>
+                </div>
+            </div>
+            <!-- 服務介紹 -->
+            <div class="col-12 my-5 pt-5" id="service">
+                <h4>行動學習服務介紹 SERVICE</h4>
+                <div class="responsive px-5">
+                    <div class="content-shadow" *ngFor="let item of data.Service">
+                        <img [src]="item.ImageCover" [alt]="item.Title" [title]="item.Title" class="img-fluid">
+                        <h6 class="m-3">{{ item.Title }}</h6>
+                        <p>
+                            {{ item.Introduction | truncate : 50 }}
+                            <br>
+                            <a [routerLink]="['/service', item.ServiceId]" [title]="item.Title" class="btn btn-primary btn-sm m-3">內容介紹</a>
+                            <a href="javascript:void(0);" (click)="navigateToReservation(item.ServiceId)" title="線上預約" class="btn btn-danger btn-sm m-3">線上預約</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <!-- 排行榜 -->
+            <div class="col-12 my-5 pt-5 text-center" id="statistics">
+                <h4>排行榜 LEADERBOARD</h4>
+                <div class="row" *ngIf="data.Statistics && data.Statistics[0]; let item">
+                    <div class="col-md-4 px-4 mt-5">
+                        <i class="fas fa-school text-primary fa-3x m-2"></i>
+                        <h3 class="spacing">學校排名</h3>
+                        <div class="mb-3" *ngFor="let school of item.School | slice : 0 : 5; let index = index; let first = first;">
+                            <div class="progress">
+                                <div class="progress-bar"
+                                     role="progressbar"
+                                     [ngClass]="{ 'bg-danger': first }"
+                                     [ngStyle]="{ width: school.SchoolCount / item.School[0].SchoolCount * 85 + '%' }"
+                                     aria-valuemin="0"
+                                     aria-valuemax="100"></div>
+                                <div class="count">{{ school.SchoolCount }}次</div>
+                            </div>
+                            <p class="text-left mt-1 small">
+                                <span class="fa-stack small">
+                                    <i [ngClass]="getIconColorByRank(index + 1)" class="fas fa-stack-2x"></i>
+                                    <span class="fa-stack-1x fa-inverse">{{ index + 1 }}</span>
+                                </span>
+                                {{ school.SchoolCity }}-{{ deleteStringNumber(school.SchoolName) }}
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 px-4 mt-5">
+                        <i class="fas fa-chalkboard-teacher text-primary fa-3x m-2"></i>
+                        <h3 class="spacing">教師排名</h3>
+                        <div class="mb-3" *ngFor="let teacher of item.Teacher | slice : 0 : 5; let index = index; let first = first;">
+                            <div class="progress">
+                                <div class="progress-bar"
+                                     role="progressbar"
+                                     [ngClass]="{ 'bg-danger': first }"
+                                     [ngStyle]="{ width: teacher.TeacherCount / item.Teacher[0].TeacherCount * 85 + '%' }"
+                                     aria-valuemin="0"
+                                     aria-valuemax="100"></div>
+                                <div class="count">{{ teacher.TeacherCount }}次</div>
+                            </div>
+                            <p class="text-left small mt-1">
+                                <span class="fa-stack small">
+                                    <i [ngClass]="getIconColorByRank(index + 1)" class="fas fa-stack-2x"></i>
+                                    <span class="fa-stack-1x fa-inverse">{{ index + 1 }}</span>
+                                </span>
+                                {{ teacher.TeacherName | hideName }}
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 px-4 mt-5">
+                        <i class="fas fa-chart-pie text-primary fa-3x m-2"></i>
+                        <h3 class="spacing">服務排名</h3>
+                        <div class="donut">
+                            <ngx-donut-chart
+                                [data]="donutChartData"
+                                [radius]="88"
+                                [thickness]="10"
+                                [margin]="30">
+                            </ngx-donut-chart>
+                        </div>
+
+                        <div class="service-ranking-tip text-left small">
+                            <span *ngFor="let item of donutChartData">
+                                <i class="fas fa-square-full" [ngStyle]="{ 'color': item.color }"></i>&nbsp;<span>{{ item.label }} - {{ item.percentage }}</span><br>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- 延伸學習 -->
+            <div class="col-12 my-5 pt-5" id="link">
+                <h4>延伸學習 LEARNING LINK</h4>
+                <div class="responsive px-5" >
+                    <div class="link-content" *ngFor="let item of data.LearningLink">
+                        <a [href]="innerItem.LearningUrlLink" target="_blank" *ngFor="let innerItem of item" [title]="innerItem.Title">
+                            <img [src]="innerItem.ImageCover" [alt]="innerItem.Title" [title]="innerItem.Title" class="d-block my-4">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Custom scripts for this template -->
+<script src="./assets/js/agency.min.js"></script>

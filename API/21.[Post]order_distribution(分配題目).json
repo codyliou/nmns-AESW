@@ -1,0 +1,100 @@
+//[Post/Distribution]活動報名-分配題目
+{
+    "ticket":"ST-160-Adqdbrikc7RsdLqNThEa-oap01t", //User ticket Session
+    "ScheduleId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+    "SchoolClassId": "446a8061-7fc8-4a55-bb0e-c336f67564d6"
+}
+
+//正確帶入班級資訊及活動行程下的題庫(帶入該老師的資料)
+//前台需注意"TopicType": "共學",則要進行"共學題分配"
+{
+    "Schedule": {
+        "ScheduleId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+        "LearningFormId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+        "Title": "「人文社會」行動探索學習體驗營(適合國小四、五年級)",
+        "topic": [
+            {
+                "TopicId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+                "TopicType": "群組",
+                "Title": "A：適合煮東西的陶器(群組題)"
+            },
+            {
+                "TopicId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+                "TopicType": "拍照",
+                "Title": "A：新石器的磨穀用具"
+            },
+            {
+                "TopicId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+                "TopicType": "共學",
+                "Title": "A：火成岩，哪裡找 (共學題)",
+                "Cooperative": [
+                    {
+                        "CooperativeId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+                        "Title": "火層岩",
+                    },
+                    {
+                        "CooperativeId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+                        "Title": "火層岩",
+                    }
+                ]
+
+            }
+        ]
+    },
+    //班級組數
+    "SchoolClass": {
+        "SchoolClassId": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac",
+        "GrouptCount": 3,
+    },
+    //己分配列表
+    "Distribution": [
+        {
+            "GroupNumber": 1,            
+            "Topic": [
+                {
+                    "TopicId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+                    "Title": "A：新石器的磨穀用具",
+                    "Sort": 1
+                },
+                {
+                    "TopicId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+                    "Title": "A：適合煮東西的陶器(群組題)",
+                    "Sort": 2
+                },
+                {
+                    "TopicId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+                    "TopicType": "共學",
+                    "Title": "A：火成岩，哪裡找 (共學題)",
+                    "Cooperative": [
+                        {
+                            "CooperativeId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+                            "Title": "火層岩",
+                            "sysid": "775F0842222584D8E050A8C048170D75",
+                            "name": "劉世程",
+                        },
+                        {
+                            "CooperativeId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+                            "Title": "火層岩",
+                        }
+                    ]
+    
+                }
+            ]
+        },
+        {
+            "GroupNumber": 2,
+            "Topic": [
+                {
+                    "TopicId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+                    "Title": "A：新石器的磨穀用具",
+                    "Sort": 1
+                },
+                {
+                    "TopicId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+                    "Title": "A：適合煮東西的陶器(群組題)",
+                    "Sort": 2
+                }
+            ]
+        }
+    ]
+}

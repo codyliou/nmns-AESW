@@ -1,0 +1,45 @@
+<!-- Header -->
+<section class="banner">
+    <div>
+        <h4>最新消息</h4>
+        <h5>NEWS</h5>
+    </div>
+</section>
+
+<section id="content">
+    <div class="container">
+
+        <!-- Breadcrumbs-->
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a accesskey="U" routerLink="/" title="主選單區" class="js-scroll-trigger">:::</a></li>
+            <li class="breadcrumb-item"><a routerLink="/" title="首頁"><i class="fas fa-home"></i></a></li>
+            <li class="breadcrumb-item"><a routerLink="/news" title="最新消息">最新消息</a></li>
+            <li class="breadcrumb-item active">{{ data.Title }}</li>
+        </ol>
+
+        <div class="row">
+            <!-- 最新消息 -->
+            <div class="col-12 my-5 text-center" id="news">
+                <h4 class="mb-5">最新消息 NEWS</h4>
+                <a routerLink="/news" title="←回列表" class="btn btn-primary back"><i class="fas fa-long-arrow-alt-left"></i> 回列表</a>
+                <h3 class="title">{{ data.Title }}</h3>
+                <h5>日期：<span class="text-warning">{{ data.CreateTime }}</span></h5>
+                <div class="sns text-center">
+                    <a [href]="'http://www.facebook.com/share.php?u=' + currentUrlPath" title="分享至facebook" target="_blank" class="mx-2"><i class="fab fa-facebook-f fa-2x"></i></a>
+                    <a [href]="'http://twitter.com/home/?status=學校師生行動探索 跨服務整合入口網 ' + currentUrlPath" title="分享至twitter" target="_blank" class="mx-2"><i class="fab fa-twitter fa-2x"></i></a>
+                    <!-- <a [href]="'https://plus.google.com/share?url=' + currentUrlPath" title="分享至google+" target="_blank" class="mx-2"><i class="fab fa-google-plus-g fa-2x"></i></a> -->
+                </div>
+                <div class="text-justify mt-5 px-lg-5">
+                    <div *ngIf="data.Image" class="one-time m-lg-5 my-3 px-lg-5">
+                        <div *ngFor="let item of data.Image">
+                          <img [src]="item.ImagePath" [alt]="item.ImageDescription" [title]="item.ImageDescription" class="img-fluid">
+                        </div>
+                    </div>
+
+                    <span [innerHTML]="data.Description | safe : 'html'"></span>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

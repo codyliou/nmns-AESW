@@ -1,0 +1,18 @@
+[aria-expanded=true] .fa-chevron-circle-right {
+    transform: rotate(90deg);
+}
+
+[aria-expanded=true] .fa-chevron-circle-left {
+    transform: rotate(-90deg);
+}
+
+[cdkDragHandle] {
+    cursor: grab;
+}
+
+.custom-placeholder {
+    background: #ccc;
+    border: dotted 3px #999;
+    min-height: 60px;
+    transition: transform 250ms cubic-bezier(0, 0, 0.2, 1);
+}

@@ -1,0 +1,980 @@
+{
+	"id": "3c6d87a7-3600-48d7-ad9c-0731b7cccda4",
+	"name": "nmns2018 copy",
+	"description": null,
+	"auth": null,
+	"events": null,
+	"variables": [],
+	"order": [
+		"f13f2a27-f3e9-462a-8a60-9d3931d293bd",
+		"fb6dcf42-a85b-4f23-a488-a4fe941aa127",
+		"efa20f76-0755-4e31-a191-4991fc22bb9a",
+		"d0b5dd14-4314-4780-9641-565ebd9ee66b",
+		"a0c8a4de-affb-4e7f-86ec-cdec950cb8be",
+		"97755ce9-c87e-44f7-be70-20d80244f1b3",
+		"4fb4cfe3-4c94-4584-a190-37a99642cad1",
+		"23928352-d42c-4510-8fb4-ae317bf80065",
+		"5183aeda-abe8-4aaf-aa45-b7be6e206054",
+		"700c7754-90c6-4d2d-9270-e1e19218ea15",
+		"65cacdcd-4847-4527-a651-26db57a9800a",
+		"fc3052ef-17bf-471c-abfb-a6e8e7b84ffb",
+		"e6249eef-7b50-484f-b25a-deea6068df2c",
+		"5cb28ae7-2876-40e4-8d96-fd68fd632a25",
+		"994dda29-7a95-4aac-b176-df36fb3d3441",
+		"ceabdbc2-9ab7-4592-bd27-0e48f678c5f4",
+		"5c46cbe9-2c19-442a-a016-16d5864229fa",
+		"e5b9c445-eeac-47f1-9f49-ec56e693ab72",
+		"7d6a54f0-dfc7-44d8-a1f3-52013067606b",
+		"0024b394-d47c-4aec-bb4d-f1e973c93945",
+		"085637de-14e5-4a26-bb23-8f5dfa425373",
+		"d6cc6d25-8f0c-4277-8ff5-b4691502201f",
+		"59fa4732-fe33-4330-9219-92319dca314e",
+		"94c33e71-5dd0-49c9-8e3c-988cd33baec6",
+		"55b8a097-6f84-4fb0-9548-86a64382d7bd",
+		"693980b2-2a5b-4029-9998-f375b301c384",
+		"deed7a79-f94f-41f8-9541-5ad36db7f907",
+		"c9dd0532-1b97-43fc-9ed2-4283eeb724cd",
+		"df67932c-b528-4788-9d14-b44d0d944a26",
+		"e5582257-6668-4dcf-b836-c625c44cd5d5",
+		"be6be412-ced2-41b8-a312-3fa887eb9485",
+		"96d2cc83-cfcc-4d9c-8960-8e4ecd694a95",
+		"b7b4790d-2d0d-4f65-ac05-a131d8b22341",
+		"0b9545db-0530-44e6-b093-a8551f5e7624",
+		"38c729c9-862f-4498-8c6b-644b1afa8cd5",
+		"b44779b9-1e2d-405a-a3ca-9d50e97d9e35",
+		"368a37b1-742f-44a1-8e4c-e61465ed5146"
+	],
+	"folders_order": [],
+	"folders": [],
+	"requests": [
+		{
+			"id": "0024b394-d47c-4aec-bb4d-f1e973c93945",
+			"name": "16.7SchoolClassScheduleGroupClass",
+			"url": "http://203.72.210.191/nmns/Backend/WebService.asmx/SchoolClassScheduleGroupClass",
+			"description": null,
+			"data": [],
+			"dataMode": "raw",
+			"headerData": [
+				{
+					"key": "Content-Type",
+					"name": "Content-Type",
+					"value": "text/plain",
+					"type": "text"
+				}
+			],
+			"method": "POST",
+			"pathVariableData": [],
+			"queryParams": [],
+			"auth": null,
+			"events": null,
+			"folder": null,
+			"rawModeData": "{\r\n    \"ticket\":\"ST-12-IMCZUIlJfoOyZZjak7fy-oap01t\",\r\n    \"SchoolClassId\": \"5302fae6-d363-42d9-9586-ba2777d7b115\", \r\n    \"ScheduleId\": \"16b5202e-3ba2-4b20-b5d1-229c710bfdd0\",  \r\n    \"GroupCount\": 0\r\n}\r\n\r\n\r\n",
+			"headers": "Content-Type: text/plain\n",
+			"pathVariables": {}
+		},
+		{
+			"id": "085637de-14e5-4a26-bb23-8f5dfa425373",
+			"name": "16.8SchoolClassScheduleGroupAdd",
+			"url": "http://203.72.210.191/nmns/Backend/WebService.asmx/SchoolClassScheduleGroupAdd",
+			"description": null,
+			"data": [],
+			"dataMode": "raw",
+			"headerData": [
+				{
+					"key": "Content-Type",
+					"name": "Content-Type",
+					"type": "text",
+					"value": "text/plain"
+				}
+			],
+			"method": "POST",
+			"pathVariableData": [],
+			"queryParams": [],
+			"auth": null,
+			"events": null,
+			"folder": null,
+			"rawModeData": "{\r\n    \"ticket\":\"ST-160-Adqdbrikc7RsdLqNThEa-oap01t\", //User ticket Session\r\n    \"SchoolClassId\": \"c77c089e-2c11-44bf-a44c-78b8dda0f368\", \r\n    \"ScheduleId\": \"a8537108-f029-4923-a154-157934ad7dbc\",   \r\n    \"GroupCount\": 3,  \r\n    \"Studentgroup\": [\r\n            {\r\n                \"sysid\": \"775F0842222584D8E050A8C048170D81\",\r\n                \"Name\": \"王小無\",\r\n                \"GroupCount\": 1,\r\n                \"CaptainStudent\": 1\r\n            }, \r\n            {\r\n                \"sysid\": \"775F0842222584D8E050A8C048170D83\",\r\n                \"Name\": \"王小一\",\r\n                \"GroupCount\": 1,\r\n                \"CaptainStudent\": 0\r\n            },\r\n            {\r\n                \"sysid\": \"775F0842222584D8E050A8C048170D82\",\r\n                \"Name\": \"王小二\",\r\n                \"GroupCount\": 1,\r\n                \"CaptainStudent\": 1\r\n            }\r\n        ]\r\n}",
+			"headers": "Content-Type: text/plain\n",
+			"pathVariables": {}
+		},
+		{
+			"id": "0b9545db-0530-44e6-b093-a8551f5e7624",
+			"name": "24.1SchoolClassStudentAdd",
+			"url": "http://203.72.210.191/nmns/Backend/WebService.asmx/SchoolClassStudentAdd",
+			"description": null,
+			"data": [],
+			"dataMode": "raw",
+			"headerData": [
+				{
+					"key": "Content-Type",
+					"name": "Content-Type",
+					"value": "text/plain",
+					"type": "text"
+				}
+			],
+			"method": "POST",
+			"pathVariableData": [],
+			"queryParams": [],
+			"auth": null,
+			"events": null,
+			"folder": null,
+			"rawModeData": "{\r\n    \"ticket\":\"ST-526-M1qOogDBmEhnkqEscXL6-oap01t\",\r\n    \"SchoolCount\": \"JSA6PF\"\r\n}",
+			"headers": "Content-Type: text/plain\n",
+			"pathVariables": {}
+		},
+		{
+			"id": "23928352-d42c-4510-8fb4-ae317bf80065",
+			"name": "01.1UserIdentity",
+			"url": "http://203.72.210.191/nmns/Backend/WebService.asmx/UserIdentity",
+			"description": null,
+			"data": [],
+			"dataMode": "raw",
+			"headerData": [
+				{
+					"key": "Content-Type",
+					"name": "Content-Type",
+					"type": "text",
+					"value": "text/plain"
+				}
+			],
+			"method": "POST",
+			"pathVariableData": [],
+			"queryParams": [],
+			"auth": null,
+			"events": null,
+			"folder": null,
+			"rawModeData": "{\r\n    \"ticket\":\"ST-160-Adqdbrikc7RsdLqNThEa-oap01t\",\r\n    \"Identity\":\"Teacher\"         \r\n}",
+			"headers": "Content-Type: text/plain\n",
+			"pathVariables": {}
+		},
+		{
+			"id": "368a37b1-742f-44a1-8e4c-e61465ed5146",
+			"name": "16.09SchoolClassGroupStudentLeave(不使用)",
+			"url": "http://203.72.210.191/nmns/Backend/WebService.asmx/SchoolClassGroupStudentLeave",
+			"description": null,
+			"data": [],
+			"dataMode": "raw",
+			"headerData": [
+				{
+					"key": "Content-Type",
+					"name": "Content-Type",
+					"value": "text/plain",
+					"type": "text"
+				}
+			],
+			"method": "POST",
+			"pathVariableData": [],
+			"queryParams": [],
+			"auth": null,
+			"events": null,
+			"folder": null,
+			"rawModeData": "{\r\n    \"ticket\": \"ST-160-Adqdbrikc7RsdLqNThEa-oap01t\", \r\n    \"SchoolClassId\": \"1c8c431c-4ecf-413b-86d8-3e89ae9803ac\",\r\n    \"Group\": {\r\n        \"Student\": [\r\n            {\r\n                \"sysid\": \"775F0842222584D8E050A8C048170D75\"\r\n            }\r\n        ]\r\n    }\r\n}",
+			"headers": "Content-Type: text/plain\n",
+			"pathVariables": {}
+		},
+		{
+			"id": "38c729c9-862f-4498-8c6b-644b1afa8cd5",
+			"name": "24.2SchoolClassSearch",
+			"url": "http://203.72.210.191/nmns/Backend/WebService.asmx/SchoolClassSearch",
+			"description": null,
+			"data": [],
+			"dataMode": "raw",
+			"headerData": [
+				{
+					"key": "Content-Type",
+					"name": "Content-Type",
+					"value": "text/plain",
+					"type": "text"
+				}
+			],
+			"method": "POST",
+			"pathVariableData": [],
+			"queryParams": [],
+			"auth": null,
+			"events": null,
+			"folder": null,
+			"rawModeData": "{\r\n    \"ticket\":\"ST-526-M1qOogDBmEhnkqEscXL6-oap01t\", \r\n    \"SchoolCount\": \"ZGSHG3\"\r\n}",
+			"headers": "Content-Type: text/plain\n",
+			"pathVariables": {}
+		},
+		{
+			"id": "4fb4cfe3-4c94-4584-a190-37a99642cad1",
+			"name": "01.User",
+			"url": "http://203.72.210.191/nmns/Backend/WebService.asmx/User",
+			"description": null,
+			"data": [],
+			"dataMode": "raw",
+			"headerData": [
+				{
+					"key": "Content-Type",
+					"name": "Content-Type",
+					"value": "text/plain",
+					"type": "text"
+				}
+			],
+			"method": "POST",
+			"pathVariableData": [],
+			"queryParams": [],
+			"auth": null,
+			"events": null,
+			"folder": null,
+			"rawModeData": "{\r\n  \"ticket\":\"ST-12-IMCZUIlJfoOyZZjak7fy-oap01t\"\r\n}",
+			"headers": "Content-Type: text/plain\n",
+			"pathVariables": {}
+		},
+		{
+			"id": "5183aeda-abe8-4aaf-aa45-b7be6e206054",
+			"name": "15.Tutorial--單筆(多筆)",
+			"url": "http://203.72.210.191/nmns/Backend/WebService.asmx/Tutorial",
+			"description": null,
+			"data": [],
+			"dataMode": "raw",
+			"headerData": [
+				{
+					"key": "Content-Type",
+					"name": "Content-Type",
+					"value": "text/plain",
+					"description": "",
+					"type": "text"
+				}
+			],
+			"method": "POST",
+			"pathVariableData": [],
+			"queryParams": [],
+			"auth": null,
+			"events": null,
+			"folder": null,
+			"rawModeData": "{\r\n  \"ticket\":\"ST-12-IMCZUIlJfoOyZZjak7fy-oap01t\"\r\n}",
+			"headers": "Content-Type: text/plain\n",
+			"pathVariables": {}
+		},
+		{
+			"id": "55b8a097-6f84-4fb0-9548-86a64382d7bd",
+			"name": "18.Schedule",
+			"url": "http://203.72.210.191/nmns/Backend/WebService.asmx/Schedule",
+			"description": null,
+			"data": [],
+			"dataMode": "raw",
+			"headerData": [
+				{
+					"key": "Content-Type",
+					"name": "Content-Type",
+					"value": "text/plain",
+					"type": "text"
+				}
+			],
+			"method": "POST",
+			"pathVariableData": [],
+			"queryParams": [],
+			"auth": null,
+			"events": null,
+			"folder": null,
+			"rawModeData": "{\r\n   \"ScheduleId\": \"16b5202e-3ba2-4b20-b5d1-229c710bfdd0\"\r\n}",
+			"headers": "Content-Type: text/plain\n",
+			"pathVariables": {}
+		},
+		{
+			"id": "59fa4732-fe33-4330-9219-92319dca314e",
+			"name": "17.Reservation",
+			"url": "http://203.72.210.191/nmns/Backend/WebService.asmx/Reservation",
+			"description": null,
+			"data": null,
+			"dataMode": null,
+			"headerData": [
+				{
+					"key": "Content-Type",
+					"value": "application/x-www-form-urlencoded",
+					"enabled": true
+				}
+			],
+			"method": "GET",
+			"pathVariableData": [],
+			"queryParams": [],
+			"auth": null,
+			"events": null,
+			"folder": null,
+			"headers": "Content-Type: application/x-www-form-urlencoded\n",
+			"pathVariables": {}
+		},
+		{
+			"id": "5c46cbe9-2c19-442a-a016-16d5864229fa",
+			"name": "16.3SchoolName",
+			"url": "http://203.72.210.191/nmns/Backend/WebService.asmx/SchoolName",
+			"description": "",
+			"data": null,
+			"dataMode": null,
+			"headerData": [],
+			"method": "GET",
+			"pathVariableData": [],
+			"queryParams": [],
+			"auth": null,
+			"events": [],
+			"folder": null,
+			"headers": "",
+			"pathVariables": {}
+		},
+		{
+			"id": "5cb28ae7-2876-40e4-8d96-fd68fd632a25",
+			"name": "16.SchoolClass",
+			"url": "http://203.72.210.191/nmns/Backend/WebService.asmx/SchoolClass",
+			"description": null,
+			"data": [],
+			"dataMode": "raw",
+			"headerData": [
+				{
+					"key": "Content-Type",
+					"name": "Content-Type",
+					"type": "text",
+					"value": "text/plain"
+				}
+			],
+			"method": "POST",
+			"pathVariableData": [],
+			"queryParams": [],
+			"auth": null,
+			"events": null,
+			"folder": null,
+			"rawModeData": "{\r\n  \"ticket\":\"ST-12-IMCZUIlJfoOyZZjak7fy-oap01t\"\r\n\r\n}",
+			"headers": "Content-Type: text/plain\n",
+			"pathVariables": {}
+		},
+		{
+			"id": "65cacdcd-4847-4527-a651-26db57a9800a",
+			"name": "15.2TutorialDelete",
+			"url": "http://203.72.210.191/nmns/Backend/WebService.asmx/TutorialDelete",
+			"description": null,
+			"data": [],
+			"dataMode": "raw",
+			"headerData": [
+				{
+					"key": "Content-Type",
+					"name": "Content-Type",
+					"value": "text/plain",
+					"type": "text"
+				}
+			],
+			"method": "POST",
+			"pathVariableData": [],
+			"queryParams": [],
+			"auth": null,
+			"events": null,
+			"folder": null,
+			"rawModeData": "{\r\n    \"ticket\":\"ST-12-IMCZUIlJfoOyZZjak7fy-oap01t\",\r\n    \"TutorialId\": \"d0417312-bf35-47fe-b17d-45f2be07d031\"\r\n}",
+			"headers": "Content-Type: text/plain\n",
+			"pathVariables": {}
+		},
+		{
+			"id": "693980b2-2a5b-4029-9998-f375b301c384",
+			"name": "18.1ScheduleOrder",
+			"url": "http://203.72.210.191/nmns/Backend/WebService.asmx/ScheduleOrder",
+			"description": null,
+			"data": [],
+			"dataMode": "raw",
+			"headerData": [
+				{
+					"key": "Content-Type",
+					"name": "Content-Type",
+					"value": "text/plain",
+					"type": "text"
+				}
+			],
+			"method": "POST",
+			"pathVariableData": [],
+			"queryParams": [],
+			"auth": null,
+			"events": null,
+			"folder": null,
+			"rawModeData": "{\r\n  \"ticket\":\"ST-12-IMCZUIlJfoOyZZjak7fy-oap01t\",\r\n       \"ScheduleId\": \"16b5202e-3ba2-4b20-b5d1-229c710bfdd0\" \r\n}",
+			"headers": "Content-Type: text/plain\n",
+			"pathVariables": {}
+		},
+		{
+			"id": "700c7754-90c6-4d2d-9270-e1e19218ea15",
+			"name": "15.1TutorialAdd",
+			"url": "http://203.72.210.191/nmns/Backend/WebService.asmx/TutorialAdd",
+			"description": null,
+			"data": [],
+			"dataMode": "raw",
+			"headerData": [
+				{
+					"key": "Content-Type",
+					"name": "Content-Type",
+					"type": "text",
+					"value": "text/plain"
+				}
+			],
+			"method": "POST",
+			"pathVariableData": [],
+			"queryParams": [],
+			"auth": null,
+			"events": null,
+			"folder": null,
+			"rawModeData": "{\r\n  \"ticket\":\"ST-12-IMCZUIlJfoOyZZjak7fy-oap01t\",\r\n    \"ServiceId\": \"777e0a6f-951c-4bcb-b8d0-51dd73c9b9df\",\r\n    \"TutorialType\": \"教案分享\",\r\n    \"Title\": \"「探索植物」行動探索學習體驗營(適合國小五年級)\",\r\n    \"SchoolName\": \"台中大里國小.....\",\r\n    \"Teacher\": \"孔夫子\",\r\n    \"Grade\": \"五年級\",    \r\n    \"TutorialPdf\": \"20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.pdf\"\r\n}",
+			"headers": "Content-Type: text/plain\n",
+			"pathVariables": {}
+		},
+		{
+			"id": "7d6a54f0-dfc7-44d8-a1f3-52013067606b",
+			"name": "16.5SchoolClassEdit",
+			"url": "http://203.72.210.191/nmns/Backend/WebService.asmx/SchoolClassEdit",
+			"description": null,
+			"data": [],
+			"dataMode": "raw",
+			"headerData": [
+				{
+					"key": "Content-Type",
+					"name": "Content-Type",
+					"value": "text/plain",
+					"type": "text"
+				}
+			],
+			"method": "POST",
+			"pathVariableData": [],
+			"queryParams": [],
+			"auth": null,
+			"events": null,
+			"folder": null,
+			"rawModeData": "{\r\n        \"ticket\":\"ST-12-IMCZUIlJfoOyZZjak7fy-oap01t\",\r\n        \"SchoolClassId\": \"138215d4-8050-4788-9df0-9ac615322c95\",\r\n        \"SchoolCity\": \"臺中市\",\r\n        \"SchoolDistrict\": \"西屯區\",\r\n        \"SchoolName\": \"大里國小7-修改Edit\",\r\n        \"SchoolClassName\": \"我們這兩班3333333\",\r\n        \"Grade\": \"五年級\",\r\n        \"TeacherTel\": \"0-27868000\",\r\n        \"TeacherEmail\": \"sand0124@gmail.com\",\r\n        \"TeacherCount\": 5,\r\n}",
+			"headers": "Content-Type: text/plain\n",
+			"pathVariables": {}
+		},
+		{
+			"id": "94c33e71-5dd0-49c9-8e3c-988cd33baec6",
+			"name": "17.1Calendar",
+			"url": "127.0.0.1/nmns2018/WebService.asmx/Calendar",
+			"description": null,
+			"data": [],
+			"dataMode": "raw",
+			"headerData": [
+				{
+					"key": "Content-Type",
+					"name": "Content-Type",
+					"value": "text/plain",
+					"type": "text"
+				}
+			],
+			"method": "POST",
+			"pathVariableData": [],
+			"queryParams": [],
+			"auth": null,
+			"events": null,
+			"folder": null,
+			"rawModeData": "{\r\n    \"ServiceId\": \"0f829b4a-f638-4832-8202-36b47b8ed806\",\r\n    \"ScheduleTime\": \"2019/01\"\r\n}",
+			"headers": "Content-Type: text/plain\n",
+			"pathVariables": {}
+		},
+		{
+			"id": "96d2cc83-cfcc-4d9c-8960-8e4ecd694a95",
+			"name": "23.Topic",
+			"url": "127.0.0.1/nmns2018/WebService.asmx/Topic",
+			"description": null,
+			"data": [],
+			"dataMode": "raw",
+			"headerData": [
+				{
+					"key": "Content-Type",
+					"name": "Content-Type",
+					"value": "text/plain",
+					"type": "text"
+				}
+			],
+			"method": "GET",
+			"pathVariableData": [],
+			"queryParams": [],
+			"auth": null,
+			"events": null,
+			"folder": null,
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"rawModeData": "{\r\n    \"TopicId\": \"f7ead672-15e1-49b6-91e6-0628b517bf5a\", //題目ID \r\n}",
+			"headers": "Content-Type: text/plain\n",
+			"pathVariables": {}
+		},
+		{
+			"id": "97755ce9-c87e-44f7-be70-20d80244f1b3",
+			"name": "14.Service -- 單筆(多筆)",
+			"url": "http://203.72.210.191/nmns/Backend/WebService.asmx/Service",
+			"description": null,
+			"data": [],
+			"dataMode": "raw",
+			"headerData": [
+				{
+					"key": "Content-Type",
+					"name": "Content-Type",
+					"type": "text",
+					"value": "text/plain"
+				}
+			],
+			"method": "POST",
+			"pathVariableData": [],
+			"queryParams": [],
+			"auth": null,
+			"events": null,
+			"folder": null,
+			"rawModeData": "",
+			"headers": "Content-Type: text/plain\n",
+			"pathVariables": {}
+		},
+		{
+			"id": "994dda29-7a95-4aac-b176-df36fb3d3441",
+			"name": "16.1SchoolClassAdd",
+			"url": "http://203.72.210.191/nmns/Backend/WebService.asmx/SchoolClassAdd",
+			"description": null,
+			"data": [],
+			"dataMode": "raw",
+			"headerData": [
+				{
+					"key": "Content-Type",
+					"name": "Content-Type",
+					"value": "text/plain",
+					"type": "text"
+				}
+			],
+			"method": "POST",
+			"pathVariableData": [],
+			"queryParams": [],
+			"auth": null,
+			"events": null,
+			"folder": null,
+			"rawModeData": "{\r\n  \"ticket\":\"ST-12-IMCZUIlJfoOyZZjak7fy-oap01t\",\r\n  \"SchoolCity\": \"臺中市\",\r\n  \"SchoolDistrict\": \"西屯區\",\r\n  \"SchoolName\": \"大里國小\",  \r\n  \"SchoolClassName\": \"我們這一班test0114\",\r\n  \"Grade\": \"五年級\",\r\n  \"TeacherTel\": \"0-27868000\",\r\n  \"TeacherEmail\": \"sand0124@gmail.com\",  \r\n  \"TeacherCount\": 3\r\n}",
+			"headers": "Content-Type: text/plain\n",
+			"pathVariables": {}
+		},
+		{
+			"id": "a0c8a4de-affb-4e7f-86ec-cdec950cb8be",
+			"name": "13.Video--單筆(多筆)",
+			"url": "http://203.72.210.191/nmns/Backend/WebService.asmx/Video",
+			"description": null,
+			"data": [],
+			"dataMode": "raw",
+			"headerData": [],
+			"method": "POST",
+			"pathVariableData": [],
+			"queryParams": [],
+			"auth": null,
+			"events": null,
+			"folder": null,
+			"rawModeData": "{\n\"VideoId\": \"5af4d437-6969-4b3c-b804-1b6c96042054\"\n}",
+			"headers": "",
+			"pathVariables": {}
+		},
+		{
+			"id": "b44779b9-1e2d-405a-a3ca-9d50e97d9e35",
+			"name": "會員測試(APP登入)",
+			"url": "http://oap01t.nmns.edu.tw/cas/v1/tickets?username=s0000001&password=bd16776703",
+			"description": "",
+			"data": null,
+			"dataMode": null,
+			"headerData": [
+				{
+					"description": "",
+					"enabled": true,
+					"key": "Content-type",
+					"type": "text",
+					"value": "application/x-www-form-urlencoded"
+				}
+			],
+			"method": "POST",
+			"pathVariableData": [],
+			"queryParams": [
+				{
+					"key": "username",
+					"value": "s0000001",
+					"equals": true,
+					"description": "",
+					"enabled": true
+				},
+				{
+					"key": "password",
+					"value": "bd16776703",
+					"equals": true,
+					"description": "",
+					"enabled": true
+				}
+			],
+			"auth": null,
+			"events": null,
+			"folder": null,
+			"headers": "Content-type: application/x-www-form-urlencoded\n",
+			"pathVariables": {}
+		},
+		{
+			"id": "b7b4790d-2d0d-4f65-ac05-a131d8b22341",
+			"name": "24.SchoolClassStudent",
+			"url": "http://203.72.210.191/nmns/Backend/WebService.asmx/SchoolClassStudent",
+			"description": null,
+			"data": [],
+			"dataMode": "raw",
+			"headerData": [
+				{
+					"key": "Content-Type",
+					"name": "Content-Type",
+					"value": "text/plain",
+					"type": "text"
+				}
+			],
+			"method": "POST",
+			"pathVariableData": [],
+			"queryParams": [],
+			"auth": null,
+			"events": null,
+			"folder": null,
+			"rawModeData": "{\r\n    \"ticket\":\"ST-526-M1qOogDBmEhnkqEscXL6-oap01t\"\r\n}",
+			"headers": "Content-Type: text/plain\n",
+			"pathVariables": {}
+		},
+		{
+			"id": "be6be412-ced2-41b8-a312-3fa887eb9485",
+			"name": "22.DistributionAdd",
+			"url": "127.0.0.1/nmns2018/WebService.asmx/DistributionAdd",
+			"description": null,
+			"data": [],
+			"dataMode": "raw",
+			"headerData": [
+				{
+					"key": "Content-Type",
+					"name": "Content-Type",
+					"value": "text/plain",
+					"type": "text"
+				}
+			],
+			"method": "POST",
+			"pathVariableData": [],
+			"queryParams": [],
+			"auth": null,
+			"events": null,
+			"folder": null,
+			"rawModeData": "{\r\n    \"ticket\":\"ST-160-Adqdbrikc7RsdLqNThEa-oap01t\", //User ticket Session\r\n    \"ScheduleId\": \"446a8061-7fc8-4a55-bb0e-c336f67564d6\",\r\n    \"SchoolClassId\": \"1c8c431c-4ecf-413b-86d8-3e89ae9803ac\",\r\n    \"Distribution\": [\r\n        {\r\n            \"GroupNumber\": 1,\r\n            \"Topic\": [\r\n                {\r\n                    \"TopicId\": \"446a8061-7fc8-4a55-bb0e-c336f67564d6\",\r\n                    \"Sort\": 2,\r\n                    \"Cooperative\": [\r\n                        {\r\n                            \"CooperativeId\": \"446a8061-7fc8-4a55-bb0e-c336f67564d6\",      \r\n                            \"sysid\": \"775F0842222584D8E050A8C048170D75\"                      \r\n                        },\r\n                        {\r\n                            \"CooperativeId\": \"446a8061-7fc8-4a55-bb0e-c336f67564d6\",                            \r\n                            \"sysid\": \"775F0842222584D8E050A8C048170D75\"\r\n                        }\r\n                        ]\r\n                },\r\n                {\r\n                    \"TopicId\": \"446a8061-7fc8-4a55-bb0e-c336f67564d6\",\r\n                    \"Sort\":2 ,\r\n                    \"Cooperative\": [\r\n                        {\r\n                            \"CooperativeId\": \"446a8061-7fc8-4a55-bb0e-c336f67564d6\",      \r\n                            \"sysid\": \"775F0842222584D8E050A8C048170D75\"                      \r\n                        },\r\n                        {\r\n                            \"CooperativeId\": \"446a8061-7fc8-4a55-bb0e-c336f67564d6\",                            \r\n                            \"sysid\": \"775F0842222584D8E050A8C048170D75\"\r\n                        }\r\n                        ]\r\n                },\r\n                {\r\n                    \"TopicId\": \"446a8061-7fc8-4a55-bb0e-c336f67564d6\",\r\n                    \"Sort\": 3,\r\n                    \"Cooperative\": [\r\n                        {\r\n                            \"CooperativeId\": \"446a8061-7fc8-4a55-bb0e-c336f67564d6\",      \r\n                            \"sysid\": \"775F0842222584D8E050A8C048170D75\"                      \r\n                        },\r\n                        {\r\n                            \"CooperativeId\": \"446a8061-7fc8-4a55-bb0e-c336f67564d6\",                            \r\n                            \"sysid\": \"775F0842222584D8E050A8C048170D75\"\r\n                        }\r\n                    ]\r\n                }\r\n            ]\r\n        },\r\n    {\r\n            \"GroupNumber\": 2,\r\n            \"Topic\": [\r\n                {\r\n                    \"TopicId\": \"446a8061-7fc8-4a55-bb0e-c336f67564d6\",\r\n                    \"Sort\": 1,\r\n                    \"Cooperative\": [\r\n                        {\r\n                            \"CooperativeId\": \"446a8061-7fc8-4a55-bb0e-c336f67564d6\",      \r\n                            \"sysid\": \"775F0842222584D8E050A8C048170D75\"                      \r\n                        },\r\n                        {\r\n                            \"CooperativeId\": \"446a8061-7fc8-4a55-bb0e-c336f67564d6\",                            \r\n                            \"sysid\": \"775F0842222584D8E050A8C048170D75\"\r\n                        }\r\n                        ]\r\n                },\r\n                {\r\n                    \"TopicId\": \"446a8061-7fc8-4a55-bb0e-c336f67564d6\",                    \r\n                    \"Sort\": 2,\r\n                    \"Cooperative\": [\r\n                        {\r\n                            \"CooperativeId\": \"446a8061-7fc8-4a55-bb0e-c336f67564d6\",      \r\n                            \"sysid\": \"775F0842222584D8E050A8C048170D75\"                      \r\n                        },\r\n                        {\r\n                            \"CooperativeId\": \"446a8061-7fc8-4a55-bb0e-c336f67564d6\",                            \r\n                            \"sysid\": \"775F0842222584D8E050A8C048170D75\"\r\n                        }\r\n                        ]\r\n                }\r\n            ]\r\n        }\r\n    ]\r\n}",
+			"headers": "Content-Type: text/plain\n",
+			"pathVariables": {}
+		},
+		{
+			"id": "c9dd0532-1b97-43fc-9ed2-4283eeb724cd",
+			"name": "19.ScheduleList",
+			"url": "127.0.0.1/nmns2018/WebService.asmx/ScheduleList",
+			"description": null,
+			"data": [],
+			"dataMode": "raw",
+			"headerData": [
+				{
+					"key": "Content-Type",
+					"name": "Content-Type",
+					"value": "text/plain",
+					"type": "text"
+				}
+			],
+			"method": "POST",
+			"pathVariableData": [],
+			"queryParams": [],
+			"auth": null,
+			"events": null,
+			"folder": null,
+			"rawModeData": "{\r\n    \"ticket\":\"ST-160-Adqdbrikc7RsdLqNThEa-oap01t\", //User ticket Session\r\n}",
+			"headers": "Content-Type: text/plain\n",
+			"pathVariables": {}
+		},
+		{
+			"id": "ceabdbc2-9ab7-4592-bd27-0e48f678c5f4",
+			"name": "16.2SchoolClassGroup",
+			"url": "http://203.72.210.191/nmns/Backend/WebService.asmx/SchoolClassGroup",
+			"description": null,
+			"data": [],
+			"dataMode": "raw",
+			"headerData": [
+				{
+					"key": "Content-Type",
+					"name": "Content-Type",
+					"value": "text/plain",
+					"type": "text"
+				}
+			],
+			"method": "POST",
+			"pathVariableData": [],
+			"queryParams": [],
+			"auth": null,
+			"events": null,
+			"folder": null,
+			"rawModeData": "{\r\n  \"ticket\":\"ST-12-IMCZUIlJfoOyZZjak7fy-oap01t\",\r\n  \"SchoolClassId\": \"138215d4-8050-4788-9df0-9ac615322c95\"\r\n}",
+			"headers": "Content-Type: text/plain\n",
+			"pathVariables": {}
+		},
+		{
+			"id": "d0b5dd14-4314-4780-9641-565ebd9ee66b",
+			"name": "12.News--單筆(多筆)",
+			"url": "http://203.72.210.191/nmns/Backend/WebService.asmx/News",
+			"description": null,
+			"data": [],
+			"dataMode": "raw",
+			"headerData": [
+				{
+					"key": "Content-Type",
+					"name": "Content-Type",
+					"value": "text/plain",
+					"type": "text"
+				}
+			],
+			"method": "POST",
+			"pathVariableData": [],
+			"queryParams": [],
+			"auth": null,
+			"events": null,
+			"folder": null,
+			"rawModeData": "{\n\t\"NewsId\":\"849732aa-475e-4127-b1c6-32b36a4e0a38\"\n}\n",
+			"headers": "Content-Type: text/plain\n",
+			"pathVariables": {}
+		},
+		{
+			"id": "d6cc6d25-8f0c-4277-8ff5-b4691502201f",
+			"name": "16.09SchoolClassStudentDelete",
+			"url": "http://203.72.210.191/nmns/Backend/WebService.asmx/SchoolClassStudentDelete",
+			"description": null,
+			"data": [],
+			"dataMode": "raw",
+			"headerData": [
+				{
+					"key": "Content-Type",
+					"name": "Content-Type",
+					"value": "text/plain",
+					"type": "text"
+				}
+			],
+			"method": "POST",
+			"pathVariableData": [],
+			"queryParams": [],
+			"auth": null,
+			"events": null,
+			"folder": null,
+			"rawModeData": "{\r\n    \"ticket\":\"ST-526-M1qOogDBmEhnkqEscXL6-oap01t\",\r\n    \"SchoolClassId\": \"5302fae6-d363-42d9-9586-ba2777d7b115\",\r\n    \"sysid\": \"775F0842222584D8E050A8C048170D81\"\r\n}",
+			"headers": "Content-Type: text/plain\n",
+			"pathVariables": {}
+		},
+		{
+			"id": "deed7a79-f94f-41f8-9541-5ad36db7f907",
+			"name": "18.2ScheduleOrderAdd",
+			"url": "http://203.72.210.191/nmns/Backend/WebService.asmx/ScheduleOrderAdd",
+			"description": null,
+			"data": [],
+			"dataMode": "raw",
+			"headerData": [
+				{
+					"key": "Content-Type",
+					"name": "Content-Type",
+					"type": "text",
+					"value": "text/plain"
+				}
+			],
+			"method": "POST",
+			"pathVariableData": [],
+			"queryParams": [],
+			"auth": null,
+			"events": null,
+			"folder": null,
+			"rawModeData": "{\r\n    \"ticket\":\"ST-12-IMCZUIlJfoOyZZjak7fy-oap01t\",\r\n\t\"ScheduleId\": \"16b5202e-3ba2-4b20-b5d1-229c710bfdd0\" ,\r\n    \"SchoolClassId\": \"5302fae6-d363-42d9-9586-ba2777d7b115\",\r\n    \"DeviceCount\": 20\r\n}",
+			"headers": "Content-Type: text/plain\n",
+			"pathVariables": {}
+		},
+		{
+			"id": "df67932c-b528-4788-9d14-b44d0d944a26",
+			"name": "19.1ScheduleCancel",
+			"url": "http://203.72.210.191/nmns/Backend/WebService.asmx/ScheduleCancel",
+			"description": null,
+			"data": [],
+			"dataMode": "raw",
+			"headerData": [
+				{
+					"key": "Content-Type",
+					"name": "Content-Type",
+					"value": "text/plain",
+					"type": "text"
+				}
+			],
+			"method": "POST",
+			"pathVariableData": [],
+			"queryParams": [],
+			"auth": null,
+			"events": null,
+			"folder": null,
+			"rawModeData": "{\r\n    \"ticket\":\"ST-12-IMCZUIlJfoOyZZjak7fy-oap01t\",\r\n    \"ScheduleId\": \"b77e10e5-c14e-409b-ba71-c44696fe90ca\"\r\n}",
+			"headers": "Content-Type: text/plain\n",
+			"pathVariables": {}
+		},
+		{
+			"id": "e5582257-6668-4dcf-b836-c625c44cd5d5",
+			"name": "21Distribution",
+			"url": "http://203.72.210.191/nmns/Backend/WebService.asmx/Distribution",
+			"description": null,
+			"data": [],
+			"dataMode": "raw",
+			"headerData": [
+				{
+					"key": "Content-Type",
+					"name": "Content-Type",
+					"value": "text/plain",
+					"type": "text"
+				}
+			],
+			"method": "POST",
+			"pathVariableData": [],
+			"queryParams": [],
+			"auth": null,
+			"events": null,
+			"folder": null,
+			"rawModeData": "{\r\n    \"ticket\":\"ST-12-IMCZUIlJfoOyZZjak7fy-oap01t\",\r\n    \"ScheduleId\": \"16b5202e-3ba2-4b20-b5d1-229c710bfdd0\",\r\n    \"SchoolClassId\": \"5302fae6-d363-42d9-9586-ba2777d7b115\"\r\n}",
+			"headers": "Content-Type: text/plain\n",
+			"pathVariables": {}
+		},
+		{
+			"id": "e5b9c445-eeac-47f1-9f49-ec56e693ab72",
+			"name": "16.4SchoolClassDelete",
+			"url": "http://203.72.210.191/nmns/Backend/WebService.asmx/SchoolClassDelete",
+			"description": null,
+			"data": [],
+			"dataMode": "raw",
+			"headerData": [
+				{
+					"key": "Content-Type",
+					"name": "Content-Type",
+					"value": "text/plain",
+					"type": "text"
+				}
+			],
+			"method": "POST",
+			"pathVariableData": [],
+			"queryParams": [],
+			"auth": null,
+			"events": null,
+			"folder": null,
+			"rawModeData": "{\r\n    \"ticket\":\"ST-12-IMCZUIlJfoOyZZjak7fy-oap01t\", \r\n    \"SchoolClassId\": \"542b017b-6e9a-4bc2-b675-4931a13e09ed\"\r\n}",
+			"headers": "Content-Type: text/plain\n",
+			"pathVariables": {}
+		},
+		{
+			"id": "e6249eef-7b50-484f-b25a-deea6068df2c",
+			"name": "15.4TutorialFileUpload",
+			"url": "http://203.72.210.191/nmns/Backend/WebService.asmx/TutorialFileUpload",
+			"description": null,
+			"data": [
+				{
+					"key": "file",
+					"type": "file",
+					"value": ""
+				}
+			],
+			"dataMode": "params",
+			"headerData": [
+				{
+					"key": "Content-Type",
+					"name": "Content-Type",
+					"type": "text",
+					"value": "text/plain"
+				},
+				{
+					"key": "files",
+					"value": "",
+					"description": "",
+					"type": "text",
+					"enabled": false
+				}
+			],
+			"method": "POST",
+			"pathVariableData": [],
+			"queryParams": [],
+			"auth": null,
+			"events": null,
+			"folder": null,
+			"headers": "Content-Type: text/plain\n//files: \n",
+			"pathVariables": {}
+		},
+		{
+			"id": "efa20f76-0755-4e31-a191-4991fc22bb9a",
+			"name": "11.Index",
+			"url": "http://203.72.210.191/nmns/Backend/WebService.asmx/Index",
+			"description": null,
+			"data": null,
+			"dataMode": null,
+			"headerData": [],
+			"method": "GET",
+			"pathVariableData": [],
+			"queryParams": [],
+			"auth": null,
+			"events": null,
+			"folder": null,
+			"headers": "",
+			"pathVariables": {}
+		},
+		{
+			"id": "f13f2a27-f3e9-462a-8a60-9d3931d293bd",
+			"name": "AppFileUpload",
+			"url": "http://203.72.210.191/nmns/Backend/WebService.asmx/AppFileUpload",
+			"description": null,
+			"data": [],
+			"dataMode": "raw",
+			"headerData": [
+				{
+					"key": "Content-Type",
+					"name": "Content-Type",
+					"type": "text",
+					"value": "text/plain"
+				}
+			],
+			"method": "POST",
+			"pathVariableData": [],
+			"queryParams": [],
+			"auth": null,
+			"events": null,
+			"folder": null,
+			"rawModeData": "{\r\n    \"ticket\":\"ST-160-Adqdbrikc7RsdLqNThEa-oap01t\",\r\n    \"TutorialId\": \"6071ee9c-5170-43e5-af2b-5d46419255e7\",\r\n    \"ServiceId\": \"446a8061-7fc8-4a55-bb0e-c336f67564d6\",\r\n    \"TutorialType\": \"教案分享\",\r\n    \"Title\": \"「探索植物」行動探索學習體驗營(適合國小五年級)\",\r\n    \"SchoolName\": \"台中大里國小....\",\r\n    \"Grade\": \"五年級\",    \r\n    \"TutorialPdf\": \"http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.pdf\"\r\n}",
+			"headers": "Content-Type: text/plain\n",
+			"pathVariables": {}
+		},
+		{
+			"id": "fb6dcf42-a85b-4f23-a488-a4fe941aa127",
+			"name": "0.getArea",
+			"url": "http://203.72.210.191/nmns/Backend/WebService.asmx/getArea",
+			"description": null,
+			"data": null,
+			"dataMode": null,
+			"headerData": [
+				{
+					"key": "Content-Type",
+					"value": "application/x-www-form-urlencoded",
+					"enabled": true
+				}
+			],
+			"method": "GET",
+			"pathVariableData": [],
+			"queryParams": [],
+			"auth": null,
+			"events": null,
+			"folder": null,
+			"headers": "Content-Type: application/x-www-form-urlencoded\n",
+			"pathVariables": {}
+		},
+		{
+			"id": "fc3052ef-17bf-471c-abfb-a6e8e7b84ffb",
+			"name": "15.3TutorialEdit",
+			"url": "http://203.72.210.191/nmns/Backend/WebService.asmx/TutorialEdit",
+			"description": null,
+			"data": [],
+			"dataMode": "raw",
+			"headerData": [
+				{
+					"key": "Content-Type",
+					"name": "Content-Type",
+					"type": "text",
+					"value": "text/plain"
+				}
+			],
+			"method": "POST",
+			"pathVariableData": [],
+			"queryParams": [],
+			"auth": null,
+			"events": null,
+			"folder": null,
+			"rawModeData": "{\r\n  \"ticket\":\"ST-12-IMCZUIlJfoOyZZjak7fy-oap01t\",\r\n  \"ServiceId\": \"dc7274b0-2d31-4930-80c8-25c2ed5aeeb8\",\r\n  \"ServiceTitle\": \"親子兒童行動悠遊學習\",\r\n  \"TutorialId\": \"d0417312-bf35-47fe-b17d-45f2be07d031\",\r\n  \"TutorialType\": \"教案分享\",\r\n  \"Title\": \"「探索植物」行動探索學習體驗營(適合國小五年級)\",\r\n        \"SchoolName\": \"台中大里國小\",\r\n        \"Teacher\": \"孔夫子5\",\r\n        \"Grade\": \"f\",\r\n        \"TutorialPdf\": \"http://203.72.210.191/nmns/Backend/adm//upload/file_upload/http://203.72.210.191/nmns/Backend/adm//upload/file_upload/87064b82-08e3-452d-92eb-cba5fad006e6-Thehoth-Seo-Seo-web-code.ico\"\r\n}",
+			"headers": "Content-Type: text/plain\n",
+			"pathVariables": {}
+		}
+	]
+}

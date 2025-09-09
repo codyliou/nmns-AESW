@@ -1,0 +1,11 @@
+//[Post/SchoolClass/student/Add]學生加入班級
+
+{
+    "ticket":"ST-160-Adqdbrikc7RsdLqNThEa-oap01t", //User ticket Session
+    "SchoolCount": "AAA0001"
+}
+//回傳
+{
+    "Success": true,  //回傳資訊(true=正確,false=錯誤)
+    "Message": "xxxxx"
+}

@@ -1,0 +1,13 @@
+//[APP/saveTakePicRecord]學生平板，記錄使用者完成拍照
+{
+    "ticket": "ST-160-Adqdbrikc7RsdLqNThEa-oap01t", //User ticket Session
+    "SchoolClassId": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac", //行程ID
+    "TopicId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",  //題目ID
+    "File": "http://cms.brightideas.com.tw/nthu/Backend/Uploads/201812/0867b96e-9793-4bae-814f-da2b2d62a6c3.jpg" //上傳的檔案路徑
+}
+
+
+{
+    "Success": true,  //回傳資訊(true=正確,false=錯誤)
+    "Message": "xxxxx"
+}

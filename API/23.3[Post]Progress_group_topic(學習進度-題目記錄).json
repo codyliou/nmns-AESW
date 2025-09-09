@@ -1,0 +1,24 @@
+//[Post/Progress/Group/Topic]學習進度-分組記錄-整組題目單
+{
+    "ticket": "ST-160-Adqdbrikc7RsdLqNThEa-oap01t", //User ticket Session
+    "ScheduleId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+    "SchoolClassId": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac",
+    "sysid": "775F0842222584D8E050A8C048170D75"     //學生sysid
+}
+//正確回慱
+{
+    "Title": "「人文社會」行動探索學習體驗營(適合國小四、五年級)",
+    "SchoolName": "大里國小",
+    "SchoolClassName": "我們這一班",
+    "GrouptCount": 3,
+    "Topic": [
+        {
+            "TopicId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+            "TopicType": "群組",
+        },
+        {
+            "TopicId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+            "TopicType": "群組",
+        }
+    ]
+}

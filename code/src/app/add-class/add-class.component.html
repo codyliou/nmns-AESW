@@ -1,0 +1,55 @@
+<div class="modal fade" id="promiseResult" tabindex="-1" role="dialog" aria-labelledby="promiseResultTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+            <div class="modal-body text-center mt-5">
+                <h5 class="text-danger">提示</h5>
+                {{ data.Success ? '加入成功' : data.Message }}
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="noLogin" tabindex="-1" role="dialog" aria-labelledby="noLoginTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+            <div class="modal-body text-center mt-5">
+                <h5 class="text-danger">提示</h5>
+                您好，您尚未登入，無法加入班級!請先登入後，再掃描=QR-Code才能加入班級。
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="qrcodeModalCenter" tabindex="-1" role="dialog" aria-labelledby="qrcodeCenterTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title text-primary">班級QRcode</h5>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+            <div class="modal-body text-center">
+                以下為班級加入代碼與QRcode，請老師於活動前提供給同學，以加入本班級！
+                <h5 class="my-3">班級代碼：<span class="text-warning">{{ qrcode }}</span></h5>
+                <app-qrcode [data]="baseUrl + qrcode"></app-qrcode>
+            </div>
+            <div class="modal-footer">
+                <div class="mr-md-5">
+                    <div class="custom-control custom-checkbox mr-sm-2">
+                        <input type="checkbox" class="custom-control-input" [(ngModel)]="isConfirm" id="customControlAutosizing" value="true" >
+                        <label class="custom-control-label" for="customControlAutosizing">
+                            <span class="text-danger">*</span>我已詳閱並同意<a href="javascript:void(0)" (click)="goPersonalInfoPage();" title="個資聲明" target="_new">個資聲明</a>。
+                        </label>
+                    </div>
+                </div>
+                <button type="button" class="btn btn-secondary mx-2" (click)="join()">加入</button>
+                <button type="button" class="btn btn-secondary mx-2" data-dismiss="modal">離開</button>
+            </div>
+        </div>
+    </div>
+</div>

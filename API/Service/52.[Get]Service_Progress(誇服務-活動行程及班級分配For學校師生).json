@@ -1,0 +1,103 @@
+//[Get/Service/Progress/]跨服務下載學習進度
+{
+    "ServiceID": "ST-160-Adqdbrikc7RsdLqNThEa-oap01t", //ServiceID
+    "scheduleTime": "2018/11"
+}
+//正確回慱
+[
+    {
+        "ServiceId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+        "ServiceTitle": "親子兒童行動悠遊學習",
+        "Schedule": {
+            "ScheduleId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+            "ScheduleCloseTime": "2018/10/23 12:00",
+            "Title": "「人文社會」行動探索學習體驗營(適合國小四、五年級)",
+            "StudentCount": 20,
+            //"Done": 30,
+            "ScheduleKeyword": [
+                "魚",
+                "石班",
+                "蜻蜓",
+                "青蛙"
+            ],
+            "ScheduleType": "水中生物",
+            "Itinerary": "自由行程",
+            "ScheduleMap": [
+                {
+                    "Place": "人類文化廳-大洋洲-事物的認識與描述(1F)",
+                    "Ap_id": 527
+                },
+                {
+                    "Place": "人類文化廳-大洋洲-事物的認識與描述(1F)",
+                    "Ap_id": 527
+                }
+            ]
+        },
+        "SchoolClass": {
+            "SchoolClassId": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac",
+            "SchoolName": "大里國小",
+            "SchoolClassName": "我們這一班",
+            "Grade": "五年級",
+            "GrouptCount": 3,
+            "Teacher": {
+                "sysid": "775F0842222584D8E050A8C048170D75",
+                "name": "葉教授"
+            },
+            "Studentgroup": [
+                {
+                    "sysid": "775F0842222584D8E050A8C048170D75",
+                    "Name": "王小無",
+                    "GroupCount": 0,
+                    "CaptainStudent": null,
+                    "Topic": [
+                        {
+                            "TopicId": "446a8061-7fc8-4a55-bb0e-c336f67564d6", //題目ID
+                            "Title": "A：新石器的磨穀用具", //題目標題
+                            "TopicType": "共學題", //答題方式
+                            "Sort": 1, //排序
+                            "Status": True, //共學題狀態[True=己作答,false未作答]
+                        },
+                        {
+                            "TopicId": "446a8061-7fc8-4a55-bb0e-c336f67564d6", //題目ID
+                            "Title": "A：適合煮東西的陶器(群組題)", //題目標題
+                            "TopicType": "選擇題", //答題方式
+                            "Sort": 2,
+                            "Status": True, //共學題狀態[True=己作答,false未作答]
+                        }
+                    },
+                    {
+                        "sysid": "775F0842222584D8E050A8C048170D75",
+                        "Name": "王小一",
+                        "GroupCount": 1,
+                        "CaptainStudent": null,
+                        "Topic": [
+                            {
+                                "TopicId": "446a8061-7fc8-4a55-bb0e-c336f67564d6", //題目ID
+                                "Title": "A：新石器的磨穀用具", //題目標題
+                                "TopicType": "共學題", //答題方式
+                                "Sort": 1, //排序
+                                "Status": "True", //共學題狀態[True=己作答,false未作答]
+                                "Cooperative"{
+                                    "CooperativeId": "775F0842222584D8E050A8C048170D75",
+                                    "Title": "斑狀安山岩",
+                                    "Introduction": "斑狀安山岩，可肉眼看到黑色結晶以及米粒狀的顆粒，俗稱麥飯石。",
+                                }
+                            },
+                            {
+                                "TopicId": "446a8061-7fc8-4a55-bb0e-c336f67564d6", //題目ID
+                                "Title": "A：適合煮東西的陶器(群組題)", //題目標題
+                                "TopicType": "選擇題", //答題方式
+                                "Sort": 2,
+                                "Status": "True", //共學題狀態[True=己作答,false未作答]
+                            }
+                        },
+                        {
+                            "sysid": "775F0842222584D8E050A8C048170D75",
+                            "Name": "王小二",
+                            "GroupCount": 1,
+                            "CaptainStudent": 1
+                        }
+                    ]
+                }
+            }
+        ]

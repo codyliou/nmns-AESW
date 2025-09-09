@@ -1,0 +1,15 @@
+//[App/PastTourList]取得過去行程記錄
+{
+    "ticket": "ST-160-Adqdbrikc7RsdLqNThEa-oap01t"
+}
+//回傳訊息
+[
+    {
+        "ScheduleId": "446a8061-7fc8-4a55-bb0e-c336f67564d6", //行程GUID
+        "ScheduleCloseTime": "2018/10/23 12:00", //行程日期
+        "Title": "「人文社會」行動探索學習體驗營(適合國小四、五年級)", //行程名稱
+        "StudentCount": 20, //行程參與學生總數
+        "GrouptCount": 3, //行程對伍總數
+    },
+    {} //多筆
+]

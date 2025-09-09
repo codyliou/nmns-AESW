@@ -1,0 +1,18 @@
+//smart/lotteryexchange
+{
+    "sysid": "ST-160-Adqdbrikc7RsdLqNThEa-oap01t",
+    "lotteryId":"1c8c431c-4ecf-413b-86d8-3e89ae9803ac"
+}
+//Error回傳
+{
+    "Success": false,  //回傳資訊(true=正確,錯誤回傳False)
+    "Message": "xxxxx"
+    //Server需驗會員sysid,lotteryId
+    //需判斷是否已被兌換
+    //需判斷是否符合兌換內的日期    
+}
+//正確回傳
+{
+    "Success": true,  //回傳資訊(true=正確,錯誤回傳False)
+    "Message": "您已成功兌換此贈品"     
+}

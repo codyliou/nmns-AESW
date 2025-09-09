@@ -1,0 +1,17 @@
+//[GET/User]會員登入
+{
+    "ticket":"ST-160-Adqdbrikc7RsdLqNThEa-oap01t"
+}
+
+//回傳
+{
+    "sysid": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac", //會員唯一識別碼
+    "FirstLogin": false,  //是否為初次登入
+    "nickname": "cody",
+    "name": "劉世程",
+    "Identity":null,  //會員身份Null=無,1=教師,2=學生
+    /*以下為For平板使用*/
+    "ScheduleId": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac", //當日參與的行程ID
+    "SchoolClassId": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac", //當日參與的班級
+    "CaptainStudent": 1 //是否為該班的隊長
+}

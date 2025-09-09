@@ -1,0 +1,14 @@
+//[AppFileUpload]學生平板上傳圖片、影片、聲音之檔案
+{    
+    "File": "FileUpload" //上傳的檔案
+}
+
+
+{
+    "File": "http://cms.brightideas.com.tw/nthu/Backend/Uploads/201812/0867b96e-9793-4bae-814f-da2b2d62a6c3.jpg"
+}
+
+{   
+    "Success": error,  //回傳資訊(true=正確,false=錯誤)
+    "Message": "xxxxx"
+}

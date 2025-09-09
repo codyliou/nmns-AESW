@@ -1,0 +1,118 @@
+<!-- Header -->
+<section class="banner">
+    <div>
+        <h4>班級管理</h4>
+    </div>
+</section>
+
+<section id="content">
+    <div class="container">
+
+        <!-- Breadcrumbs-->
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a accesskey="U" routerLink="/" title="主選單區" class="js-scroll-trigger">:::</a></li>
+            <li class="breadcrumb-item"><a routerLink="/" title="首頁"><i class="fas fa-home"></i></a></li>
+            <li class="breadcrumb-item"><a routerLink="/teacher" title="老師專區">老師專區</a></li>
+            <li class="breadcrumb-item"><a routerLink="/schedule" title="我的科博行程">我的科博行程</a></li>
+            <li class="breadcrumb-item active">班級管理</li>
+        </ol>
+
+        <div class="row">
+            <!-- 班級管理 -->
+            <div class="col-12 my-5 text-center">
+                <h4 class="mb-5">班級管理</h4>
+                <h5 class="text-center text-secondary">班級成員僅可匯入一次，請確認檔案無誤後再儲存。</h5>
+            </div>
+            <div class="col-12 mb-5 text-left">
+
+                <!-- 檔案上傳 -->
+                <input type="button" class="btn btn-primary m-3 px-3" value="檔案上傳" (click)="file.click()">
+                <input #file style="display: none;" type="file" class="btn btn-primary m-3 px-3" value="檔案上傳" accept=".csv" (change)="upload($event.target.files)">
+                <span class="text-secondary">{{ file.name }}</span>
+                <span class="ml-3 d-block small text-secondary">※ 上傳的檔案，限範本的CSV檔。請您先下載<a href="/assets/document/會員匯入範本.csv" download>此範本</a>，並依範本中的格式填寫資料後上傳。</span>
+                <span class="ml-3 d-block small text-secondary">　 點此觀看<a href="/assets/document/批次建立帳號流程說明.pdf" download>上傳步驟說明</a></span>
+
+                <hr>
+
+                <table class="table table-hover table-stack bg-white" border="0" cellpadding="0" cellspacing="0">
+                    <thead>
+                        <tr class="bg-secondary text-light">
+                            <th>姓名</th>
+                            <th>身分證字號</th>
+                            <th>E-mail</th>
+                            <th>生日</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <ng-template ngFor let-item [ngForOf]="data">
+                            <tr *ngIf="item.errorMessage.length === 0; else errorRow"
+                                [ngClass]="{ 'table-danger': !item.isSuccess && item.resultMessage }">
+                                <td data-th="姓名">{{ item.name }}</td>
+                                <td data-th="身分證字號">{{ item.idNumber }}</td>
+                                <td data-th="E-mail">{{ item.email }}</td>
+                                <td data-th="生日">{{ item.birthday }}</td>
+                            </tr>
+                            <ng-template #errorRow>
+                                <tr class="table-danger">
+                                    <td data-th="姓名">{{ item.name }}</td>
+                                    <td data-th="身分證字號">{{ item.idNumber }}</td>
+                                    <td data-th="E-mail">{{ item.email }}</td>
+                                    <td data-th="生日">{{ item.birthday}}</td>
+                                </tr>
+                                <tr class="table-danger">
+                                    <td colspan="3" class="small py-1">
+                                        <small>格式錯誤：{{ item.errorMessage }}</small>
+                                    </td>
+                                </tr>
+                            </ng-template>
+                        </ng-template>
+                    </tbody>
+                </table>
+
+                <hr>
+
+                <div class="custom-control custom-checkbox mb-2">
+                    <input type="checkbox" class="custom-control-input" id="agree" [(ngModel)]="agree">
+                    <label class="custom-control-label" for="agree">
+                        <strong>我同意科博館會員<a href="https://account.nmns.edu.tw/main/register/privacy" title="隱私權及資訊安全政策(另開新視窗)" target="_blank">隱私權及資訊安全政策</a>與<a href="https://account.nmns.edu.tw/main/register/terms" title="服務條款(另開新視窗)" target="_blank">服務條款</a></strong>
+                    </label>
+                </div>
+
+                <hr>
+
+                <div class="col-12 text-center mt-2">
+                    <a routerLink="/class-list" title="返回" class="btn btn-secondary px-4 mx-2">返回</a>
+                    <a href="javascript:void(0)" title="上傳" class="btn btn-danger m-3 px-5" (click)="data.length > 0 && import()" >確定送出</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="modal fade" id="successResult" tabindex="-1" role="dialog" aria-labelledby="successResultTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+            <div class="modal-body text-center mt-5">
+                <h5 class="text-danger">訊息</h5>
+                上傳成功
+            </div>
+            <div class="modal-footer">
+                <a [routerLink]="['/class-list-imported', schoolCount]" ><button type="button" class="btn btn-secondary mx-2" data-dismiss="modal">確定</button></a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="errorResult" tabindex="-1" role="dialog" aria-labelledby="errorResultTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+            <div class="modal-body text-center mt-5">
+                <h5 class="text-danger">訊息</h5>
+                上傳失敗，請與本網站管理人聯繫：04-23226940#733。
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary mx-2" data-dismiss="modal">確定</button>
+            </div>
+        </div>
+    </div>
+</div>

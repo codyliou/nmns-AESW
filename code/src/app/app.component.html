@@ -1,0 +1,21 @@
+<div id="page-top" [ngClass]="{ 'innerpage' : isInnerPage, 'home' : !isInnerPage }">
+
+    <div id="animation_container" style="position: absolute; bottom: -48px;background-color:rgba(255, 255, 255, 1.00)">
+        <canvas id="canvas" width="1920" height="3000" style="position: absolute; display: block; background-color:rgba(255, 255, 255, 1.00);"></canvas>
+        <div id="dom_overlay_container" style="pointer-events:none; overflow:hidden; position: absolute; left: 0px; top: 0px; display: block;">
+        </div>
+    </div>
+
+    <app-nav *ngIf="!onPage"></app-nav>
+
+    <router-outlet></router-outlet>
+
+    <app-footer *ngIf="!onPage"></app-footer>
+
+    <app-modal *ngIf="!onPage" ></app-modal>
+</div>
+
+<!-- Loading -->
+<div class="fa-4x z-top" *ngIf="isLoading" >
+    <i class="fas fa-spinner fa-spin"></i>
+</div>

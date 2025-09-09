@@ -1,0 +1,95 @@
+<!-- Header -->
+<section class="banner">
+    <div class="longtitle">
+        <h4>學習成果與教案上傳</h4>
+    </div>
+</section>
+
+<section id="content">
+    <div class="container">
+
+        <!-- Breadcrumbs-->
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a accesskey="U" routerLink="/" title="主選單區" class="js-scroll-trigger">:::</a></li>
+            <li class="breadcrumb-item"><a routerLink="/" title="首頁"><i class="fas fa-home"></i></a></li>
+            <li class="breadcrumb-item"><a routerLink="/teacher" title="老師專區">老師專區</a></li>
+            <li class="breadcrumb-item active">學習成果與教案上傳</li>
+        </ol>
+
+        <div class="row">
+            <!-- 學習成果與教案上傳 -->
+            <div class="col-12 my-5 text-center">
+                <h4 class="mb-5">學習成果與教案上傳</h4>
+                <div class="row mt-5">
+                    <hr>
+                    <table *ngIf="data" class="table table-hover table-stack short-th bg-white" border="0" cellpadding="0" cellspacing="0">
+                        <thead>
+                            <tr class="bg-secondary text-light">
+                                <th>服務</th>
+                                <th>學校名稱</th>
+                                <th>老師</th>
+                                <th>標題</th>
+                                <th>類型</th>
+                                <th>發表日期</th>
+                                <th>編輯</th>
+                                <th>刪除</th>
+                            </tr>
+                        </thead>
+                        <tbody class="sm-small">
+                            <tr class="border-bottom" *ngFor="let item of data">
+                                <td data-th="服務">{{ item.ServiceTitle }}</td>
+                                <td data-th="學校名稱">{{ item.SchoolName }}</td>
+                                <td data-th="老師">{{ item.Teacher }}</td>
+                                <td data-th="標題" align="left">{{ item.Title }}</td>
+                                <td data-th="類型">{{ item.TutorialType }}</td>
+                                <td data-th="發表日期">{{ item.CreateTime }}</td>
+                                <td data-th="編輯">
+                                    <a [routerLink]="['/report-plan-edit', item.TutorialId]" title="編輯" class="text-warning mx-2"><i class="fas fa-pen"></i></a>
+                                </td>
+                                <td data-th="刪除">
+                                    <a href="javascript:void()" data-toggle="modal" data-target="#deleteModalCenter" (click)="readyToDelete = item" title="刪除" class="text-danger mx-2"><i class="fas fa-trash-alt"></i></a>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <hr>
+                    <div class="col-12 text-center mt-2">
+                        <a routerLink="/report-plan-edit" title="教案上傳" class="btn btn-primary m-3">
+                            <i class="fas fa-upload"></i> 檔案上傳
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Modal -->
+<div class="modal fade" id="deleteModalCenter" tabindex="-1" role="dialog" aria-labelledby="deleteModalCenterTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+            <div class="modal-body text-center mt-5">
+                <h5 class="text-danger">資料刪除即無法復原</h5>
+                請確認是否要刪除？
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary mx-2" data-dismiss="modal">取消</button>
+                <button type="button" class="btn btn-danger mx-2" (click)="delete(readyToDelete)">刪除</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="promiseResult" tabindex="-1" role="dialog" aria-labelledby="promiseResultTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+            <div class="modal-body text-center mt-5">
+                <h5 class="text-danger">移除失敗</h5>
+                {{ promiseResult }}
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary mx-2" data-dismiss="modal">確定</button>
+            </div>
+        </div>
+    </div>
+</div>

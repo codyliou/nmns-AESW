@@ -1,0 +1,11 @@
+//[DELETE/SchoolClassStudentDelete]建立踼出班級學生
+{
+    "ticket": "ST-160-Adqdbrikc7RsdLqNThEa-oap01t",
+    "SchoolClassId": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac",
+    "sysid": "775F0842222584D8E050A8C048170D75"
+}
+//回傳
+{
+    "Success": true,  //回傳資訊(true=正確,false=錯誤)
+    "Message": "xxxxx"
+}

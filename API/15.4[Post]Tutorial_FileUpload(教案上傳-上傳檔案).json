@@ -1,0 +1,9 @@
+//[Post/Tutorial/FileUpload]教案上傳-上傳檔案
+//Content-Type: multipart/form-data
+{
+    "file": "C:\Users\cody.BRIGHTIDEAS\Downloads\教育雲學習歷程xAPI規格v1.0.pdf"
+}
+//回傳(上述只要傳上有變更的欄位)
+{
+ URL
+}

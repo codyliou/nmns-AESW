@@ -1,0 +1,27 @@
+//[AppListTopic]平板任務-學生-任務題目列表
+{
+    "ticket": "ST-160-Adqdbrikc7RsdLqNThEa-oap01t", //User ticket Session
+    "ScheduleId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+    "SchoolClassId": "446a8061-7fc8-4a55-bb0e-c336f67564d6"
+}
+//正確帶入班級資訊及活動行程下的題庫(帶入該學生的題目資料)
+//需注意"topicType": "群組題"則要去掉[群組]母題，只要列出群組子題項目
+{
+    "Title": "「人文社會」行動探索學習體驗營(適合國小四、五年級)",
+    "Topic": [
+        {
+            "TopicId": "446a8061-7fc8-4a55-bb0e-c336f67564d6", //題目ID
+            "Title": "A：新石器的磨穀用具", //題目標題
+            "TopicType": "共學題", //答題方式
+            "Sort": 1, //排序
+            "Status": "True", //共學題狀態[True=己作答,false未作答]
+        },
+        {
+            "TopicId": "446a8061-7fc8-4a55-bb0e-c336f67564d6", //題目ID
+            "Title": "A：適合煮東西的陶器(群組題)", //題目標題
+            "TopicType": "選擇題", //答題方式
+            "Sort": 2,
+            "Status": "True", //共學題狀態[True=己作答,false未作答]
+        }
+    ]
+}

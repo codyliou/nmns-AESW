@@ -1,0 +1,31 @@
+//[App/TourListMap]平板任務-學生-取得目前活動行程
+{
+    "ticket": "ST-160-Adqdbrikc7RsdLqNThEa-oap01t",
+    "ScheduleId": "446a8061-7fc8-4a55-bb0e-c336f67564d6"
+}
+//回傳MAP資訊
+{
+    "data": [
+        {
+            "title": "人類文化廳",
+            "area": [
+                {
+                    "title": "大洋洲",
+                    "exh_list": [
+                        {
+                            "ap_id": 525,
+                            "floor": -1,
+                            "title": "事物的認識與描述"
+                        },
+                        {
+                            "ap_id": 276,
+                            "floor": -1,
+                            "title": "人形雕像"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
+//APP顯示【人類文化廳-大洋洲-事物的認識與描述(1F)】

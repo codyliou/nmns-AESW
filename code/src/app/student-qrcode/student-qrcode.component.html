@@ -1,0 +1,42 @@
+<!-- Header -->
+<section class="banner">
+    <div>
+        <h4>我的科博行程</h4>
+    </div>
+</section>
+
+<section id="content">
+    <div class="container">
+
+        <!-- Breadcrumbs-->
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a accesskey="U" routerLink="/" title="主選單區" class="js-scroll-trigger">:::</a></li>
+            <li class="breadcrumb-item"><a routerLink="/" title="首頁"><i class="fas fa-home"></i></a></li>
+            <li class="breadcrumb-item"><a routerLink="/teacher" title="老師專區">老師專區</a></li>
+            <li class="breadcrumb-item"><a routerLink="/schedule" title="我的科博行程">我的科博行程</a></li>
+            <li class="breadcrumb-item active">學生QRcode</li>
+        </ol>
+
+        <div class="row">
+            <!-- 我的科博行程 -->
+            <div class="col-12 my-5 text-center" id="class">
+                <h4 class="mb-5">我的科博行程</h4>
+                <div class="row mt-5" *ngIf="data">
+                    <hr>
+                    <div class="col-12 text-center text-white bg-secondary"><h5 class="pt-3 mt-1">{{ data.SchoolName }} {{ data.SchoolClassName }} 學生清單</h5></div>
+                    
+                    <div class="col-md-3 col-6 p-4 border-bottom" *ngFor="let student of data.Studentgroup">
+                        <!-- <img src="img/qrcode.jpg" [alt]="student.Name" class="img-fluid d-block"> -->
+                        <app-qrcode [data]="student.sysid" [className]="'img-fluid d-block'"></app-qrcode>
+                        {{ student.Name }}
+                    </div>
+                    
+                    <hr>
+                    <div class="col-12 text-center mt-3">
+                        <a routerLink="/schedule" title="返回" class="btn btn-secondary m-3 px-3">返回</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

@@ -1,0 +1,22 @@
+//smart/lotteryplay
+{
+    "ticket": "ST-160-Adqdbrikc7RsdLqNThEa-oap01t"
+}
+
+
+//Error回傳
+{
+    "Success": false,  //回傳資訊(true=正確,錯誤回傳False)
+    "Message": "xxxxx"
+}
+{
+    "LotteryId":"1c8c431c-4ecf-413b-86d8-3e89ae9803ac",
+    "LotteryTitle":"科博相簿",
+    "LotteryInfo": "科博相簿裡的自動鉛筆筆芯一個",
+    "Image": [
+        "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.jpg",
+        "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.jpg",
+        "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.jpg"
+    ]
+}
+//Server需驗證每個帳號每日只能進行1次

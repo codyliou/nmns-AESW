@@ -1,0 +1,40 @@
+//[Post/SchoolClass]班級資訊
+{
+  "ticket":"ST-160-Adqdbrikc7RsdLqNThEa-oap01t" //User ticket Session
+}
+//回傳班級資訊(帶入該老師,學生的班級資料)
+[
+  {
+    "SchoolClassId": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac",
+    "SchoolCity": "臺中市",
+    "SchoolDistrict": "西屯區",
+    "SchoolName": "大里國小",
+    "SchoolCount": "AAA0001",
+    "SchoolClassName": "我們這一班",
+    "Grade": "五年級",
+    "TeacherTel": "0-27868000",
+    "TeacherEmail": "sand0124@gmail.com",
+    "TeacherCount": 3,
+    "StudentCount": 20
+  }, //,{} 代表第2筆以上之資料    
+  {
+    "SchoolClassId": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac",
+    "SchoolCity": "臺中市",
+    "SchoolDistrict": "西屯區",
+    "SchoolName": "大里國小",
+    "SchoolCount": "AAA0001",
+    "SchoolClassName": "我們這一班",
+    "Grade": "五年級",
+    "TeacherTel": "0-27868000",
+    "TeacherEmail": "sand0124@gmail.com",
+    "TeacherCount": 3,
+    "StudentCount": 20,
+  }
+]
+
+//錯誤回慱訊息(正確則直接傳true)
+{
+  "Success": true,  //回傳資訊(true=正確,false=錯誤)
+  "Message": "xxxxx"
+}
+

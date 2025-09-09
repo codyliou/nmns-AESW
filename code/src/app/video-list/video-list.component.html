@@ -1,0 +1,60 @@
+<!-- Header -->
+<section class="banner">
+    <div>
+        <h4>宣傳影片</h4>
+        <h5>VIDEO</h5>
+    </div>
+</section>
+
+<section id="content">
+    <div class="container">
+
+        <!-- Breadcrumbs-->
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a accesskey="U" routerLink="/" title="主選單區" class="js-scroll-trigger">:::</a></li>
+            <li class="breadcrumb-item"><a routerLink="/" title="首頁"><i class="fas fa-home"></i></a></li>
+            <li class="breadcrumb-item active">宣傳影片</li>
+        </ol>
+
+        <div class="row">
+            <!-- 宣傳影片 -->
+            <div class="col-12 my-5 text-center" id="video">
+                <h4 class="mb-5">宣傳影片 VIDEO</h4>
+                <div class="row">
+                    <div class="col-12 mb-5 sm-small">
+                        <ul class="nav nav-tabs" id="myTab">
+                            <li class="nav-item sm-mb-2" *ngFor="let item of tags">
+								<a id="parent-child-tab"
+									class="nav-link"
+									[ngClass]="{ 'active': item.id === currentTag }"
+									href="javascript:void(0)"
+									(click)="currentTag = item.id"
+									aria-controls="parent-child"
+									aria-selected="true" >
+									{{ item.name }}
+								</a>
+                            </li>
+                        </ul>
+                        <div class="tab-content" id="myTabContent">
+                            <div class="tab-pane fade show active p-4" aria-labelledby="parent-child-tab">
+                                <div class="row">
+                                    <div class="col-md-4" *ngFor="let item of (data | filter: 'ServiceId': currentTag)">
+                                        <div class="mx-2">
+                                            <a [href]="item.VideoUrlLink" [title]="item.Title" target="_blank" class="linkitem">
+                                                <div class="content-shadow">
+                                                    <img [src]="item.ImageCover" [alt]="item.Title" [title]="item.Title" class="img-fluid">
+                                                    <h5 class="mt-3 mb-1">{{ item.Title }}</h5>
+                                                    <p class="text-center small mb-3">發布日期：<span class="text-warning">{{ item.CreateTime }}</span></p>
+                                                </div>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

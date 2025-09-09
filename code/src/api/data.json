@@ -1,0 +1,862 @@
+{
+  "User": {
+    "sysid": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac",
+    "FirstLogin": false,
+    "nickname": "cody",
+    "name": "劉世程",
+    "Identity": null,
+    "ScheduleId": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac",
+    "SchoolClassId": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac",
+    "email": "test",
+    "mobilePhone": "0911111111",
+    "CaptainStudent": 1
+  },
+  "UserIdentity": {
+    "Success": true,
+    "Message": "xxxxx"
+  },
+  "Index": {
+    "Banner": [
+      {
+        "BannerId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+        "Title": "學校師生悠遊學習計畫1",
+        "ImageCover": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.jpg",
+        "ServiceInfo": "師生跨服務整合入口網"
+      },
+      {
+        "BannerId": "446a8061-7fc8-4a55-bb0e-c336f67564d7",
+        "Title": "學校師生悠遊學習計畫2",
+        "ImageCover": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.jpg",
+        "ServiceInfo": "師生跨服務整合入口網"
+      }
+    ],
+    "News": [
+      {
+        "NewsId": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac",
+        "Title": "NASA製專屬影片加持《漫步太陽系》特展!即日起展至明年2/17！",
+        "ImageCover": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.jpg",
+        "Introduction": "近二十年來，科學家在行星、衛星，和小天體的探索上，作出了突飛猛進的發展，這些精彩新知卻還沒有完整地進入我們中小學的教科書中。為了讓社會大眾知道現今的科學家對於太陽系的認識，科博館即日起至108年2月17日(日)展出由科博館館長孫維新策劃的《漫步太陽系》特展，票價200元，歡迎踴躍參觀!",
+        "CreateTime": "2018/04/19"
+      },
+      {
+        "NewsId": "1c8c431c-4ecf-413b-86d8-3e89ae9803ab",
+        "Title": "NASA製專屬影片加持《漫步太陽系》特展!即日起展至明年2/17！",
+        "ImageCover": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.jpg",
+        "Introduction": "近二十年來，科學家在行星、衛星，和小天體的探索上，作出了突飛猛進的發展，這些精彩新知卻還沒有完整地進入我們中小學的教科書中。為了讓社會大眾知道現今的科學家對於太陽系的認識，科博館即日起至108年2月17日(日)展出由科博館館長孫維新策劃的《漫步太陽系》特展，票價200元，歡迎踴躍參觀!",
+        "CreateTime": "2018/04/19"
+      }
+    ],
+    "Video": [
+      {
+        "VideoId": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac",
+        "Title": "NASA製專屬影片加持《漫步太陽系》特展!即日起展至明年2/17！",
+        "ImageCover": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.jpg",
+        "VideoUrlLink": "https://www.youtube.com/watch?v=wg3R5LdQ56k"
+      },
+      {
+        "VideoId": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac",
+        "Title": "NASA製專屬影片加持《漫步太陽系》特展!即日起展至明年2/18！",
+        "ImageCover": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.jpg",
+        "VideoUrlLink": "https://www.youtube.com/watch?v=wg3R5LdQ56k"
+      }
+    ],
+    "Service": [
+      {
+        "ServiceId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+        "Title": "科普與人文 教育入口網",
+        "ImageCover": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.jpg",
+        "Introduction": "來到館內，老師帶領學生觀看活動劇場動畫與平板設備介紹說明。後由導覽人員帶領開始參觀行程。"
+      },
+      {
+        "ServiceId": "446a8061-7fc8-4a55-bb0e-c336f67564d7",
+        "Title": "科普與人文 教育入口網",
+        "ImageCover": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.jpg",
+        "Introduction": "來到館內，老師帶領學生觀看活動劇場動畫與平板設備介紹說明。後由導覽人員帶領開始參觀行程。"
+      },
+      {
+        "ServiceId": "446a8061-7fc8-4a55-bb0e-c336f67564d8",
+        "Title": "科普與人文 教育入口網",
+        "ImageCover": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.jpg",
+        "Introduction": "來到館內，老師帶領學生觀看活動劇場動畫與平板設備介紹說明。後由導覽人員帶領開始參觀行程。"
+      },
+      {
+        "ServiceId": "446a8061-7fc8-4a55-bb0e-c336f67564d9",
+        "Title": "科普與人文 教育入口網",
+        "ImageCover": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.jpg",
+        "Introduction": "來到館內，老師帶領學生觀看活動劇場動畫與平板設備介紹說明。後由導覽人員帶領開始參觀行程。"
+      },
+      {
+        "ServiceId": "446a8061-7fc8-4a55-bb0e-c336f67564d1",
+        "Title": "科普與人文 教育入口網",
+        "ImageCover": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.jpg",
+        "Introduction": "來到館內，老師帶領學生觀看活動劇場動畫與平板設備介紹說明。後由導覽人員帶領開始參觀行程。"
+      }
+    ],
+    "Statistics": [
+      {
+        "School": [
+          {
+            "SchoolName": "安順國小",
+            "SchoolCount": "10000"
+          },
+          {
+            "SchoolName": "同安國小",
+            "SchoolCount": "10000"
+          },
+          {
+            "SchoolName": "成功國小",
+            "SchoolCount": "10000"
+          },
+          {
+            "SchoolName": "幸福國小",
+            "SchoolCount": "10000"
+          },
+          {
+            "SchoolName": "蘭雅國小",
+            "SchoolCount": "10000"
+          }
+        ],
+        "Teacher": [
+          {
+            "TeacherName": "王Ｏ順",
+            "TeacherCount": "10000"
+          },
+          {
+            "TeacherName": "李Ｏ華",
+            "TeacherCount": "10000"
+          },
+          {
+            "TeacherName": "許Ｏ卿",
+            "TeacherCount": "10000"
+          },
+          {
+            "TeacherName": "張Ｏ福",
+            "TeacherCount": "10000"
+          },
+          {
+            "TeacherName": "林Ｏ強",
+            "TeacherCount": "10000"
+          }
+        ],
+        "Student": [
+          {
+            "StudentName": "王Ｏ丁",
+            "StudentCount": "10000"
+          },
+          {
+            "StudentName": "楊Ｏ恩",
+            "StudentCount": "10000"
+          },
+          {
+            "StudentName": "黃Ｏ",
+            "StudentCount": "10000"
+          },
+          {
+            "StudentName": "莊Ｏ軒",
+            "StudentCount": "10000"
+          },
+          {
+            "StudentName": "鄭Ｏ文",
+            "StudentCount": "10000"
+          }
+        ]
+      }
+    ],
+    "LearningLink": [
+      {
+        "LearningLinkId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+        "Title": "臺灣角金龜",
+        "ImageCover": "http://pscloud.nmns.edu.tw/uploads/20160325/b48f4bb4-c17e-4ba2-9aec-59c37d7868fe.jpg",
+        "LearningUrlLink": "http://pscloud.nmns.edu.tw/#/page/%E7%A7%91%E6%99%AE%E6%96%B0%E7%9F%A5/e75fbeb1-01fb-4ea8-a98e-deb8abe46c11"
+      },
+      {
+        "LearningLinkId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+        "Title": "臺灣角金龜",
+        "ImageCover": "http://pscloud.nmns.edu.tw/uploads/20160325/b48f4bb4-c17e-4ba2-9aec-59c37d7868fe.jpg",
+        "LearningUrlLink": "http://pscloud.nmns.edu.tw/#/page/%E7%A7%91%E6%99%AE%E6%96%B0%E7%9F%A5/e75fbeb1-01fb-4ea8-a98e-deb8abe46c11"
+      },
+      {
+        "LearningLinkId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+        "Title": "臺灣角金龜",
+        "ImageCover": "http://pscloud.nmns.edu.tw/uploads/20160325/b48f4bb4-c17e-4ba2-9aec-59c37d7868fe.jpg",
+        "LearningUrlLink": "http://pscloud.nmns.edu.tw/#/page/%E7%A7%91%E6%99%AE%E6%96%B0%E7%9F%A5/e75fbeb1-01fb-4ea8-a98e-deb8abe46c11"
+      },
+      {
+        "LearningLinkId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+        "Title": "臺灣角金龜",
+        "ImageCover": "http://pscloud.nmns.edu.tw/uploads/20160325/b48f4bb4-c17e-4ba2-9aec-59c37d7868fe.jpg",
+        "LearningUrlLink": "http://pscloud.nmns.edu.tw/#/page/%E7%A7%91%E6%99%AE%E6%96%B0%E7%9F%A5/e75fbeb1-01fb-4ea8-a98e-deb8abe46c11"
+      },
+      {
+        "LearningLinkId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+        "Title": "臺灣角金龜",
+        "ImageCover": "http://pscloud.nmns.edu.tw/uploads/20160325/b48f4bb4-c17e-4ba2-9aec-59c37d7868fe.jpg",
+        "LearningUrlLink": "http://pscloud.nmns.edu.tw/#/page/%E7%A7%91%E6%99%AE%E6%96%B0%E7%9F%A5/e75fbeb1-01fb-4ea8-a98e-deb8abe46c11"
+      },
+      {
+        "LearningLinkId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+        "Title": "臺灣角金龜",
+        "ImageCover": "http://pscloud.nmns.edu.tw/uploads/20160325/b48f4bb4-c17e-4ba2-9aec-59c37d7868fe.jpg",
+        "LearningUrlLink": "http://pscloud.nmns.edu.tw/#/page/%E7%A7%91%E6%99%AE%E6%96%B0%E7%9F%A5/e75fbeb1-01fb-4ea8-a98e-deb8abe46c11"
+      },
+      {
+        "LearningLinkId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+        "Title": "臺灣角金龜",
+        "ImageCover": "http://pscloud.nmns.edu.tw/uploads/20160325/b48f4bb4-c17e-4ba2-9aec-59c37d7868fe.jpg",
+        "LearningUrlLink": "http://pscloud.nmns.edu.tw/#/page/%E7%A7%91%E6%99%AE%E6%96%B0%E7%9F%A5/e75fbeb1-01fb-4ea8-a98e-deb8abe46c11"
+      },
+      {
+        "LearningLinkId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+        "Title": "臺灣角金龜",
+        "ImageCover": "http://pscloud.nmns.edu.tw/uploads/20160325/b48f4bb4-c17e-4ba2-9aec-59c37d7868fe.jpg",
+        "LearningUrlLink": "http://pscloud.nmns.edu.tw/#/page/%E7%A7%91%E6%99%AE%E6%96%B0%E7%9F%A5/e75fbeb1-01fb-4ea8-a98e-deb8abe46c11"
+      },
+      {
+        "LearningLinkId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+        "Title": "臺灣角金龜",
+        "ImageCover": "http://pscloud.nmns.edu.tw/uploads/20160325/b48f4bb4-c17e-4ba2-9aec-59c37d7868fe.jpg",
+        "LearningUrlLink": "http://pscloud.nmns.edu.tw/#/page/%E7%A7%91%E6%99%AE%E6%96%B0%E7%9F%A5/e75fbeb1-01fb-4ea8-a98e-deb8abe46c11"
+      },
+      {
+        "LearningLinkId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+        "Title": "臺灣角金龜",
+        "ImageCover": "http://pscloud.nmns.edu.tw/uploads/20160325/b48f4bb4-c17e-4ba2-9aec-59c37d7868fe.jpg",
+        "LearningUrlLink": "http://pscloud.nmns.edu.tw/#/page/%E7%A7%91%E6%99%AE%E6%96%B0%E7%9F%A5/e75fbeb1-01fb-4ea8-a98e-deb8abe46c11"
+      },
+      {
+        "LearningLinkId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+        "Title": "臺灣角金龜",
+        "ImageCover": "http://pscloud.nmns.edu.tw/uploads/20160325/b48f4bb4-c17e-4ba2-9aec-59c37d7868fe.jpg",
+        "LearningUrlLink": "http://pscloud.nmns.edu.tw/#/page/%E7%A7%91%E6%99%AE%E6%96%B0%E7%9F%A5/e75fbeb1-01fb-4ea8-a98e-deb8abe46c11"
+      },
+      {
+        "LearningLinkId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+        "Title": "臺灣角金龜",
+        "ImageCover": "http://pscloud.nmns.edu.tw/uploads/20160325/b48f4bb4-c17e-4ba2-9aec-59c37d7868fe.jpg",
+        "LearningUrlLink": "http://pscloud.nmns.edu.tw/#/page/%E7%A7%91%E6%99%AE%E6%96%B0%E7%9F%A5/e75fbeb1-01fb-4ea8-a98e-deb8abe46c11"
+      }
+    ]
+  },
+  "News": [
+    {
+      "id": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac",
+      "NewsId": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac",
+      "Title": "NASA製專屬影片加持《漫步太陽系》特展!即日起展至明年2/17！",
+      "ImageCover": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.jpg",
+      "Introduction": "近二十年來，科學家在行星、衛星，和小天體的探索上，作出了突飛猛進的發展，這些精彩新知卻還沒有完整地進入我們中小學的教科書中。為了讓社會大眾知道現今的科學家對於太陽系的認識，科博館即日起至108年2月17日(日)展出由科博館館長孫維新策劃的《漫步太陽系》特展，票價200元，歡迎踴躍參觀!",
+      "Description": "最新消息HTML內容",
+      "CreateTime": "2018/04/19",
+      "Image": [
+        {
+          "ImagePath": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.jpg",
+          "ImageDescription": "近二十年來，科學家在行星、衛星，和小天體的探索上，作出了突飛猛進的發展"
+        },
+        {
+          "ImagePath": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.jpg",
+          "ImageDescription": "近二十年來，科學家在行星、衛星，和小天體的探索上，作出了突飛猛進的發展"
+        }
+      ]
+    },
+    {
+      "id": "2cfd73b1-0ab5-42d1-9985-3ff7cc101810",
+      "NewsId": "2cfd73b1-0ab5-42d1-9985-3ff7cc101810",
+      "Title": "2016年科博館「學校師生」行動探索學習體驗營預約開跑囉！",
+      "ImageCover": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.jpg",
+      "Introduction": "近二十年來，科學家在行星、衛星，和小天體的探索上，作出了突飛猛進的發展，這些精彩新知卻還沒有完整地進入我們中小學的教科書中。為了讓社會大眾知道現今的科學家對於太陽系的認識，科博館即日起至108年2月17日(日)展出由科博館館長孫維新策劃的《漫步太陽系》特展，票價200元，歡迎踴躍參觀!",
+      "CreateTime": "2018/04/19",
+      "Image": [
+        {}
+      ]
+    },
+    {
+      "id": "2cfd73b1-0ab5-42d1-9985-3ff7cc101810",
+      "NewsId": "2cfd73b1-0ab5-42d1-9985-3ff7cc101810",
+      "Title": "2016年科博館「學校師生」行動探索學習體驗營預約開跑囉！",
+      "ImageCover": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.jpg",
+      "Introduction": "近二十年來，科學家在行星、衛星，和小天體的探索上，作出了突飛猛進的發展，這些精彩新知卻還沒有完整地進入我們中小學的教科書中。為了讓社會大眾知道現今的科學家對於太陽系的認識，科博館即日起至108年2月17日(日)展出由科博館館長孫維新策劃的《漫步太陽系》特展，票價200元，歡迎踴躍參觀!",
+      "CreateTime": "2018/04/19",
+      "Image": [
+        {}
+      ]
+    },
+    {
+      "id": "2cfd73b1-0ab5-42d1-9985-3ff7cc101810",
+      "NewsId": "2cfd73b1-0ab5-42d1-9985-3ff7cc101810",
+      "Title": "2016年科博館「學校師生」行動探索學習體驗營預約開跑囉！",
+      "ImageCover": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.jpg",
+      "Introduction": "近二十年來，科學家在行星、衛星，和小天體的探索上，作出了突飛猛進的發展，這些精彩新知卻還沒有完整地進入我們中小學的教科書中。為了讓社會大眾知道現今的科學家對於太陽系的認識，科博館即日起至108年2月17日(日)展出由科博館館長孫維新策劃的《漫步太陽系》特展，票價200元，歡迎踴躍參觀!",
+      "CreateTime": "2018/04/19",
+      "Image": [
+        {}
+      ]
+    },
+    {
+      "id": "2cfd73b1-0ab5-42d1-9985-3ff7cc101810",
+      "NewsId": "2cfd73b1-0ab5-42d1-9985-3ff7cc101810",
+      "Title": "2016年科博館「學校師生」行動探索學習體驗營預約開跑囉！",
+      "ImageCover": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.jpg",
+      "Introduction": "近二十年來，科學家在行星、衛星，和小天體的探索上，作出了突飛猛進的發展，這些精彩新知卻還沒有完整地進入我們中小學的教科書中。為了讓社會大眾知道現今的科學家對於太陽系的認識，科博館即日起至108年2月17日(日)展出由科博館館長孫維新策劃的《漫步太陽系》特展，票價200元，歡迎踴躍參觀!",
+      "CreateTime": "2018/04/19",
+      "Image": [
+        {}
+      ]
+    },
+    {
+      "id": "2cfd73b1-0ab5-42d1-9985-3ff7cc101810",
+      "NewsId": "2cfd73b1-0ab5-42d1-9985-3ff7cc101810",
+      "Title": "2016年科博館「學校師生」行動探索學習體驗營預約開跑囉！",
+      "ImageCover": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.jpg",
+      "Introduction": "近二十年來，科學家在行星、衛星，和小天體的探索上，作出了突飛猛進的發展，這些精彩新知卻還沒有完整地進入我們中小學的教科書中。為了讓社會大眾知道現今的科學家對於太陽系的認識，科博館即日起至108年2月17日(日)展出由科博館館長孫維新策劃的《漫步太陽系》特展，票價200元，歡迎踴躍參觀!",
+      "CreateTime": "2018/04/19",
+      "Image": [
+        {}
+      ]
+    },
+    {
+      "id": "tyAXQ97"
+    },
+    {
+      "id": "~TO8q7Q"
+    }
+  ],
+  "Video": [
+    {
+      "ServiceId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+      "ServiceTitle": "親子兒童行動悠遊學習",
+      "VideoId": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac",
+      "Title": "NASA製專屬影片加持《漫步太陽系》特展!即日起展至明年2/17！",
+      "ImageCover": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.jpg",
+      "VideoUrlLink": "https://www.youtube.com/watch?v=wg3R5LdQ56k",
+      "CreateTime": "2018/04/19"
+    },
+    {
+      "ServiceId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+      "ServiceTitle": "親子兒童行動悠遊學習",
+      "VideoId": "1c8c431c-4ecf-413b-86d8-3e89ae9803as",
+      "Title": "你今天科博館了嗎？",
+      "ImageCover": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.jpg",
+      "VideoUrlLink": "https://www.youtube.com/watch?v=wg3R5LdQ56k",
+      "CreateTime": "2018/04/19"
+    },
+    {
+      "ServiceId": "446a8061-7fc8-4a55-bb0e-c336f67564d9",
+      "ServiceTitle": "科博行動教室",
+      "VideoId": "1c8c431c-4ecf-413b-86d8-3e89ae9803as",
+      "Title": "你今天科博館了嗎？",
+      "ImageCover": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.jpg",
+      "VideoUrlLink": "https://www.youtube.com/watch?v=wg3R5LdQ56k",
+      "CreateTime": "2018/04/19"
+    }
+  ],
+  "GetService": [
+    {
+      "id": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+      "ServiceId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+      "Title": "老師學生行動悠遊服務",
+      "ImageCover": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.jpg",
+      "Introduction": "來到館內，老師帶領學生觀看活動劇場動畫與平板設備介紹說明。後由導覽人員帶領開始參觀行程。",
+      "Image": [
+        {
+          "ImagePath": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.jpg",
+          "ImageDescription": "近二十年來，科學家在行星、衛星，和小天體的探索上，作出了突飛猛進的發展"
+        },
+        {
+          "ImagePath": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.jpg",
+          "ImageDescription": "近二十年來，科學家在行星、衛星，和小天體的探索上，作出了突飛猛進的發展"
+        }
+      ],
+      "Video": {
+        "VideoPath": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.mp4",
+        "ImageDescription": "近二十年來，科學家在行星、衛星，和小天體的探索上，作出了突飛猛進的發展"
+      },
+      "Pdf": {
+        "PDFPath": "http://pscloud.nmns.edu.tw/dynamic.html?title=%E7%A7%91%E6%99%AE%E6%96%B0%E7%9F%A5&id=68858573-a303-40d3-a730-418480e84aa3.pdf"
+      },
+      "Material": [
+        {
+          "MaterialId": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac",
+          "Title": "NASA製專屬影片加持《漫步太陽系》特展!即日起展至明年2/17！",
+          "ImageCover": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.jpg",
+          "Introduction": "近二十年來，科學家在行星、衛星，和小天體的探索上，作出了突飛猛進的發展，這些精彩新知卻還沒有完整地進入我們中小學的教科書中。為了讓社會大眾知道現今的科學家對於太陽系的認識，科博館即日起至108年2月17日(日)展出由科博館館長孫維新策劃的《漫步太陽系》特展，票價200元，歡迎踴躍參觀!",
+          "MaterialUrlLink": "http://pscloud.nmns.edu.tw/#/page/%E7%A7%91%E6%99%AE%E6%96%B0%E7%9F%A5/e75fbeb1-01fb-4ea8-a98e-deb8abe46c11",
+          "MaterialDownloadLink": "http://pscloud.nmns.edu.tw/dynamic.html?title=%E7%A7%91%E6%99%AE%E6%96%B0%E7%9F%A5&id=68858573-a303-40d3-a730-418480e84aa3",
+          "MaterialFormPDF": "http://pscloud.nmns.edu.tw/dynamic.html?title=%E7%A7%91%E6%99%AE%E6%96%B0%E7%9F%A5&id=68858573-a303-40d3-a730-418480e84aa3.pdf",
+          "MaterialToolsPDF": "http://pscloud.nmns.edu.tw/dynamic.html?title=%E7%A7%91%E6%99%AE%E6%96%B0%E7%9F%A5&id=68858573-a303-40d3-a730-418480e84aa3.pdf",
+          "MaterialManualPDF": "http://pscloud.nmns.edu.tw/dynamic.html?title=%E7%A7%91%E6%99%AE%E6%96%B0%E7%9F%A5&id=68858573-a303-40d3-a730-418480e84aa3.pdf"
+        },
+        {
+          "MaterialId": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac",
+          "Title": "NASA製專屬影片加持《漫步太陽系》特展!即日起展至明年2/17！",
+          "ImageCover": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.jpg",
+          "Introduction": "近二十年來，科學家在行星、衛星，和小天體的探索上，作出了突飛猛進的發展，這些精彩新知卻還沒有完整地進入我們中小學的教科書中。為了讓社會大眾知道現今的科學家對於太陽系的認識，科博館即日起至108年2月17日(日)展出由科博館館長孫維新策劃的《漫步太陽系》特展，票價200元，歡迎踴躍參觀!",
+          "MaterialUrlLink": "http://pscloud.nmns.edu.tw/#/page/%E7%A7%91%E6%99%AE%E6%96%B0%E7%9F%A5/e75fbeb1-01fb-4ea8-a98e-deb8abe46c11",
+          "MaterialDownloadLink": "http://pscloud.nmns.edu.tw/dynamic.html?title=%E7%A7%91%E6%99%AE%E6%96%B0%E7%9F%A5&id=68858573-a303-40d3-a730-418480e84aa3",
+          "MaterialFormPDF": "http://pscloud.nmns.edu.tw/dynamic.html?title=%E7%A7%91%E6%99%AE%E6%96%B0%E7%9F%A5&id=68858573-a303-40d3-a730-418480e84aa3.pdf",
+          "MaterialToolsPDF": "http://pscloud.nmns.edu.tw/dynamic.html?title=%E7%A7%91%E6%99%AE%E6%96%B0%E7%9F%A5&id=68858573-a303-40d3-a730-418480e84aa3.pdf",
+          "MaterialManualPDF": "http://pscloud.nmns.edu.tw/dynamic.html?title=%E7%A7%91%E6%99%AE%E6%96%B0%E7%9F%A5&id=68858573-a303-40d3-a730-418480e84aa3.pdf"
+        },
+        {
+          "MaterialId": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac",
+          "Title": "NASA製專屬影片加持《漫步太陽系》特展!即日起展至明年2/17！",
+          "ImageCover": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.jpg",
+          "Introduction": "近二十年來，科學家在行星、衛星，和小天體的探索上，作出了突飛猛進的發展，這些精彩新知卻還沒有完整地進入我們中小學的教科書中。為了讓社會大眾知道現今的科學家對於太陽系的認識，科博館即日起至108年2月17日(日)展出由科博館館長孫維新策劃的《漫步太陽系》特展，票價200元，歡迎踴躍參觀!",
+          "MaterialUrlLink": "http://pscloud.nmns.edu.tw/#/page/%E7%A7%91%E6%99%AE%E6%96%B0%E7%9F%A5/e75fbeb1-01fb-4ea8-a98e-deb8abe46c11",
+          "MaterialDownloadLink": "http://pscloud.nmns.edu.tw/dynamic.html?title=%E7%A7%91%E6%99%AE%E6%96%B0%E7%9F%A5&id=68858573-a303-40d3-a730-418480e84aa3",
+          "MaterialFormPDF": "http://pscloud.nmns.edu.tw/dynamic.html?title=%E7%A7%91%E6%99%AE%E6%96%B0%E7%9F%A5&id=68858573-a303-40d3-a730-418480e84aa3.pdf",
+          "MaterialToolsPDF": "http://pscloud.nmns.edu.tw/dynamic.html?title=%E7%A7%91%E6%99%AE%E6%96%B0%E7%9F%A5&id=68858573-a303-40d3-a730-418480e84aa3.pdf",
+          "MaterialManualPDF": "http://pscloud.nmns.edu.tw/dynamic.html?title=%E7%A7%91%E6%99%AE%E6%96%B0%E7%9F%A5&id=68858573-a303-40d3-a730-418480e84aa3.pdf"
+        }
+      ]
+    },
+    {
+      "id": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+      "ServiceId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+      "Title": "老師學生行動悠遊服務",
+      "ImageCover": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.jpg",
+      "Introduction": "來到館內，老師帶領學生觀看活動劇場動畫與平板設備介紹說明。後由導覽人員帶領開始參觀行程。",
+      "Image": [
+        {
+          "ImagePath": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.jpg",
+          "ImageDescription": "近二十年來，科學家在行星、衛星，和小天體的探索上，作出了突飛猛進的發展"
+        },
+        {
+          "ImagePath": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.jpg",
+          "ImageDescription": "近二十年來，科學家在行星、衛星，和小天體的探索上，作出了突飛猛進的發展"
+        }
+      ],
+      "Video": {
+        "VideoPath": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.mp4",
+        "ImageDescription": "近二十年來，科學家在行星、衛星，和小天體的探索上，作出了突飛猛進的發展"
+      },
+      "Material": [
+        {
+          "MaterialId": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac",
+          "Title": "NASA製專屬影片加持《漫步太陽系》特展!即日起展至明年2/17！",
+          "ImageCover": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.jpg",
+          "Introduction": "近二十年來，科學家在行星、衛星，和小天體的探索上，作出了突飛猛進的發展，這些精彩新知卻還沒有完整地進入我們中小學的教科書中。為了讓社會大眾知道現今的科學家對於太陽系的認識，科博館即日起至108年2月17日(日)展出由科博館館長孫維新策劃的《漫步太陽系》特展，票價200元，歡迎踴躍參觀!",
+          "MaterialUrlLink": "http://pscloud.nmns.edu.tw/#/page/%E7%A7%91%E6%99%AE%E6%96%B0%E7%9F%A5/e75fbeb1-01fb-4ea8-a98e-deb8abe46c11",
+          "MaterialDownloadLink": "http://pscloud.nmns.edu.tw/dynamic.html?title=%E7%A7%91%E6%99%AE%E6%96%B0%E7%9F%A5&id=68858573-a303-40d3-a730-418480e84aa3",
+          "MaterialFormPDF": "http://pscloud.nmns.edu.tw/dynamic.html?title=%E7%A7%91%E6%99%AE%E6%96%B0%E7%9F%A5&id=68858573-a303-40d3-a730-418480e84aa3.pdf",
+          "MaterialToolsPDF": "http://pscloud.nmns.edu.tw/dynamic.html?title=%E7%A7%91%E6%99%AE%E6%96%B0%E7%9F%A5&id=68858573-a303-40d3-a730-418480e84aa3.pdf",
+          "MaterialManualPDF": "http://pscloud.nmns.edu.tw/dynamic.html?title=%E7%A7%91%E6%99%AE%E6%96%B0%E7%9F%A5&id=68858573-a303-40d3-a730-418480e84aa3.pdf"
+        }
+      ]
+    }
+  ],
+  "Schedule": {
+    "ScheduleId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+    "ServiceTitle": "親子兒童行動悠遊學習",
+    "ScheduleOpenTime": "2018/10/23 10:00",
+    "ScheduleCloseTime": "2018/10/23 12:00",
+    "TimeSlotType": "上午",
+    "Title": "「人文社會」行動探索學習體驗營(適合國小四、五年級)",
+    "DeviceType": "手機",
+    "DeviceCount": 20,
+    "Status": "可預約",
+    "ScheduleType": "水中生物",
+    "Itinerary": "自由行程",
+    "Introduction": "近二十年來，科學家在行星、衛星，和小天體的探索上，作出了突飛猛進的發展，這些精彩新知卻還沒有完整地進入我們中小學的教科書中。為了讓社會大眾知道現今的科學家對於太陽系的認識，科博館即日起至108年2月17日(日)展出由科博館館長孫維新策劃的《漫步太陽系》特展，票價200元，歡迎踴躍參觀!",
+    "Description": "行程表HTML內容",
+    "Place": "人類文化廳,2F,古代的中國人",
+    "Statusmessage": "該場次設備數量不足,無法進行預約!",
+    "LearningForm": {
+      "LearningFormId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+      "Title": "探索科博教學趣",
+      "Introduction": "「岩石礦物」行動探索學習體驗營",
+      "LearningFormPdf": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.pdf"
+    }
+  },
+  "ScheduleList": {
+    "Schedule": [
+      {
+        "ServiceId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+        "ScheduleId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+        "ScheduleOpenTime": "2018/10/23 10:00",
+        "ScheduleCloseTime": "2018/10/23 12:00",
+        "TimeSlotType": "上午",
+        "Title": "「人文社會」行動探索學習體驗營(適合國小四、五年級)",
+        "Itinerary": "自由行程",
+        "ScheduleType": "水中生物",
+        "DeviceType": "手機",
+        "RentDevice": 20,
+        "TopicStatus": "未分配",
+        "CooperativeStatus": "未分配",
+        "SchoolClass": {
+          "SchoolClassId": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac",
+          "SchoolClassName": "我們這一班"
+        },
+        "LearningForm": {
+          "LearningFormId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+          "LearningFormPdf": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.pdf"
+        }
+      },
+      {
+        "ServiceId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+        "ScheduleId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+        "ScheduleOpenTime": "2018/10/23 10:00",
+        "ScheduleCloseTime": "2018/10/23 12:00",
+        "TimeSlotType": "上午",
+        "Title": "「人文社會」行動探索學習體驗營(適合國小四、五年級)",
+        "Itinerary": "自由行程",
+        "ScheduleType": "水中生物",
+        "DeviceType": "手機",
+        "RentDevice": 20,
+        "TopicStatus": "已分配",
+        "CooperativeStatus": "未分配",
+        "SchoolClass": {
+          "SchoolClassId": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac",
+          "SchoolClassName": "我們這一班"
+        },
+        "LearningForm": {
+          "LearningFormId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+          "LearningFormPdf": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.pdf"
+        }
+      }
+    ],
+    "ScheduleClose": [
+      {
+        "ScheduleId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+        "ScheduleOpenTime": "2018/10/23 10:00",
+        "ScheduleCloseTime": "2018/10/23 12:00",
+        "TimeSlotType": "上午",
+        "Title": "「人文社會」行動探索學習體驗營(適合國小四、五年級)",
+        "Itinerary": "自由行程",
+        "ScheduleType": "水中生物",
+        "DeviceType": "手機",
+        "RentDevice": 20,
+        "SchoolClass": {
+          "SchoolClassId": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac",
+          "SchoolClassName": "我們這一班"
+        },
+        "LearningForm": {
+          "LearningFormId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+          "LearningFormPdf": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.pdf"
+        }
+      }
+    ]
+  },
+  "ScheduleCancel": {
+    "Success": false,
+    "Message": "錯誤"
+  },
+  "Reservation": [
+    {
+      "id": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+      "ServiceId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+      "ServiceTitle": "親子兒童行動悠遊學習",
+      "ScheduleId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+      "Title": "「人文社會」行動探索學習體驗營(適合國小四、五年級)",
+      "Introduction": "近二十年來，科學家在行星、衛星，和小天體的探索上，作出了突飛猛進的發展，這些精彩新知卻還沒有完整地進入我們中小學的教科書中。為了讓社會大眾知道現今的科學家對於太陽系的認識，科博館即日起至108年2月17日(日)展出由科博館館長孫維新策劃的《漫步太陽系》特展，票價200元，歡迎踴躍參觀!"
+    },
+    {
+      "id": "446a8061-7fc8-4a55-bb0e-c336f67564d7",
+      "ServiceId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+      "ServiceTitle": "親子兒童行動悠遊學習",
+      "ScheduleId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+      "Title": "「人文社會」行動探索學習體驗營(適合國小四、五年級)",
+      "Introduction": "近二十年來，科學家在行星、衛星，和小天體的探索上，作出了突飛猛進的發展，這些精彩新知卻還沒有完整地進入我們中小學的教科書中。為了讓社會大眾知道現今的科學家對於太陽系的認識，科博館即日起至108年2月17日(日)展出由科博館館長孫維新策劃的《漫步太陽系》特展，票價200元，歡迎踴躍參觀!"
+    },
+    {
+      "id": "446a8061-7fc8-4a55-bb0e-c336f67564d8",
+      "ServiceId": "446a8061-7fc8-4a55-bb0e-c336f67564d7",
+      "ServiceTitle": "親子兒童行動悠遊學習2",
+      "ScheduleId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+      "Title": "「人文社會」行動探索學習體驗營(適合國小四、五年級)",
+      "Introduction": "近二十年來，科學家在行星、衛星，和小天體的探索上，作出了突飛猛進的發展，這些精彩新知卻還沒有完整地進入我們中小學的教科書中。為了讓社會大眾知道現今的科學家對於太陽系的認識，科博館即日起至108年2月17日(日)展出由科博館館長孫維新策劃的《漫步太陽系》特展，票價200元，歡迎踴躍參觀!"
+    }
+  ],
+  "Calendar": [
+    {
+      "ScheduleId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+      "ScheduleOpenTime": "2019/04/23 10:00",
+      "ScheduleCloseTime": "2019/04/23 12:00",
+      "TimeSlotType": "上午",
+      "Title": "「人文社會」行動探索學習體驗營(適合國小四、五年級)",
+      "DeviceType": "手機",
+      "DeviceCount": 20,
+      "Status": "可預約"
+    },
+    {
+      "ScheduleId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+      "ScheduleOpenTime": "2018/11/23 10:00",
+      "ScheduleCloseTime": "2018/11/23 12:00",
+      "TimeSlotType": "上午",
+      "Title": "「人文社會」行動探索學習體驗營(適合國小四、五年級)",
+      "DeviceType": "手機",
+      "DeviceCount": 20,
+      "Status": "無法預約"
+    }
+  ],
+  "SchoolClassGroup": [
+    {
+      "SchoolClassId": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac",
+      "SchoolName": "大里國小",
+      "SchoolClassName": "我們這一班",
+      "Grade": "五年級",
+      "TeacherTel": "02-27868000",
+      "GrouptCount": 3,
+      "Studentgroup": [
+        {
+          "sysid": "775F0842222584D8E050A8C048170D75",
+          "Name": "王小無",
+          "GroupCount": 3,
+          "CaptainStudent": null
+        },
+        {
+          "sysid": "775F0842222584D8E050A8C048170D76",
+          "Name": "王小一",
+          "GroupCount": 2,
+          "CaptainStudent": null
+        },
+        {
+          "sysid": "775F0842222584D8E050A8C048170D77",
+          "Name": "王小二",
+          "GroupCount": 2,
+          "CaptainStudent": 1
+        }
+      ]
+    }
+  ],
+  "SchoolClass": [
+    {
+      "id": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac",
+      "SchoolClassId": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac",
+      "SchoolCity": "臺中市",
+      "SchoolDistrict": "和平區",
+      "SchoolName": "大里國小",
+      "SchoolCount": "AAA0001",
+      "SchoolClassName": "我們這一班",
+      "Grade": "五年級",
+      "TeacherTel": "0-27868000",
+      "TeacherEmail": "sand0124@gmail.com",
+      "TeacherCount": 3,
+      "StudentCount": 20,
+      "grouptCount": 2
+    },
+    {
+      "id": "1c8c431c-4ecf-413b-86d8-3e89ae9803ab",
+      "SchoolClassId": "1c8c431c-4ecf-413b-86d8-3e89ae9803ab",
+      "SchoolCity": "臺中市",
+      "SchoolDistrict": "西屯區",
+      "SchoolName": "大里國小2",
+      "SchoolCount": "AAA0001",
+      "SchoolClassName": "我們這一班2",
+      "Grade": "六年級",
+      "TeacherTel": "0-27868000",
+      "TeacherEmail": "sand0124@gmail.com",
+      "TeacherCount": 3,
+      "StudentCount": 20,
+      "grouptCount": 3
+    }
+  ],
+  "SchoolClassGroupStudentLeave": {
+    "Success": false,
+    "Message": "xxxxx"
+  },
+  "SchoolClassCheckSchoolCount": {
+    "SchoolCount": "AAA0001"
+  },
+  "SchoolClassAdd": {},
+  "SchoolNameArray": [
+    "安順國小",
+    "安心國小",
+    "安事國小",
+    "安全國小"
+  ],
+  "Distribution": {
+    "Schedule": {
+      "ScheduleId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+      "LearningFormId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+      "Title": "「人文社會」行動探索學習體驗營(適合國小四、五年級)",
+      "Topic": [
+        {
+          "TopicId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+          "TopicType": "群組",
+          "Title": "A：適合煮東西的陶器(群組題)"
+        },
+        {
+          "TopicId": "446a8061-7fc8-4a55-bb0e-c336f67564d7",
+          "TopicType": "拍照",
+          "Title": "A：新石器的磨穀用具"
+        },
+        {
+          "TopicId": "446a8061-7fc8-4a55-bb0e-c336f67564d9",
+          "TopicType": "共學",
+          "Title": "A：火成岩，哪裡找 (共學題)",
+          "Cooperative": [
+            {
+              "CooperativeId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+              "Title": "火層岩"
+            },
+            {
+              "CooperativeId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+              "Title": "火層岩"
+            }
+          ]
+        }
+      ]
+    },
+    "SchoolClass": {
+      "SchoolClassId": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac",
+      "GrouptCount": 3
+    },
+    "Distribution": [
+      {
+        "GroupNumber": 2,
+        "Topic": [
+          {
+            "TopicId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+            "Title": "A：新石器的磨穀用具",
+            "Sort": 1
+          },
+          {
+            "TopicId": "446a8061-7fc8-4a55-bb0e-c336f67564d3",
+            "Title": "A：適合煮東西的陶器(群組題)",
+            "Sort": 2
+          },
+          {
+            "TopicId": "446a8061-7fc8-4a55-bb0e-c336f67564d5",
+            "TopicType": "共學",
+            "Title": "A：火成岩，哪裡找 (共學題)",
+            "Cooperative": [
+              {
+                "CooperativeId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+                "Title": "火層岩",
+                "sysid": "775F0842222584D8E050A8C048170D75",
+                "Name": "劉世程"
+              },
+              {
+                "CooperativeId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+                "Title": "火層岩",
+                "sysid": "775F0842222584D8E050A8C048170D79"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "GroupNumber": 3,
+        "Topic": [
+          {
+            "TopicId": "446a8061-7fc8-4a55-bb0e-c336f67564d1",
+            "Title": "A：新石器的磨穀用具",
+            "Sort": 1
+          },
+          {
+            "TopicId": "446a8061-7fc8-4a55-bb0e-c336f67564d2",
+            "Title": "A：適合煮東西的陶器(群組題)",
+            "Sort": 2
+          }
+        ]
+      }
+    ]
+  },
+  "Progress": [
+    {
+      "ServiceId": "446a8061-7fc8-4a55-bb0e-c336f67564d7",
+      "ServiceTitle": "親子兒童行動悠遊學習",
+      "ScheduleId": "446a8061-7fc8-4a55-bb0e-c336f67564d7",
+      "SchoolClassId": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac",
+      "ScheduleCloseTime": "2018/10/23 12:00",
+      "Title": "「人文社會」行動探索學習體驗營(適合國小四、五年級)",
+      "StudentCount": "20",
+      "grouptCount": "3",
+      "Done": "30",
+      "ScheduleKeyword": "魚,石班,蜻蜓,青蛙",
+      "LearningForm": {
+        "LearningFormId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+        "LearningFormPdf": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.pdf"
+      }
+    },
+    {
+      "ServiceId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+      "ServiceTitle": "學校師生行動悠遊學習",
+      "ScheduleId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+      "SchoolClassId": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac",
+      "ScheduleCloseTime": "2018/10/23 12:00",
+      "Title": "「人文社會」行動探索學習體驗營(適合國小四、五年級)",
+      "StudentCount": "20",
+      "grouptCount": "3",
+      "Done": "30",
+      "ScheduleKeyword": "魚,石班,蜻蜓,青蛙",
+      "LearningForm": {
+        "LearningFormId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+        "LearningFormPdf": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.pdf"
+      }
+    }
+  ],
+  "Tutorial": [
+    {
+      "id": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac",
+      "TutorialId": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac",
+      "ServiceId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+      "ServiceTitle": "親子兒童行動悠遊學習",
+      "TutorialType": "教案分享",
+      "Title": "「探索植物」行動探索學習體驗營(適合國小五年級)",
+      "SchoolName": "台中大里國小",
+      "Teacher": "孔夫子",
+      "Grade": "五年級",
+      "TutorialPdf": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.pdf",
+      "CreateTime": "2018/04/19"
+    },
+    {
+      "id": "1c8c431c-4ecf-413b-86d8-3e89ae9803ab",
+      "TutorialId": "1c8c431c-4ecf-413b-86d8-3e89ae9803ab",
+      "ServiceId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+      "ServiceTitle": "學校師生行動悠遊學習",
+      "TutorialType": "學習心得",
+      "Title": "「探索植物」行動探索學習體驗營(適合國小五年級)",
+      "SchoolName": "台中大里國小",
+      "Teacher": "孔夫子",
+      "Grade": "五年級",
+      "TutorialPdf": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.pdf",
+      "CreateTime": "2018/04/19"
+    }
+  ],
+  "TutorialAdd": {
+    "Success": false,
+    "Message": "xxxxx"
+  },
+  "TutorialDelete": {
+    "Success": false,
+    "Message": "xxxxx"
+  },
+  "SchoolClassSearch": {
+    "SchoolClassId": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac",
+    "SchoolCity": "臺中市",
+    "SchoolDistrict": "西屯區",
+    "SchoolName": "大里國小",
+    "SchoolCount": "AAA0001",
+    "SchoolClassName": "我們這一班",
+    "Grade": "五年級",
+    "TeacherName": "蔡秀敏"
+  },
+  "SchoolClassStudentAdd": {},
+  "TutorialFileUpload": {
+    "Result": "http://203.72.210.191/nmns/Backend/adm//upload/Tutorial/cdb2a018-5eea-48ea-8102-cf71e8faf11b-Thehoth-Seo-Seo-web-code.ico"
+  },
+  "ScheduleOrder": {
+    "ScheduleId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+    "ServiceTitle": "親子兒童行動悠遊學習",
+    "ScheduleType": "水中生物",
+    "Title": "「人文社會」行動探索學習體驗營(適合國小四、五年級)",
+    "ScheduleOpenTime": "2018/10/23 10:00",
+    "ScheduleCloseTime": "2018/10/23 12:00",
+    "DeviceSetup": true,
+    "DeviceCount": 20,
+    "SchoolClass": [
+      {
+        "SchoolClassId": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac",
+        "SchoolName": "大里國小",
+        "SchoolCity": "臺中市",
+        "SchoolDistrict": "西屯區",
+        "Grade": "五年級",
+        "TeacherTel": "0-27868000",
+        "TeacherEmail": "sand0124@gmail.com",
+        "TeacherCount": 3,
+        "StudentCount": 20
+      }
+    ]
+  },
+  "Topic": {}
+}

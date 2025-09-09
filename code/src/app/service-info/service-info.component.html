@@ -1,0 +1,99 @@
+<!-- Header -->
+<section class="banner">
+    <div>
+        <h4>服務介紹</h4>
+        <h5>SERVICE</h5>
+    </div>
+</section>
+
+<section id="content">
+    <div class="container">
+
+        <!-- Breadcrumbs-->
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a accesskey="U" routerLink="/" title="主選單區" class="js-scroll-trigger">:::</a></li>
+            <li class="breadcrumb-item"><a routerLink="/" title="首頁"><i class="fas fa-home"></i></a></li>
+            <li class="breadcrumb-item active">服務介紹</li>
+        </ol>
+
+        <div class="row">
+            <!-- 服務介紹 -->
+            <div class="col-12 my-5" id="service">
+                <h4 class="mb-5">服務介紹 SERVICE</h4>
+                <div class="row">
+                    <div class="col-md-6 text-center iframe-rwd">
+                        <div id="video" *ngIf="data.Video && currentTag === 'video'">
+                            <iframe width="560" height="315"
+                                [title]="data.Video.ImageDescription"
+                                [src]="data.Video.VideoPath | safe : 'resourceUrl'"
+                                frameborder="0"
+                                allow="autoplay; encrypted-media"
+                                allowfullscreen>
+                            </iframe>
+                        </div>
+                        <div id="album" class="container" *ngIf="data.Image && currentTag === 'album'">
+                            <div class="single-item container">
+                                <div *ngFor="let item of data.Image">
+                                    <img [src]="item.ImagePath" [alt]="item.ImageDescription" [title]="item.ImageDescription" class="img-fluid">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 px-md-5">
+                        <h5>{{ data.Title }}</h5>
+                        <span [innerHtml]="data.Contents"></span>
+                        <ul class="nav">
+                            <li class="nav-item">
+                                <a class="btn btn-outline-primary m-2"
+                                    data-toggle="tab"
+                                    href="javascript:void(0)"
+                                    (click)="currentTag = 'video'"
+                                    [ngClass]="{ 'active' : currentTag === 'video' }"
+                                    title="觀看影片">
+                                    觀看影片
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="btn btn-outline-primary m-2"
+                                    href="javascript:void(0)"
+                                    (click)="currentTag = 'album'"
+                                    [ngClass]="{ 'active' : currentTag === 'album' }"
+                                    title="相簿瀏覽">
+                                    相簿瀏覽
+                                </a>
+                            </li>
+                            <li>
+                                <a class="btn btn-danger m-2" routerLink="/calendar" title="開始預約">開始預約</a>
+                            </li>
+                            <li *ngIf="data.Pdf && data.Pdf.PdfPath">
+                                <a class="btn btn-info m-2" [href]="data.Pdf.PdfPath" title="操作說明" download>操作說明</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <!-- 教材與學習單 -->
+            <div class="col-12 my-5" id="learning_form" *ngIf="data.Material.length !== 0">
+            <h4 class="my-5">教材與學習單 LEARNING FORM</h4>
+                <div class="col-12 my-5" id="service">
+                    <div class="responsive px-5">
+                        <div class="content-shadow" *ngFor="let item of data.Material">
+                            <a [href]="item.MaterialUrlLink" *ngIf="item.MaterialUrlLink" [title]="item.Title" target="_new" class="learning-form">
+                                <img class="img-fluid" [src]="item.ImageCover" [alt]="item.Title" [title]="item.Title">
+                            </a>
+                            <img class="img-fluid" [src]="item.ImageCover" *ngIf="!item.MaterialUrlLink" [alt]="item.Title" [title]="item.Title">
+
+                            <h5 class="m-3">{{ item.Title }}</h5>
+                            <p>
+                                <a [href]="item.MaterialDownloadLink" *ngIf="item.MaterialDownloadLink" target="_black" title="教材" class="btn btn-primary btn-sm m-1">教材</a>
+                                <a [href]="item.MaterialFormPDF" *ngIf="item.MaterialFormPDF" target="_black" title="學習單" class="btn btn-primary btn-sm m-1">學習單</a>
+                                <a [href]="item.MaterialToolsPDF" *ngIf="item.MaterialToolsPDF" target="_black" title="教具" class="btn btn-primary btn-sm m-1">教具</a>
+                                <a [href]="item.MaterialManualPDF" *ngIf="item.MaterialManualPDF" target="_black" title="手冊" class="btn btn-primary btn-sm m-1">手冊</a>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

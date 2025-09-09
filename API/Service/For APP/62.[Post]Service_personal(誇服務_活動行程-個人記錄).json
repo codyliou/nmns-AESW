@@ -1,0 +1,38 @@
+{
+    "sysid": "7D300F11F4AEF4EAE050A8C048175419",
+    "ServiceId": "0f829b4a-f638-4832-8202-36b47b8ed806",    
+    "SchoolClassId": "2a1a523a-02c5-4530-b094-a5af1938930a",
+    "ScheduleId": "74b249bc-0a3a-409e-94c1-4ce5c82a6d30",
+    "ScheduleType": "岩石礦物",
+    "Itinerary": "自由行程",
+    "Title": "「岩石礦物」行動探索學習體驗營，適合國小五年級學生。",
+    "ServiceTitle": "學校師生行動悠遊學習",
+    "Place": "人類文化廳-大洋洲(1F)",
+    "Ea_id": 41,
+    "Name": "s0000001",    
+    "GroupCount": 0,
+    "Done": 30,    
+    "Topic": [
+        {
+            "TopicId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+            "TopicType": "選擇題",
+            "Title": "A：適合煮東西的陶器(群組題)",
+            "Complete": true,
+            "Success": true,
+            "Response": "大理石",
+            "FileUrl": "http://cms.brightideas.com.tw/nthu/Backend/Uploads/201812/0867b96e-9793-4bae-814f-da2b2d62a6c3.jpg",
+            "TopicTaskCount": 868
+        },
+        {
+            "TopicId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+            "TopicType": "群組",
+            "Title": "A：適合煮東西的陶器(共學題)",
+            "Complete": true,
+            "Success": true,
+            "Response": "大理石",
+            "FileUrl": "http://cms.brightideas.com.tw/nthu/Backend/Uploads/201812/0867b96e-9793-4bae-814f-da2b2d62a6c3.jpg",
+            "TopicTaskCount": 868
+        }
+    ]
+}
+

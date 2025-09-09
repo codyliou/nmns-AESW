@@ -1,0 +1,81 @@
+<!-- Header -->
+<section class="banner">
+    <div>
+        <h4>我的科博行程</h4>
+    </div>
+</section>
+
+<section id="content">
+    <div class="container">
+
+        <!-- Breadcrumbs-->
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a accesskey="U" routerLink="/" title="主選單區" class="js-scroll-trigger">:::</a></li>
+            <li class="breadcrumb-item"><a routerLink="/" title="首頁"><i class="fas fa-home"></i></a></li>
+            <li class="breadcrumb-item"><a routerLink="/teacher" title="老師專區">老師專區</a></li>
+            <li class="breadcrumb-item"><a  [routerLink]="['/schedule', currentScheduleId]" title="我的科博行程">我的科博行程</a></li>
+            <li class="breadcrumb-item active">線上預約</li>
+        </ol>
+
+        <div class="row">
+            <!-- 線上預約 -->
+            <div class="col-12 my-5 text-center">
+                <h4 class="mb-5">線上預約</h4>
+                <div class="text-center my-5">
+                    <span class="btn step mx-3 my-1">1.預約行程</span>
+                    <span class="btn step mx-3 my-1">2.選擇日期</span>
+                    <span class="btn step active mx-3 my-1">3.行程介紹</span>
+                    <span class="btn step mx-3 my-1">4.選擇班級</span>
+                    <span class="btn step mx-3 my-1">5.完成預約</span>
+                </div>
+                <hr>
+                <div class="text-left" *ngIf="data">
+                    <p>
+                        <span class="text-white bg-primary">
+                            <span *ngIf="data.Price" class="text-white bg-danger">【付費活動】</span>
+                            <span *ngIf="!data.Price" class="text-white bg-primary">【免費活動】</span>
+                        </span>
+                    </p>
+                    <p>
+                        <strong>活動時間：</strong>
+                        <span class="text-secondary">
+                        {{ data.ScheduleOpenTime | date: 'yyyy/MM/dd' }} {{ data.TimeSlotType }} {{ data.ScheduleOpenTime | date: 'hh:mm' }}~{{ data.ScheduleCloseTime | date: 'hh:mm' }}
+                    </span>
+                    </p>
+                    <p><strong>服務類型：</strong><span class="text-secondary">{{ data.ServiceTitle }}</span></p>
+                    <p><strong>主題類別：</strong><span class="text-secondary">{{ data.ScheduleType }}</span></p>
+                    <p><strong>活動名稱：</strong><span class="text-secondary">{{ data.Title }}</span></p>
+                    <p><strong>行程類別：</strong><span class="text-secondary">{{ data.Itinerary }}</span></p>
+                    <p><strong>可借載具數量：</strong><span class="text-secondary">{{ data.DeviceType }} {{ data.DeviceCount }}台</span></p>
+                    <p><strong>所屬展區：</strong><span class="text-secondary">{{ data.Place }}</span></p>
+                    <p *ngIf="data.LearningForm && showLearningForm"><strong>任務單：</strong><br>
+                        <span class="text-secondary">
+                            <strong>{{ data.LearningForm.Title }}</strong>
+                            <a [href]="data.LearningForm.LearningFormPdf" title="學習單下載" class="btn btn-warning btn-xs px-2 mx-3" download target="_blank"><i class="fas fa-download"></i></a><br>
+                            {{ data.LearningForm.Title }}
+                        </span>
+                    </p>
+                    <p><strong>內容：</strong><br><span class="text-secondary">{{ data.Introduction }}</span></p>
+                    <p><strong>行程表：</strong></p>
+                    <span class="text-secondary" [innerHTML]="data.Description | safe : 'html'">
+                    </span>
+                    <ng-template [ngIf]="data.Price">
+                        <p><strong>活動費用(每人)：</strong><span class="text-secondary">{{ data.Money }}元</span></p>
+                        <p><strong>繳費期限：</strong><span class="text-secondary">{{ data.PaymentOpentime }} ~ {{ data.PaymentDeadline }}</span></p>
+                        <p><strong>繳費注意事項：</strong></p>
+                        <span  class="text-secondary"[innerHTML]="data.PaymentNotes | safe : 'html'"></span>
+                    </ng-template>
+                </div>
+                <div class="text-center my-5" *ngIf="data">
+                    <a [routerLink]="['/calendar']" title="重選日期" class="btn btn-outline-secondary px-3 mx-2 my-1">
+                        <i class="fas fa-long-arrow-alt-left"></i> 重選日期
+                    </a>
+                    <a href="javascript:void(0)" (click)="nextStep()" title="下一步 填寫預約資料" class="btn btn-danger px-3 mx-2 my-1">
+                        <i class="fas fa-long-arrow-alt-right"></i> 下一步 填寫預約資料
+                    </a>
+                    <p class="text-danger mt-2" *ngIf="data.DeviceCount === 0 && data.Status !== SCHEDULE_TYPE_ENABLE">該場次設備數量不足，無法進行預約！</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

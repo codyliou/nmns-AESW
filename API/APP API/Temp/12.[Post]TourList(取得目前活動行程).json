@@ -1,0 +1,28 @@
+//[App/TourList]平板任務-學生-取得目前活動行程
+{
+    "ticket": "ST-160-Adqdbrikc7RsdLqNThEa-oap01t"
+}
+//回傳訊息
+[
+    {
+        "ScheduleId": "446a8061-7fc8-4a55-bb0e-c336f67564d6", //行程GUID
+        "SchoolClassId": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac",  //班級分組
+        "ScheduleCloseTime": "2018/10/23 12:00", //行程日期
+        "Title": "「人文社會」行動探索學習體驗營(適合國小四、五年級)", //行程名稱
+        "StudentCount": 20, //行程參與學生總數
+        "grouptCount": 3, //行程對伍總數
+        "Done": 30, //mumber學習進度%
+        "Introduction":"「人文社會」行動探索學習體驗營，適合國小六年級學生。", //簡介
+        "Description":"HTML內容",        //行程表        
+        "map":[
+            {
+                "Place": "人類文化廳-大洋洲-事物的認識與描述(1F)",
+                "Ap_id": 527
+            },
+            {
+                "Place": "人類文化廳-大洋洲-事物的認識與描述(1F)",
+                "Ap_id": 527
+            }
+        ]
+    }
+]

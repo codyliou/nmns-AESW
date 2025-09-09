@@ -1,0 +1,39 @@
+::ng-deep {
+    .c-donutchart__legend {
+        display: none !important;
+    }
+
+    .c-donutchart {
+        margin: 0 auto;
+    }
+}
+
+.fa-stack.small {
+    margin-right: 3px;
+}
+.fa-stack-1x.fa-inverse {
+    margin-top: -3px;
+}
+
+.service-ranking-tip {
+    display: inline-block;
+}
+
+@media (min-width: 768px) {
+    .service-ranking-tip {
+        padding-left: 2rem;
+        display: block;
+    }
+}
+
+@media (min-width: 992px) {
+    .service-ranking-tip {
+        padding-left: 3rem;
+    }
+}
+
+@media (min-width: 1200px) {
+    .service-ranking-tip {
+        padding-left: 5rem;
+    }
+}

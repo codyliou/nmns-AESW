@@ -1,0 +1,50 @@
+{
+    "ticket": "ST-12-IMCZUIlJfoOyZZjak7fy-oap01t",
+    "ScheduleId": "16b5202e-3ba2-4b20-b5d1-229c710bfdd0",
+    "SchoolClassId": "5302fae6-d363-42d9-9586-ba2777d7b115",
+    "Distribution": [
+        {
+            "GroupNumber": 1,
+            "Topic": [
+                {
+                    "TopicId": "bd208205-20d3-4278-9d9a-efbd23fd13fd",
+                    "Sort": 2
+                },
+                {
+                    "TopicId": "df3913a7-ecd0-4b59-8927-9975cedff4ff",
+                    "Sort": 3,
+                    "Cooperative": [
+                        {
+                            "CooperativeId": "2f1a306d-7aac-4e7c-bba5-8a59aeb82cd4",
+                            "sysid": "7D300F11F4AEF4EAE050A8C048175419"
+                        },
+                        {
+                            "CooperativeId": "eaeff0e6-148d-4806-9714-8dbd2fb77860"
+                        }
+                    ]
+                },
+                {
+                    "TopicId": "4d073b5b-c664-4d45-953f-396ef61b8337",
+                    "Sort": 1
+                },
+                {
+                    "TopicId": "e4cd2f47-cadc-41a1-920c-79587b21ee76",
+                    "Sort": 4
+                },
+                {
+                    "TopicId": "057f422d-56d4-4af4-81a9-6429a1568020",
+                    "Sort": 5
+                }
+            ]
+        },
+        {
+            "GroupNumber": 2,
+            "Topic": [
+                {
+                    "TopicId": "873882db-c526-4aeb-9476-d1d2013751bc",
+                    "Sort": 1
+                }
+            ]
+        }
+    ]
+}

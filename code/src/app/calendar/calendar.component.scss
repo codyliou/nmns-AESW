@@ -1,0 +1,22 @@
+:host /deep/ {
+    .cal-days {
+        background-color: white;
+
+        .cal-day-badge {
+            font-size: 14px;
+        }
+    }
+    .cal-open-day-events {
+        text-align: left;
+        background: #ededed;
+        color: #343a40;
+        box-shadow: inset 0 0 15px 0 rgba(0,0,0,0.1);
+    }
+    .cal-month-view .cal-events {
+        display: none;
+    }
+}
+
+.btn-group .btn+.btn {
+    margin-left: 0px;
+}

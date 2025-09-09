@@ -1,0 +1,56 @@
+<!-- Header -->
+<section class="banner">
+    <div>
+        <h4>最新消息</h4>
+        <h5>NEWS</h5>
+    </div>
+</section>
+
+<section id="content">
+    <div class="container">
+
+        <!-- Breadcrumbs-->
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a accesskey="U" routerLink="/" title="主選單區" class="js-scroll-trigger">:::</a></li>
+            <li class="breadcrumb-item"><a routerLink="/" title="首頁"><i class="fas fa-home"></i></a></li>
+            <li class="breadcrumb-item active">最新消息</li>
+        </ol>
+
+        <div class="row">
+            <!-- 最新消息 -->
+            <div class="col-12 my-5" id="news">
+                <h4 class="mb-5">最新消息 NEWS</h4>
+
+                <a class="row linkitem my-3 px-2 py-4"
+                    *ngFor="let item of data | slice : (page.currentPage - 1) * ITEM_PER_PAGE : page.currentPage * ITEM_PER_PAGE "
+                    [routerLink]="['/news', item.NewsId]"
+                    [title]="item.Title">
+                    <div class="col-md-3 d-none d-md-inline">
+                        <img [src]="item.ImageCover" [alt]="item.Title" [title]="item.Title" class="img-fluid">
+                    </div>
+                    <div class="col-md-9 col-12 mt-1">
+                        <h5>{{ item.Title }}</h5>
+                        <p [innerHTML]="item.Introduction" class="d-none d-md-inline"></p>
+                        <p>日期：<span class="text-warning">{{ item.CreateTime }}</span> <span *ngIf="item.Top" class="btn btn-primary btn-sm m-3">Top</span></p>
+                    </div>
+                </a>
+            </div>
+            <div class="col-12 text-center">
+                <a href="javascript:void(0)" class="page" title="上一頁" (click)="previousPage()">
+                    <i class="fas fa-angle-double-left"></i>
+                </a>
+                <a href="javascript:void(0)"
+                    class="page"
+                    [ngClass]="{ 'active': item === page.currentPage }"
+                    *ngFor="let item of page.totalPageList"
+                    [title]="item"
+                    (click)="page.currentPage = item" >
+                    {{ item }}
+                </a>
+                <a href="javascript:void(0)" class="page" title="下一頁" (click)="nextPage()">
+                    <i class="fas fa-angle-double-right"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>

@@ -1,0 +1,28 @@
+//[Post/SchoolClassGroup]班級資訊-學生分組及學生名單及QRCode
+{
+    "ticket": "ST-160-Adqdbrikc7RsdLqNThEa-oap01t", //User ticket Session
+    "SchoolClassId": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac"
+}
+//回傳班級資訊(帶入該老師的資料)
+[
+    {
+        "SchoolClassId": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac",
+        "SchoolName": "大里國小",
+        "SchoolClassName": "我們這一班",
+        "Grade": "五年級",
+        "Studentgroup": [
+            {
+                "sysid": "775F0842222584D8E050A8C048170D75",
+                "Name": "王小無",
+            }, //,{} 代表第2筆以上之資料    
+            {
+                "sysid": "775F0842222584D8E050A8C048170D75",
+                "Name": "王小一",
+            },
+            {
+                "sysid": "775F0842222584D8E050A8C048170D75",
+                "Name": "王小二",
+            }
+        ]
+    }
+]

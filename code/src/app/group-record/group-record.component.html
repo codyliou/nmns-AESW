@@ -1,0 +1,106 @@
+<!-- Header -->
+<section class="banner">
+    <div class="longtitle">
+        <h4>跨服務下載學習進度</h4>
+    </div>
+</section>
+
+<section id="content">
+    <div class="container">
+
+        <!-- Breadcrumbs-->
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a accesskey="U" href="#page-top" title="主選單區" class="js-scroll-trigger">:::</a>
+            </li>
+            <li class="breadcrumb-item"><a routerLink="/" title="首頁"><i class="fas fa-home"></i></a></li>
+            <li class="breadcrumb-item"><a routerLink="/teacher" title="老師專區">老師專區</a></li>
+            <li class="breadcrumb-item"><a routerLink="/learning-progress/teacher" title="跨服務下載學習進度">跨服務下載學習進度</a></li>
+            <li class="breadcrumb-item active">分組紀錄</li>
+        </ol>
+
+        <div class="row">
+            <!-- 分組紀錄 -->
+            <div class="col-12 mt-5">
+                <h4 class="mb-5 text-center">分組紀錄</h4>
+
+                <ng-template #anotherWord>
+                    <div class="mb-5 text-center">本活動暫無答題統計數據</div>
+                </ng-template>
+
+                <div class="row mt-5" *ngIf="groupList && groupList.length > 0 && data; else anotherWord">
+                    <div class="offset-md-2 col-md-8 col-12 text-center mb-5">
+                        <h5>{{ data[groupList[0].GroupCount].Title }}</h5>
+                        <span class="text-secondary">{{ data[groupList[0].GroupCount].SchoolName }} {{
+                            data[groupList[0].GroupCount].SchoolClassName }}</span>
+                    </div>
+                    <div class="col-md-2 col-12 text-right mb-3">
+                        <a routerLink="/learning-progress/teacher" title="回上頁" class="btn btn-secondary mx-3 mt-0">
+                            <i class="fas fa-long-arrow-alt-left"></i> 回上頁
+                        </a>
+                    </div>
+
+                    <ng-template ngFor let-group [ngForOf]="groupList">
+                        <div class="col-12 text-center mb-3">
+                            <div class="row bg-info text-white py-2 px-4">
+                                <div class="col-md-4 col-12 text-left">
+                                    <h5 class="m-0">第{{ group.GroupCount }}組</h5>
+                                </div>
+                                <div class="col-md-4 col-12">
+                                    <div class="progress mt-1"
+                                        *ngIf="data[group.GroupCount] && data[group.GroupCount].length > 0">
+                                        <div class="progress-bar progress-bar-striped bg-warning" role="progressbar"
+                                            [ngStyle]="{ width: group.Done + '%' }" [attr.aria-valuenow]="group.Done"
+                                            aria-valuemin="0" aria-valuemax="100">
+                                            {{ group.Done }}%
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- <div *ngIf="!isTeacher" class="col-md-4 col-12 text-md-right text-center"> -->
+                                <div class="col-md-4 col-12 text-md-right text-center">
+                                    <div *ngIf="currentServiceId === SERVICE_TYPE_MOBILE">
+                                        <a [routerLink]="['/group-topic-list', currentServiceId, currentSchoolClassId, currentScheduleId, group.GroupCount]"
+                                            title="整組題目單" class="btn btn-info btn-xs px-3 my-2"><i
+                                                class="fas fa-file-alt"></i> 整組題目單</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <ng-template [ngIf]="data[group.GroupCount] && data[group.GroupCount].length > 0">
+                            <div class="col-md-4 col-sm-6 col-12 my-2 border-bottom"
+                                *ngFor="let item of data[group.GroupCount]">
+                                <h6>{{ item.Name }} <span *ngIf="currentServiceId !== SERVICE_TYPE_MOBILE">
+                                        <a *ngIf="isTeacher && item.sysid && item.Topic.length > 0"
+                                            [routerLink]="['/create', 'person', currentServiceId, currentSchoolClassId, currentScheduleId, item.sysid]"
+                                            class="btn btn-info btn-xs px-2 mx-3">
+                                            <i class="fas fa-eye"></i> 成果檢視
+                                        </a>
+                                    </span></h6>
+                                任務題目作答狀況：
+                                <p class="small mt-1 ml-2">
+                                    <ng-template ngFor let-topic [ngForOf]="item.Topic">
+                                        <i class="far text-success"
+                                            [ngClass]="{ 'fa-check-square': topic.Complete, 'fa-square': !topic.Complete }"></i>&nbsp;&nbsp;{{
+                                        topic.Title }}<br>
+                                        <ng-container *ngIf="topic.TopicType === '群組題'">
+                                            <ng-container *ngFor="let item of topic.GroupTopic">
+                                                ---<i class="far text-success"
+                                                    [ngClass]="{ 'fa-check-square': item.Complete, 'fa-square': !item.Complete }"></i>&nbsp;&nbsp;{{
+                                                        item.Title }}<br>
+                                            </ng-container>
+                                        </ng-container>
+                                    </ng-template>
+                                </p>
+                            </div>
+                        </ng-template>
+                        <hr>
+                    </ng-template>
+
+                    <div class="col-12 text-center my-5">
+                        <a routerLink="/learning-progress/teacher" title="回上頁" class="btn btn-secondary mx-3 mt-0"><i
+                                class="fas fa-long-arrow-alt-left"></i> 回上頁</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

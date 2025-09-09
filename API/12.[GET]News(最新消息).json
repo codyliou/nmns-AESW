@@ -1,0 +1,34 @@
+//[GET/News]最新消息
+//[GET/News/{NewsId}]最新消息(單筆資料)
+[
+  {
+    "NewsId": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac",
+    "Title": "NASA製專屬影片加持《漫步太陽系》特展!即日起展至明年2/17！",
+    "ImageCover": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.jpg",
+    "Introduction": "近二十年來，科學家在行星、衛星，和小天體的探索上，作出了突飛猛進的發展，這些精彩新知卻還沒有完整地進入我們中小學的教科書中。為了讓社會大眾知道現今的科學家對於太陽系的認識，科博館即日起至108年2月17日(日)展出由科博館館長孫維新策劃的《漫步太陽系》特展，票價200元，歡迎踴躍參觀!",
+    "Description": "最新消息HTML內容",  
+    "CreateTime": "2018/04/19",
+    "Image": [
+      {
+        "ImagePath": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.jpg",
+        "ImageDescription": "近二十年來，科學家在行星、衛星，和小天體的探索上，作出了突飛猛進的發展",
+      }, //,{} 代表第2筆以上之資料
+      {
+        "ImagePath": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.jpg",
+        "ImageDescription": "近二十年來，科學家在行星、衛星，和小天體的探索上，作出了突飛猛進的發展",
+      }
+    ]
+  },
+  {
+    "NewsId": "2cfd73b1-0ab5-42d1-9985-3ff7cc101810",
+    "Title": "2016年科博館「學校師生」行動探索學習體驗營預約開跑囉！",
+    "ImageCover": "http://cms.brightideas.com.tw/Historica/api/Uploads/20170914/a773d4ef-8516-4daf-94d5-e180bd5d9814.jpg",
+    "Introduction": "近二十年來，科學家在行星、衛星，和小天體的探索上，作出了突飛猛進的發展，這些精彩新知卻還沒有完整地進入我們中小學的教科書中。為了讓社會大眾知道現今的科學家對於太陽系的認識，科博館即日起至108年2月17日(日)展出由科博館館長孫維新策劃的《漫步太陽系》特展，票價200元，歡迎踴躍參觀!",
+    "CreateTime": "2018/04/19",
+    "Image": [
+      {}
+    ]
+  }
+  //,{} 代表第2筆以上之資料
+]
+//JSON產生時排序以【ModifyTime】最近及【CreateTime】為優先排序,需濾掉狀態為【關閉】的資料

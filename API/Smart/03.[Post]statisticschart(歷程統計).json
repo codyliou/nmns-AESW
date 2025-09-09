@@ -1,0 +1,15 @@
+//smart/statisticschart
+{
+    "ticket": "ST-160-Adqdbrikc7RsdLqNThEa-oap01t"
+}
+
+
+[
+    {
+        "StatisticsId": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac",
+        "StatisticsTitle": "長條圖",
+        "StatisticsLink": "http://es.brightideas.com.tw:5601/app/kibana#/visualize/edit/179df3e0-b0ef-11e8-a35d-cd83e64c930a?embed=true&_g=(refreshInterval%3A(pause%3A!t%2Cvalue%3A0)%2Ctime%3A(from%3Anow-1y%2Cmode%3Aquick%2Cto%3Anow))",
+        "Sort": 1
+    },
+    {} //多筆
+]

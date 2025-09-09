@@ -1,0 +1,15 @@
+//[AppQRCodeLogin] 會員使用Qrcode登入
+{
+    "sysid": "ST-160-Adqdbrikc7RsdLqNThEa-oap01t" //會員識別UUID
+}
+//回傳訊息
+//API需驗證該行程為當日才能允許登入
+{
+    "nickname": "cody",
+    "name": "劉世程",
+    "Identity": "Null",
+    "ticket": "ST-160-Adqdbrikc7RsdLqNThEa-oap01t", //產生ticket作為臨時識別身份使用
+    "ScheduleId": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac", //當日參與的行程ID
+    "SchoolClassId": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac", //當日參與的班級
+    "CaptainStudent": 1 //是否為該班的隊長
+}

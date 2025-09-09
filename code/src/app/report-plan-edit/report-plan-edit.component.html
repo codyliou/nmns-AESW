@@ -1,0 +1,138 @@
+<section class="banner">
+    <div class="longtitle">
+        <h4>學習心得與教案上傳</h4>
+    </div>
+</section>
+
+<section id="content">
+    <div class="container">
+
+        <!-- Breadcrumbs-->
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a accesskey="U" routerLink="/" title="主選單區" class="js-scroll-trigger">:::</a></li>
+            <li class="breadcrumb-item"><a routerLink="/" title="首頁"><i class="fas fa-home"></i></a></li>
+            <li class="breadcrumb-item"><a routerLink="/teacher" title="老師專區">老師專區</a></li>
+            <li class="breadcrumb-item active">學習成果與教案上傳</li>
+        </ol>
+
+        <div class="row">
+            <!-- 學習成果與教案上傳 -->
+            <div class="col-12 mt-5 text-center">
+                <h4 class="mb-5">學習成果與教案上傳</h4>
+                <hr>
+            </div>
+            <div class="col-12 mb-5">
+                <!-- 服務 -->
+                <div class="form-group row">
+                    <label class="col-md-2 col-12 text-md-right" for="service">
+                        <span class="text-danger">*</span>服務：
+                    </label>
+                    <div class="col-md-3 col-12">
+                        <select class="form-control" id="service" [(ngModel)]="data.ServiceId">
+                            <option [value]="undefined">--請選擇--</option>
+                            <option *ngFor="let item of serviceList" [value]="item.ServiceId">
+                                {{ item.Title }}
+                            </option>
+                        </select>
+                    </div>
+                </div>
+                <!-- 類型 -->
+                <div class="form-group row">
+                    <label class="col-md-2 col-12 text-md-right" for="type"><span class="text-danger">*</span>類型：</label>
+                    <div class="col-md-8 col-12">
+                        <div class="custom-control custom-radio custom-control-inline">
+                            <input type="radio" id="type1" name="type" class="custom-control-input" [(ngModel)]="data.TutorialType" [value]="'學習心得'" checked>
+                            <label class="custom-control-label" for="type1">學習心得</label>
+                        </div>
+                        <div class="custom-control custom-radio custom-control-inline">
+                            <input type="radio" id="type2" name="type" class="custom-control-input" [(ngModel)]="data.TutorialType" [value]="'活動紀錄'">
+                            <label class="custom-control-label" for="type2">活動紀錄</label>
+                        </div>
+                        <div class="custom-control custom-radio custom-control-inline">
+                            <input type="radio" id="type3" name="type" class="custom-control-input" [(ngModel)]="data.TutorialType" [value]="'教案分享'">
+                            <label class="custom-control-label" for="type3">教案分享</label>
+                        </div>
+                    </div>
+                </div>
+                <!-- 標題 -->
+                <div class="form-group row">
+                    <label class="col-md-2 col-12 text-md-right" for="title">
+                        <span class="text-danger">*</span>標題：
+                    </label>
+                    <div class="col-md-5 col-12">
+                        <input type="text" class="form-control" id="title" [(ngModel)]="data.Title">
+                    </div>
+                </div>
+                <!-- 學校 -->
+                <div class="form-group row">
+                    <label class="col-md-2 col-12 text-md-right" for="school">
+                        <span class="text-danger">*</span>學校：
+                    </label>
+                    <div class="col-md-5 col-12">
+                        <input type="text" class="form-control" id="school" [(ngModel)]="data.SchoolName">
+                    </div>
+                </div>
+                <!-- 老師 -->
+                <div class="form-group row">
+                    <label class="col-md-2 col-12 text-md-right" for="teacher">
+                        <span class="text-danger">*</span>老師：
+                    </label>
+                    <div class="col-md-5 col-12">
+                        <input type="text" class="form-control" id="teacher" [(ngModel)]="data.Teacher">
+                    </div>
+                </div>
+                <!-- 年級 -->
+                <div class="form-group row">
+                    <label class="col-md-2 col-12 text-md-right" for="grade">
+                        年級：
+                    </label>
+                    <div class="col-md-5 col-12">
+                        <input type="text" class="form-control" id="grade" [(ngModel)]="data.Grade">
+                    </div>
+                </div>
+                <!-- 上傳附件 -->
+                <div class="form-group row">
+                    <label class="col-md-2 col-12 text-md-right" for="file">
+                        上傳附件：
+                    </label>
+                    <div class="col-md-3 col-12">
+                        <input #file type="file" class="form-control-file" id="file" accept=".jpg,.png,.pdf" >
+                    </div>
+                    <span class="col-md-5 col-12 small text-secondary pt-2">僅限上傳5MB以內之 pdf, jpg, png 檔</span>
+                </div>
+                <hr>
+                <div class="col-12 text-center mt-2">
+                    <a href="javascript:history.back()" title="返回" class="btn btn-secondary px-3 m-3">返回</a>
+                    <a href="javascript:void(0)" (click)="upload()" title="上傳" class="btn btn-danger m-3 px-5">上傳</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Modal -->
+<div class="modal fade" id="requiredError" tabindex="-1" role="dialog" aria-labelledby="requiredErrorTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+            <div class="modal-body text-center py-5">
+                <h5 class="modal-title text-primary">
+                    請輸入必填資料
+                </h5>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="promiseResult" tabindex="-1" role="dialog" aria-labelledby="promiseResultTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+            <div class="modal-body text-center mt-5">
+                <h5 class="text-danger">編輯失敗</h5>
+                {{ promiseResult }}
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary mx-2" data-dismiss="modal">確定</button>
+            </div>
+        </div>
+    </div>
+</div>

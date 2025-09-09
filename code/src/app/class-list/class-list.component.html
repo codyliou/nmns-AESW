@@ -1,0 +1,161 @@
+<!-- Header -->
+<section class="banner">
+    <div>
+        <h4>班級管理</h4>
+    </div>
+</section>
+
+<section id="content">
+    <div class="container">
+
+        <!-- Breadcrumbs-->
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a accesskey="U" routerLink="/" title="主選單區" class="js-scroll-trigger">:::</a></li>
+            <li class="breadcrumb-item"><a routerLink="/" title="首頁"><i class="fas fa-home"></i></a></li>
+            <li class="breadcrumb-item"><a routerLink="/teacher" title="老師專區">老師專區</a></li>
+            <li class="breadcrumb-item"><a routerLink="/schedule" title="我的科博行程">我的科博行程</a></li>
+            <li class="breadcrumb-item active">班級管理</li>
+        </ol>
+
+        <div class="row">
+            <!-- 班級管理 -->
+            <div class="col-12 my-5 text-center">
+                <h4 class="mb-5">班級管理</h4>
+                <div class="row mt-5">
+                    <!-- <div class="col-md-6 col-12 text-right my-2">
+                        <a href="schedule.html" class="btn btn-outline-primary mx-2" title="我的科博行程">我的科博行程</a>
+                    </div> -->
+                    <hr>
+                    <table class="table table-hover table-stack bg-white" border="0" cellpadding="0" cellspacing="0">
+                        <thead>
+                            <tr class="bg-secondary text-light">
+                                <th>班級名稱</th>
+                                <th>學校名稱</th>
+                                <th>教師人數</th>
+                                <th>學生人數</th>
+                                <th>編輯/刪除</th>
+                                <th>學生名單</th>
+                                <th>名單匯入</th>
+                                <th>班級QRcode</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-bottom"
+                                *ngFor="let item of data | slice : (page.currentPage - 1) * ITEM_PER_PAGE : page.currentPage * ITEM_PER_PAGE ">
+                                <td data-th="班級名稱">{{ item.SchoolClassName }}</td>
+                                <td data-th="學校名稱">{{ item.SchoolName }}</td>
+                                <td data-th="教師人數">{{ item.TeacherCount }}</td>
+                                <td data-th="學生人數">{{ item.StudentCount }}</td>
+                                <td data-th="編輯/刪除">
+                                    <a [routerLink]="['/class-info', item.SchoolClassId]" title="編輯" class="text-warning mx-2">
+                                        <i class="fas fa-pen"></i>
+                                    </a>
+                                    <a href="javascript:void(0)" (click)="deleteSchoolClassConfirm(item)" title="刪除" class="text-danger mx-2">
+                                        <i class="fas fa-trash-alt"></i>
+                                    </a>
+                                </td>
+                                <td data-th="學生名單">
+                                    <a [routerLink]="['/student-edit', item.SchoolClassId]" title="學生名單" class="btn btn-info btn-sm">
+                                        <i class="fas fa-users"></i>
+                                    </a>
+                                </td>
+                                <td data-th="名單匯入">
+                                    <a *ngIf="!item.StudentImport" [routerLink]="['/import-class-list', item.SchoolCount]" href="javascript:void(0)" title="學生名單匯入" class="btn btn-info btn-sm">
+                                        <i class="fas fa-file-import"></i>
+                                    </a>
+                                    <a *ngIf="item.StudentImport" [routerLink]="['/class-list-imported', item.SchoolCount]" href="javascript:void(0)" title="檢視匯入結果" class="btn btn-warning btn-sm">
+                                        <i class="fas fa-eye"></i>
+                                    </a>
+                                </td>
+                                <td data-th="班級QRcode">
+                                    <a href="javascript:void(0)" data-toggle="modal" data-target="#qrcodeModalCenter" title="班級QRcode" (click)="qrcode = item.SchoolCount" class="btn btn-info btn-sm"><i class="fas fa-qrcode"></i></a>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <hr>
+                    <div class="col-12 text-center mt-2">
+                        <a routerLink="/class-info" title="新增班級" class="btn btn-primary btn-lg m-3"><i class="fas fa-plus-circle"></i> 新增班級</a>
+                        <a routerLink="/calendar" title="前往預約行程" class="btn btn-danger btn-lg m-3"><i class="fas fa-long-arrow-alt-right"></i> 前往預約行程</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 text-center">
+                <a href="javascript:void(0)" class="page" title="上一頁" (click)="previousPage()">
+                    <i class="fas fa-angle-double-left"></i>
+                </a>
+                <a href="javascript:void(0)"
+                    class="page"
+                    [ngClass]="{ 'active': item === page.currentPage }"
+                    *ngFor="let item of page.totalPageList"
+                    [title]="item"
+                    (click)="page.currentPage = item" >
+                    {{ item }}
+                </a>
+                <a href="javascript:void(0)" class="page" title="下一頁" (click)="nextPage()">
+                    <i class="fas fa-angle-double-right"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="modal fade" id="cancelModalCenter" tabindex="-1" role="dialog" aria-labelledby="cancelModalCenterTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+            <div class="modal-body text-center mt-5">
+                <h5 class="text-danger">班級取消即無法復原</h5>
+                請確認是否要取消？
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary mx-2" data-dismiss="modal">返回</button>
+                <button type="button" class="btn btn-danger mx-2" (click)="deleteSchoolClass()">確定</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="promiseResult" tabindex="-1" role="dialog" aria-labelledby="promiseResultTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+            <div class="modal-body text-center mt-5">
+                <h5 class="text-danger">更新失敗</h5>
+                {{ promiseResult }}
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary mx-2" data-dismiss="modal">確定</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal -->
+<div class="modal fade" id="qrcodeModalCenter" tabindex="-1" role="dialog" aria-labelledby="qrcodeCenterTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title text-primary">班級QRcode</h5>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+            <div class="modal-body text-center">
+                以下為班級加入代碼與QRcode，請老師於活動前提供給同學，以加入本班級！
+                <h5 class="my-3">班級代碼：<span class="text-warning">{{ qrcode }}</span></h5>
+                <app-qrcode [data]="baseUrl + qrcode"></app-qrcode>
+            </div>
+            <div class="modal-footer">
+                <div class="mr-md-5">
+                    <h6 class="text-center">掃描表示同意<a href="javascript:void(0)" (click)="goPersonalInfoPage();" title="個資聲明" target="_new">個資聲明</a>。</h6>
+                    <!-- <div class="custom-control custom-checkbox mr-sm-2">
+                        <input type="checkbox" class="custom-control-input" id="customControlAutosizing" value="true">
+                        <label class="custom-control-label" for="customControlAutosizing">
+                            <span class="text-danger">*</span>我已詳閱並同意<a href="javascript:void(0)" (click)="goPersonalInfoPage();" title="個資聲明" target="_new">個資聲明</a>。
+                        </label>
+                    </div> -->
+                </div>
+                <button type="button" class="btn btn-secondary mx-2" data-dismiss="modal">離開</button>
+            </div>
+        </div>
+    </div>
+</div>

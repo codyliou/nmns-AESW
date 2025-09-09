@@ -1,0 +1,19 @@
+//[Post/Schedule/Order/Add]活動資訊-預約報名-下訂
+{
+    "ticket":"ST-160-Adqdbrikc7RsdLqNThEa-oap01t", //User ticket Session
+    "ScheduleId": "446a8061-7fc8-4a55-bb0e-c336f67564d6",
+    "SchoolClassId": "1c8c431c-4ecf-413b-86d8-3e89ae9803ac",
+    "DeviceCount": 20
+}
+//注意如果為新建班級,則前台需要先call[16.1[Post]SchoolClass_Add(班級資訊-建立班級)]建立班後再以此API作行程下訂
+
+
+
+//SchoolClassId若沒有則帶入空值,若有則upload該班級的資訊
+//Error回傳(正確則直接傳true)
+{
+    "Success": true,  //回傳資訊(true=正確,false=錯誤)
+    "Message": "xxxxx",
+}
+
+//後台需要Check防呆1.該場活動不可重覆報名,2.DeviceCount不可超過上限,3.DeviceCount=0時代表為[可允許自備載具,可作報名]

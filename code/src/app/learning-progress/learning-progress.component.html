@@ -1,0 +1,145 @@
+<!-- Header -->
+<section class="banner">
+    <div class="longtitle">
+        <h4>學習進度檢視與下載</h4>
+    </div>
+</section>
+
+<section id="content">
+    <div class="container">
+
+        <!-- Breadcrumbs-->
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a accesskey="U" routerLink="/" title="主選單區" class="js-scroll-trigger">:::</a></li>
+            <li class="breadcrumb-item"><a routerLink="/" title="首頁"><i class="fas fa-home"></i></a></li>
+            <li class="breadcrumb-item"><a [routerLink]="isTeacher ? ['/teacher'] : ['/student']" [title]="isTeacher ? '老師專區' : '學生專區'">{{ isTeacher ? '老師專區' : '學生專區' }}</a></li>
+            <li class="breadcrumb-item active">學習進度檢視與下載</li>
+        </ol>
+
+        <div class="row">
+            <!-- 學習進度檢視與下載 -->
+            <div class="col-12 my-5 text-center">
+                <h4 class="mb-5">學習進度檢視與下載</h4>
+                <div class="row">
+                    <div class="col-12 mb-5">
+                        <ul class="nav nav-tabs mb-2 sm-small" id="myTab" role="tablist">
+                            <li class="nav-item sm-mb-2" *ngFor="let item of ServiceTitleList">
+                                <a href="javascript:void(0)"
+                                    class="nav-link"
+                                    [ngClass]="{ active: currentServiceTitle === item }"
+                                    (click)="currentServiceTitle = item; isProgressing = true; filterData();" >
+                                    {{ item }}
+                                </a>
+                            </li>
+                        </ul>
+                        <div class="tab-content" id="myTabContent" >
+                            <div class="tab-pane fade show active p-4">
+                                <div class="row">
+                                    <!-- <ul *ngIf="isTeacherStudentLearning" -->
+                                    <ul
+                                        class="col-md-6 col-12 nav text-md-left text-center my-2">
+                                        <li class="nav-item">
+                                            <a class="btn mx-3 active"
+                                                title="進行中"
+                                                [ngClass]="{ 'btn-primary': isProgressing, 'btn-outline-primary': !isProgressing }"
+                                                (click)="isProgressing = true; filterData();">
+                                                進行中
+                                            </a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a class="btn mx-3"
+                                                title="歷史紀錄"
+                                                [ngClass]="{ 'btn-primary': !isProgressing, 'btn-outline-primary': isProgressing }"
+                                                (click)="isProgressing = false; filterData();">
+                                                歷史紀錄
+                                            </a>
+                                        </li>
+                                    </ul>
+                                    <div class="col-12">
+                                        <table class="table table-hover table-stack bg-white" border="0" cellpadding="0" cellspacing="0">
+                                            <thead>
+                                                <tr class="bg-secondary text-light">
+                                                    <th>日期</th>
+                                                    <th>活動主題</th>
+                                                    <th *ngIf="isTeacher">人/組</th>
+                                                    <th *ngIf="isTeacher">全班進度</th>
+                                                    <th *ngIf="!isTeacher">個人完成率</th>
+                                                    <th>
+                                                        {{ isTeacher ? isTeacherStudentLearning ? '作答紀錄' : '作答紀錄' : '個人紀錄' }}
+                                                    </th>
+                                                    <th >答題統計</th>
+                                                    <th>學習資源推薦</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <tr class="border-bottom" *ngFor="let item of data">
+                                                    <td data-th="日期">{{ isTeacher ? item.Schedule.ScheduleCloseTime : item.ScheduleOpenTime }}</td>
+                                                    <td data-th="活動主題" align="left">{{ isTeacher ? item.Schedule.Title : item.Title }}</td>
+                                                    <td *ngIf="isTeacher" data-th="人/組">{{ item.Schedule.StudentCount }}人/{{ item.SchoolClass.TotalGrouptCount }}組</td>
+                                                    <td *ngIf="isTeacher" data-th="全班進度">
+                                                        <div class="progress">
+                                                            <div class="progress-bar progress-bar-striped bg-warning"
+                                                                role="progressbar"
+                                                                [ngStyle]="{ width: item.Schedule.TotalDone| number:'0.0-2' + '%' }"
+                                                                [attr.aria-valuenow]="item.Schedule.TotalDone"
+                                                                aria-valuemin="0"
+                                                                aria-valuemax="100">
+                                                            </div>
+                                                        </div>
+                                                        <span class="small">{{ item.Schedule.TotalDone| number:'0.0-2' }}%</span>
+                                                    </td>
+                                                    <td *ngIf="!isTeacher">{{ item.Done }}</td>
+                                                    <td [attr.data-th]="isTeacher ? isTeacherStudentLearning ? '依分組' : '分組紀錄' : '個人紀錄'">
+                                                        <!-- 分組紀錄 依分組 個人紀錄 -->
+                                                        <a *ngIf="isTeacher && !isTeacherStudentLearning"
+                                                            [routerLink]="['/group-record', 'teacher', item.ServiceId, item.SchoolClass.SchoolClassId, item.Schedule.ScheduleId]"
+                                                             title="觀看"
+                                                             class="btn btn-info btn-sm">
+                                                            <i class="fas fa-eye"></i> 觀看
+                                                        </a>
+                                                        <a *ngIf="isTeacher && isTeacherStudentLearning"
+                                                            [routerLink]="['/group-record', 'group', item.ServiceId, item.SchoolClass.SchoolClassId, item.Schedule.ScheduleId]"
+                                                             title="觀看"
+                                                             class="btn btn-info btn-sm">
+                                                            <i class="fas fa-eye"></i> 觀看
+                                                        </a>
+                                                        <a *ngIf="!isTeacher && isTeacherStudentLearning"
+                                                            [routerLink]="['/topic-list', 'student', item.ServiceId, item.SchoolClassId, item.ScheduleId]"
+                                                             title="觀看"
+                                                             class="btn btn-info btn-sm">
+                                                            <i class="fas fa-eye"></i> 觀看
+                                                        </a>
+                                                        <a *ngIf="!isTeacher && !isTeacherStudentLearning"
+                                                            [routerLink]="['/create', 'person', item.ServiceId, item.SchoolClassId, item.ScheduleId, currentSysid]"
+                                                             title="觀看"
+                                                             class="btn btn-info btn-sm">
+                                                            <i class="fas fa-eye"></i> 觀看
+                                                        </a>
+                                                    </td>
+                                                    <td data-th="依題目" >
+                                                        <!-- 依題目-->
+                                                        <a *ngIf="isTeacher" [routerLink]="['/topic-list', 'teacher', item.ServiceId, item.SchoolClass.SchoolClassId, item.Schedule.ScheduleId]" title="觀看" class="btn btn-info btn-sm">
+                                                            <i class="fas fa-eye"></i> 觀看
+                                                        </a>
+                                                        <a *ngIf="!isTeacher" [routerLink]="['/topic-list', 'student', item.ServiceId, item.SchoolClassId, item.ScheduleId]" title="觀看" class="btn btn-info btn-sm">
+                                                            <i class="fas fa-eye"></i> 觀看
+                                                        </a>
+                                                    </td>
+                                                    <td data-th="學習資源推薦">
+                                                        <a href="javascript:void(0)" (click)="search(item)" title="觀看" target="_new" class="btn btn-info btn-sm">
+                                                            <i class="fas fa-eye"></i> 觀看
+                                                        </a>
+                                                    </td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

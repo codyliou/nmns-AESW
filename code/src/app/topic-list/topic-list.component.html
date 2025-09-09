@@ -1,0 +1,68 @@
+<!-- Header -->
+<section class="banner">
+    <div class="learning_progress">
+        <h4>跨服務下載學習進度</h4>
+    </div>
+</section>
+
+<section id="content">
+    <div class="container">
+
+        <!-- Breadcrumbs-->
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a accesskey="U"routerLink="/" title="主選單區" class="js-scroll-trigger">:::</a></li>
+            <li class="breadcrumb-item"><a routerLink="/" title="首頁"><i class="fas fa-home"></i></a></li>
+            <li class="breadcrumb-item"><a [routerLink]="isTeacher ? ['/teacher'] : ['/student']" [title]="isTeacher ? '老師專區' : '學生專區'">{{ isTeacher ? '老師專區' : '學生專區' }}</a></li>
+            <li class="breadcrumb-item"><a routerLink="/learning-progress/teacher" title="跨服務下載學習進度">跨服務下載學習進度</a></li>
+            <li class="breadcrumb-item active">題目紀錄</li>
+        </ol>
+
+        <div class="row">
+            <!-- 題目紀錄 -->
+            <div class="col-12 mt-5">
+                <h4 class="mb-5 text-center">題目紀錄</h4>
+                <div class="row mt-5">
+                    <div class="offset-md-2 col-md-8 col-12 text-center mb-5">
+                        <h5>{{ schedule.Title }}​</h5>
+                        <span class="text-secondary">{{ school }}</span>
+                    </div>
+                    <div class="col-md-2 col-12 text-right mb-3">
+                        <a  href="javascript:void(0)" (click)="goBack()" title="回上頁" class="btn btn-secondary mx-3 mt-0"><i class="fas fa-long-arrow-alt-left"></i> 回上頁</a>
+                    </div>
+                    <div class="col-12 text-right mb-3 pb-2 border-bottom">
+                        <a [routerLink]="['/create', 'topic', currentServiceId, currentSchoolClassId, currentScheduleId]" title="全部檢視" class="btn btn-info btn-sm px-2 mx-3"><i class="fas fa-eye"></i> 全部檢視</a>
+                    </div>
+                    <div class="col-12 text-center mb-3">
+                        <table class="table table-hover table-stack bg-white" border="0" cellpadding="0" cellspacing="0">
+                            <thead>
+                                <tr class="bg-secondary text-light">
+                                    <th class="cursor-point" (click)="sort('title')">題目</th>
+                                    <th class="cursor-point" (click)="sort('numberOfAnswers')">答題數</th>
+                                    <th class="cursor-point" (click)="sort('numberOfCorrectAnswers')">答對</th>
+                                    <th class="cursor-point" (click)="sort('numberOfWrongAnswers')">答錯</th>
+                                    <th class="cursor-point" (click)="sort('ratioOfCorrectAnswers')">答對比率</th>
+                                    <th class="cursor-point" (click)="sort('avgTime')">平均答題時間</th>
+                                    <th>查詢進度</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="border-bottom" *ngFor="let item of data">
+                                    <td data-th="題目" class="text-left">{{ item.title }} ({{ item.interactionTypeName }}) </td>
+                                    <td data-th="答題人數">{{ item.numberOfAnswers }}次</td>
+                                    <td data-th="答對">{{ item.numberOfCorrectAnswers }}次</td>
+                                    <td data-th="答錯">{{ item.numberOfWrongAnswers }}次</td>
+                                    <td data-th="答對比率">{{ item.ratioOfCorrectAnswers }}%</td>
+                                    <td data-th="平均答題時間">{{ item.avgTime }}</td>
+                                    <td><a [routerLink]="['/create', 'topic', currentServiceId, currentSchoolClassId, currentScheduleId, item.key]" title="查詢進度" class="btn btn-danger btn-sm">查詢進度</a></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <div class="col-12 text-center my-5">
+                            <a href="javascript:void(0)" (click)="goBack()" title="回上頁" class="btn btn-secondary mx-3 mt-0"><i class="fas fa-long-arrow-alt-left"></i> 回上頁</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
